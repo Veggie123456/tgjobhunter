@@ -1,351 +1,8 @@
 {
   "offset": 843503515,
-  "search_cursor": 98,
+  "search_cursor": 118,
   "apply_queue": {},
   "alert_jobs": {
-    "84e54438e5b9ecf23f6f": {
-      "id": "84e54438e5b9ecf23f6f",
-      "title": "Marketing and Business development Coordinator",
-      "company": "All Around Removal Services LLC",
-      "location": "Bensalem, PA, USA",
-      "category": "Workforce and Recruiting",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4494293036",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 70,
-      "matched_terms": [
-        "business development",
-        "coordinator"
-      ],
-      "queued_at": null
-    },
-    "39d1aceb6abfc8f7166d": {
-      "id": "39d1aceb6abfc8f7166d",
-      "title": "Associate, Talent Acquisition, Campus Recruiter",
-      "company": "Deloitte",
-      "location": "New York, NY, USA",
-      "category": "Workforce and Recruiting",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4488720423",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 68,
-      "matched_terms": [
-        "associate",
-        "recruiter",
-        "talent acquisition"
-      ],
-      "queued_at": null
-    },
-    "1f48befc2a99634528a8": {
-      "id": "1f48befc2a99634528a8",
-      "title": "Executive Recruiting Coordinator",
-      "company": "Atoms",
-      "location": "San Francisco, CA, USA",
-      "category": "Workforce and Recruiting",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4479638609",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 65,
-      "matched_terms": [
-        "coordinator",
-        "recruiting"
-      ],
-      "queued_at": null
-    },
-    "444e2059f733142a8493": {
-      "id": "444e2059f733142a8493",
-      "title": "Recruiting Coordinator",
-      "company": "FitzMark",
-      "location": "Indianapolis, IN, USA",
-      "category": "Workforce and Recruiting",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4480121896",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 65,
-      "matched_terms": [
-        "coordinator",
-        "recruiting"
-      ],
-      "queued_at": null
-    },
-    "f94bd51bbeecdbddc62b": {
-      "id": "f94bd51bbeecdbddc62b",
-      "title": "Recruiting Coordinator",
-      "company": "Vuori",
-      "location": "Carlsbad, CA, USA",
-      "category": "Workforce and Recruiting",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4488409769",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 65,
-      "matched_terms": [
-        "coordinator",
-        "recruiting"
-      ],
-      "queued_at": null
-    },
-    "f00b5b63949274b6b2b3": {
-      "id": "f00b5b63949274b6b2b3",
-      "title": "Recruiting Coordinator (Entry Level)",
-      "company": "Superworq",
-      "location": "USA",
-      "category": "Workforce and Recruiting",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495379077",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 65,
-      "matched_terms": [
-        "coordinator",
-        "recruiting"
-      ],
-      "queued_at": null
-    },
-    "7e64a5f0fba4f94683b2": {
-      "id": "7e64a5f0fba4f94683b2",
-      "title": "Talent Acquisition Coordinator",
-      "company": "Hyve Solutions",
-      "location": "Reno, NV, USA",
-      "category": "Workforce and Recruiting",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4463663607",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 64,
-      "matched_terms": [
-        "coordinator",
-        "talent acquisition"
-      ],
-      "queued_at": null
-    },
-    "1aa171ac44dbaa4ae068": {
-      "id": "1aa171ac44dbaa4ae068",
-      "title": "Talent Acquisition Coordinator",
-      "company": "The Hebrew University of Jerusalem",
-      "location": "Jerusalem",
-      "category": "Workforce and Recruiting",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4496072585",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 64,
-      "matched_terms": [
-        "coordinator",
-        "talent acquisition"
-      ],
-      "queued_at": null
-    },
-    "68a76b1295825d460503": {
-      "id": "68a76b1295825d460503",
-      "title": "Senior Recruiting Operations Partner",
-      "company": "Mercury",
-      "location": "USA",
-      "category": "Workforce and Recruiting",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4486276786",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 63,
-      "matched_terms": [
-        "recruiting",
-        "operations"
-      ],
-      "queued_at": null
-    },
-    "888ee88d2b564d82b387": {
-      "id": "888ee88d2b564d82b387",
-      "title": "Senior Recruiting Operations Partner",
-      "company": "Mercury",
-      "location": "Canada",
-      "category": "Workforce and Recruiting",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4486287363",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 63,
-      "matched_terms": [
-        "recruiting",
-        "operations"
-      ],
-      "queued_at": null
-    },
-    "077f406bc8c853e2356f": {
-      "id": "077f406bc8c853e2356f",
-      "title": "Systems & Enablement Lead, Recruiting Operations",
-      "company": "OpenAI",
-      "location": "San Francisco, CA, USA",
-      "category": "Workforce and Recruiting",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4479390757",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 63,
-      "matched_terms": [
-        "recruiting",
-        "operations"
-      ],
-      "queued_at": null
-    },
-    "278d50a2eb7e14ebbe94": {
-      "id": "278d50a2eb7e14ebbe94",
-      "title": "Staffing Coordinator",
-      "company": "LifeBridge Health",
-      "location": "Randallstown, MD, USA",
-      "category": "Workforce and Recruiting",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4452677939",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 62,
-      "matched_terms": [
-        "coordinator",
-        "staffing"
-      ],
-      "queued_at": null
-    },
-    "98f4c60f01bb9cd7196e": {
-      "id": "98f4c60f01bb9cd7196e",
-      "title": "Culinary Staffing Coordinator - Moda Center",
-      "company": "Levy Restaurants",
-      "location": "Portland, OR, USA",
-      "category": "Workforce and Recruiting",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4496061443",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 62,
-      "matched_terms": [
-        "coordinator",
-        "staffing"
-      ],
-      "queued_at": null
-    },
-    "c9329e533315b3cfbfde": {
-      "id": "c9329e533315b3cfbfde",
-      "title": "Facility Staffing Coordinator",
-      "company": "Sunrise Hospital",
-      "location": "Las Vegas, NV, USA",
-      "category": "Workforce and Recruiting",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4488702128",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 62,
-      "matched_terms": [
-        "coordinator",
-        "staffing"
-      ],
-      "queued_at": null
-    },
-    "1f3a5dbadc702ee1aa00": {
-      "id": "1f3a5dbadc702ee1aa00",
-      "title": "Virtual Executive Assistant / HR & Operations Coordinator",
-      "company": "POA LIVING LLC",
-      "location": "Remote, USA",
-      "category": "Reservations and Travel",
-      "site": "indeed",
-      "job_url": "https://www.indeed.com/viewjob?jk=b22dd17194b22deb",
-      "job_url_direct": "",
-      "description": "A North Carolina-based residential behavioral health organization, is seeking a highly organized, dependable, and proactive **Virtual Executive Assistant / Administrative Coordinator** to support executive leadership and daily business operations.\n\nWe are looking for someone who can work independently, anticipate needs, manage multiple priorities, and follow through on assignments without constant reminders.\n\nKey Responsibilities\n\n**Executive & Administrative Support**\n\n* Manage emails, calendars, appointments, and scheduling.\n* Prepare professional correspondence, documents, and reports.\n* Track assignments, deadlines, and management follow-ups.\n* Assist with personal executive administrative tasks as assigned.\n\n**Human Resources & Recruitment**\n\n* Manage Indeed job postings and screen applicants.\n* Coordinate interviews and new-hire onboarding.\n* Maintain employee personnel files and onboarding checklists.\n* Monitor background screening, staff credentials, and training expiration dates.\n* Track required compliance documentation.\n\n**Healthcare Administrative Support**\n\n* Assist with administrative tracking of resident referrals and admissions.\n* Monitor completion of required documentation and follow up with designated staff.\n* Coordinate appointments and communications with authorized providers and stakeholders.\n* Maintain confidentiality and comply with HIPAA requirements.\n\n**Financial & Operational Administration**\n\n* Track bills, invoices, payment deadlines, and recurring expenses.\n* Maintain organized administrative spreadsheets and records.\n* Assist with operational reporting and quality improvement tracking.\n\n**Social Media & Marketing**\n\n* Create professional posts using Canva.\n* Support Facebook, Instagram, and LinkedIn management.\n* Assist with website content and basic promotional materials.\n* Experience editing short videos or Reels is a plus.\n\nQualifications\n\n* At least 2 years of experience in executive assistance, virtual administration, or office coordination.\n* Strong proficiency with Microsoft Office, Excel, Google Workspace, and Canva.\n* Excellent written and verbal communication.\n* Experience with recruiting, onboarding, and employee compliance tracking preferred.\n* Healthcare or behavioral health administrative experience strongly preferred.\n* Strong organizational skills and attention to detail.\n* Ability to manage confidential information securely.\n* Reliable internet connection and availability during agreed U.S. Eastern Time business hours.\n\nPosition Details\n\n* **Location:** Remote \u2014 U.S.-based applicants preferred.\n* **Schedule:** Approximately 20 hours per week.\n* **Compensation:** Based on qualifications and experience.\n* **Employment:** Part-time.\n\nHow to Apply\n\nPlease submit your r\u00e9sum\u00e9 and a brief description of your experience with executive assistance, recruiting, healthcare administration, and social media management.\n\nWe are seeking someone who takes ownership of responsibilities, follows through consistently, and helps leadership operate more efficiently.\n\nPay: From $1.00 per hour\n\nWork Location: Remote",
-      "salary": "\ud83d\udcb0 1.0 USD/hourly",
-      "match_score": 99,
-      "matched_terms": [
-        "scheduling",
-        "appointment",
-        "administrative",
-        "coordinator",
-        "recruiting",
-        "documentation",
-        "remote"
-      ],
-      "queued_at": null
-    },
-    "777cabc6a3b5abc5001c": {
-      "id": "777cabc6a3b5abc5001c",
-      "title": "Program Coordinator - Adult's with Intellectual Disability Day Program",
-      "company": "Point Of Hope Inc.",
-      "location": "New Castle, DE, USA",
-      "category": "Reservations and Travel",
-      "site": "indeed",
-      "job_url": "https://www.indeed.com/viewjob?jk=9a5562fd842acaa4",
-      "job_url_direct": "",
-      "description": "**Position Summary**\n\nThe Program Coordinator is responsible for the daily oversight, coordination, and quality assurance of services provided within the adult day program. This role ensures that programming, staffing, documentation, and participant support are delivered in accordance with Person Centered Plan (PCP), organizational policies, and applicable state and regulatory requirements. The Program Coordinator serves as a key liaison between participants, staff, families, and leadership, while modeling professionalism, accountability, and person-centered care.\n\n**Essential Duties and Responsibilities**\n\n**Participant Services & Program Oversight**\n\n* Ensure participants receive services consistent with their individualized service plans, goals, and assessed needs\n* Monitor participant engagement, behavior, and overall well-being\n* Implement and reinforce approved behavioral support strategies\n* Ensure services are delivered in a person-centered, respectful, and dignified manner\n* Oversee daily activities, therapeutic programming, vocational supports, and community outings\n\n**Daily Operations & Supervision**\n\n* Oversee daily program operations and ensure smooth workflow\n* Assign staff based on participant needs, staffing ratios, and program demands\n* Conduct daily walk-throughs to ensure safety, cleanliness, and readiness of program spaces\n* Address operational issues in real time to maintain continuity of services\n* Provide coverage during staffing shortages as needed\n\n**Staff Supervision & Leadership**\n\n* Supervise and support Direct Support Professionals (DSPs) and program staff\n* Provide coaching, guidance, and on-the-job training\n* Monitor staff performance, attendance, and adherence to policies\n* Address performance concerns through corrective action when appropriate\n* Promote teamwork, accountability, and a positive work environment\n\n**Documentation & Compliance**\n\n* Ensure all documentation is completed accurately, timely, and in compliance with regulatory standards\n* Review and submit incident reports, progress notes, attendance records, and outing documentation\n* Maintain organized program records and participant files\n* Assist with audits, monitoring visits, and corrective action plans\n* Ensure staff documentation meets organizational and funder requirements\n\n**Health, Safety & Risk Management**\n\n* Ensure participant and staff safety at all times\n* Respond appropriately to incidents, accidents, or medical concerns\n* Enforce emergency procedures and safety protocols\n* Monitor supervision levels and environmental safety\n* Support medication administration and health-related protocols as applicable\n\n**Communication & Collaboration**\n\n* Communicate effectively with families, residential providers, case managers, and internal departments\n* Provide regular updates to leadership regarding program needs, concerns, or incidents\n* Serve as a point of contact for day-to-day program operations\n\n**Administrative & Organizational Responsibilities**\n\n* Assist with scheduling and staffing coordination\n* Support onboarding and orientation of new staff\n* Assist with planning special events, workshops, and themed programming\n* Maintain confidentiality and professionalism at all times.\n\n**Leadership & Program Development**\n\n* Model ethical behavior and professional standards\n* Support continuous quality improvement initiatives\n* Identify opportunities for program enhancement and efficiency\n* Uphold organizational mission, values, and policies\n\n**Qualifications**\n\n**Education**\n\n* High school diploma or equivalent required\n* Associate\u2019s or Bachelor\u2019s degree in Human Services, Social Work, Psychology, or related field preferred\n\n**Experience**\n\n* Minimum of 2 years of experience working with adults with intellectual/developmental disabilities, brain injury, or similar populations\n* Prior supervisory or leadership experience preferred\n\n**Knowledge, Skills, and Abilities**\n\n* Strong understanding of person-centered practices\n* Knowledge of regulatory and compliance requirements for adult day services\n* Excellent organizational, communication, and time-management skills\n* Ability to manage multiple priorities in a fast-paced environment\n* Effective problem-solving and conflict-resolution skills\n* Proficiency in documentation systems and basic computer applications\n\n**Physical & Work Requirements**\n\n* Ability to stand, walk, bend, and assist participants as needed\n* Ability to respond quickly in emergency situations\n* Ability to lift up to 50 pounds with or without accommodation\n* Must be able to work a flexible schedule as program needs require\n\n**Additional Requirements**\n\n* Valid driver\u2019s license and acceptable driving record (if applicable)\n* Ability to pass background checks, clearances, and required training\n* CPR/First Aid certification (or ability to obtain within required timeframe)\n\n**Job Type: Full-time**\n\n**Benefits:**\n\n* 401(k)\n* Dental insurance\n* Paid time off\n* Vision insurance\n\n**Experience:**\n\n* Supervising Experience: 2 years (Required)\n\n**Work Location:** In person\n\nPay: From $22.00 per hour\n\nBenefits:\n\n* 401(k) matching\n* Dental insurance\n* Paid time off\n* Vision insurance\n\nWork Location: In person",
-      "salary": "\ud83d\udcb0 22.0 USD/hourly",
-      "match_score": 90,
-      "matched_terms": [
-        "associate",
-        "scheduling",
-        "administrative",
-        "coordinator",
-        "staffing",
-        "documentation",
-        "operations"
-      ],
-      "queued_at": null
-    },
-    "a7a646ecca70456ec51a": {
-      "id": "a7a646ecca70456ec51a",
-      "title": "Part-Time Remote Arcade Operations Manager",
-      "company": "AGS Holdings VII, LLC - Series AGS 5014 LLC",
-      "location": "Remote, USA",
-      "category": "Reservations and Travel",
-      "site": "indeed",
-      "job_url": "https://www.indeed.com/viewjob?jk=13c7ef1a30e224e5",
-      "job_url_direct": "",
-      "description": "**Part-Time Remote Arcade Operations Manager**\n\nCompany: AGS Holdings VII, LLC - Series AGS 5014 LLC\n\nWork arrangement: Remote - United States\n\nPay: $25-$35 per hour, depending on relevant experience.\n\nExpected workload: Approximately 10-20 hours per week, with any additional hours agreed in advance.\n\nStart date: To be agreed during hiring as machine placement and operating arrangements are finalized.\n\nAbout the role\n\nWe are seeking a reliable, organized part-time manager to support the launch and ongoing operation of one arcade game machine at a host location. You will work remotely with the owner, venue staff, equipment supplier, and local service providers to keep communication clear and operational issues moving toward resolution.\n\nThe role reports directly to the owner. The weekly workload focuses on practical follow-up, recordkeeping, and coordination. Physical inspections and repairs will be coordinated through venue staff and local technicians.\n\nResponsibilities\n\n- Coordinate launch details, venue contacts, and service arrangements as the machine is placed into operation.\n\n- Check available machine-status and revenue reports, follow up with venue staff, and flag downtime or unusual activity.\n\n- Coordinate troubleshooting, warranty requests, maintenance, and repair visits with the supplier and local technicians.\n\n- Obtain service quotes and owner approval for expenses, then track work through completion.\n\n- Maintain an accurate log of operational issues, service activity, invoices, and your own work time.\n\n- Work with the parent company's administrative team to obtain reports and resolve missing operational information.\n\n- Send the owner a concise weekly update covering machine status, reported revenue, expenses, outstanding issues, and recommended next steps.\n\nQualifications\n\n- Strong organization, dependable follow-through, and clear written and verbal communication.\n\n- Experience coordinating vendors, service appointments, equipment operations, or similar administrative work.\n\n- Comfortable using email, spreadsheets, online dashboards, and shared records.\n\n- Able to work independently, handle business information confidentially, and escalate issues promptly.\n\n- Arcade, vending, amusement equipment, or field-service experience is helpful.\n\nWorking arrangements\n\nThe weekly schedule and response expectations will be agreed with the owner. The owner approves spending, contracts, and major operating decisions. The parent company provides centralized accounting and administrative services; this role supplies operational information and follows up on issues.\n\nHow to apply\n\nApply through the job platform with your resume or a brief summary of relevant experience, weekly availability, and an example of how you coordinated a service issue or vendor repair.\n\nPay: $25.00 - $35.00 per hour\n\nExpected hours: 10.0 \u2013 20.0 per week\n\nWork Location: Remote",
-      "salary": "\ud83d\udcb0 25.0\u201335.0 USD/hourly",
-      "match_score": 89,
-      "matched_terms": [
-        "appointment",
-        "administrative",
-        "troubleshooting",
-        "remote",
-        "operations",
-        "pay \u2265 $16/hr"
-      ],
-      "queued_at": null
-    },
-    "64346dd4aff8d2bc34e5": {
-      "id": "64346dd4aff8d2bc34e5",
-      "title": "Dir of Nursing Long Term Care",
-      "company": "Good Shepherd Rehabilitation",
-      "location": "Bethlehem, PA, USA",
-      "category": "Reservations and Travel",
-      "site": "indeed",
-      "job_url": "https://www.indeed.com/viewjob?jk=a3b6c0ef14c2abd9",
-      "job_url_direct": "https://pm.healthcaresource.com/CS/goodshepherdrehab/#/job/12289?source=Indeed",
-      "description": "**To learn more text \"RN - Good Shepherd\" to 484-894-1659**\n\n**Good Shepherd Home \u2013 Bethlehem is for individuals 18 years of age and older requiring residential nursing care. Primary diagnoses served include, but are not limited to, cerebral palsy, muscular dystrophy, quadriplegia, Multiple Sclerosis, traumatic brain injury and spina bifida. Each resident and his or her family are active participants in the development of a care plan.**\n\n* **JOB SUMMARY**\n\n  + Serves as the leader, with day-to-day responsibility for the management and operation of the facility and works as a liaison between governing bodies, medical staff, and all staff members, residents, families, and the community. Directs health care services by planning, implementing, controlling, and evaluating health care delivery programs and operations. The Director of Nursing (DON) has the overall responsibility and is accountable for nursing practices in his/her area of responsibility. This position reports to the Senior Vice President and Chief Nursing Officer, The DON works collaboratively with Administration to operate their respective service line. The DON will foster the mission and core values of the GSRN in their daily practice.\n* **ESSENTIAL FUNCTIONS**\n\n  + MANAGEMENT SKILLS\n\n    - Leads daily operations for the nursing department\n    - Recruits, selects, interviews, orients & trains staff\n    - Maintains appropriate & adequate staffing ratios\n    - Maintains a safe, secure, & legal work environment\n    - Facilitates staff growth & development via meaningful, objective feedback\n    - Coaches, counsels, & implements corrective action plans\n    - Equitable enforcement of GSRN policies & procedures\n    - Communicates through effective written and verbal communication skills\n    - Implements plans & strategies to assure productivity standards are met\n    - Establishes site strategic goals that are in line with corporate strategic goals\n    - Contributes & works toward financial objectives\n    - Prepares an annual site operational budget\n    - Develops plans/takes corrective action to address financial variances\n    - Leads action to achieve departmental goals and objectives in area of responsibility\n    - Monitors/analyzes/resolves metrics (i.e. Press Ganey, FIM, productivity, etc.)\n    - Develops leadership skills\n    - Controls expenses\n    - Routinely communicates GSRN, site specific information to associates\n    - Markets programs and referral development\n    - Serves as clinical resource\n  + FACILITATES STAFF RESULTS\n\n    - Communicates job expectations\n    - Supervises, trains, and evaluates nursing managers and their ability to lead their direct reports\n    - Plans, monitors, and appraises job results\n    - Develops and implements nursing policies and procedures\n    - Coaches, counsels, and disciplines employees\n    - Develops, coordinates, and enforces systems, policies, procedures, and productivity standards.\n  + ESTABLISHES DEPARTMENTAL STRATEGIC GOALS\n\n    - Gathers pertinent business, financial, service, and operations information\n    - Identifies and evaluates operational trends and options;\n    - Selects a course of action\n    - Defines objectives\n    - Evaluates outcomes.\n  + CONTRIBUTES AND WORKS TOWARDS FINANCIAL OBJECTIVES\n\n    - Forecasts business and clinical requirements\n    - Prepares and manages an annual budget\n    - Analyzes operational variances\n    - Develops and implements corrective action plans\n    - Maximizes operational efficiency and productivity.\n  + DELIVERS QUALITY CARE\n\n    - Enforces quality and customer service standards\n    - Sets the nursing staffing requirements based on acuity, specialty, volumes\n    - Analyzes and resolves quality and customer service problems\n    - Identifies clinical and business trends\n    - Investigates and trends patient/resident complaints to improve outcomes\n    - Recommends system improvements\n    - Integrates the elements of examination, evaluation, diagnosis, prognosis and intervention to optimize outcomes.\n    - Demonstrates evidence-based decision making when addressing practice changes\n  + DOCUMENTATION\n\n    - Uses objective measurements appropriate to substantiate care\n    - Completes documentation on the date of service\n    - Interventions selected match treatment delivered & meet regulatory standards (IE 3 hr. rule, 8 min. rule)\n    - Documentation substantiates charges selected\n    - Documentation meets clinical policy & procedure guidelines (frequency, timeliness-weekly/monthly notes & discharge instructions)\n    - Monitors documentation of staff and, assures adherence to policies and standards\n  + DEVELOPS AND ENHANCES PROFESSIONAL KNOWLEDGE AND SKILLS\n\n    - Coordinates and/or provides learning experiences for professional development of staff\n    - Reviews professional publications\n    - Benchmarks state-of-the-art practices\n    - Participates in professional societies / organizations\n  + CONTRIBUTES TO TEAM EFFORT\n\n    - Investigates opportunities for new lines of service & implements as appropriate\n    - Collaborates with physician, administrators and other stakeholders to achieve organizational goals\n    - Demonstrates flexibility to help others\n    - Staff & student development\n    - Collaborates with other managers & associates throughout GSRN\n    - Embraces change and promotes positive work environment\n  + PROTECTS PATIENT INFORMATION AND CONFIDENTIALITY\n\n    - Secures all information in confidential space\n    - Oversees and follows compliance of confidentiality policies\n  + PROMOTES SAFE AND CLEAN WORKING ENVIRONMENT\n\n    - Promotes Patient/Resident safety through a Just Culture in the workplace\n    - Complies with policies and procedures, rules and regulations governing environment of care and patient safety.\n    - Fosters an inclusive workplace where diversity, culture and inclusion are valued\n    - Ensure that each staff member is properly certified and abides by the standards for care established by our organization and state and federal laws\n  + COMPLIES WITH FEDERAL, STATE, AND LOCAL REQUIREMENTS\n\n    - Complies with existing and new legislation\n    - Ensures that all regulations, and standards are followed at the federal, state and local levels\n    - Anticipates future legislation\n    - Enforces adherence to requirements\n* **QUALIFICATIONS**\n\n  + ***To perform this job successfully, an individual must be able to perform each essential duty satisfactorily. The requirements listed below are representative of the knowledge, skill, and/or ability required. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions.***\n\n    - **Education**\n\n      * Bachelor of Science in Nursing (BSN) is required.\n      * Master of Science in Nursing (MSN) or other healthcare is strongly preferred.\n    - **Work Experience**\n\n      * 5-7 years of of nursing experience are required.\n      * 3-5 years of prior managerial experience required\n    - **Licenses / Certifications**\n\n      * Must have an active registered nurse (RN) license in PA.\n      * Certified NE-BC or CNEL within 3 years of hire\n      * Certified Nursing Director for Long term Care locations within 3 years of hire (Long Term Care site specific)\n      * Basic Life Support / CPR, as a healthcare provider, per the American Heart Association required\n\n  \nLocation: Good Shepherd Rehabilitation \u00b7 Bethlehem LTC GS Home - Patient Care Delivery  \nSchedule: Full Time (40 hrs/wk), Day Shift - 8 hours, 8:00am - 4:30pm",
-      "salary": "",
-      "match_score": 87,
-      "matched_terms": [
-        "customer service",
-        "representative",
-        "associate",
-        "staffing",
-        "documentation",
-        "operations"
-      ],
-      "queued_at": null
-    },
     "4a3959110afef9220efc": {
       "id": "4a3959110afef9220efc",
       "title": "Human Resources Manager",
@@ -5351,6 +5008,340 @@
       "matched_terms": [
         "representative",
         "pay \u2265 $16/hr"
+      ],
+      "queued_at": null
+    },
+    "c26fda6df27d90b024c7": {
+      "id": "c26fda6df27d90b024c7",
+      "title": "SVP Commercial Operations",
+      "company": "Quality Discount Press Parts & Equipment",
+      "location": "Egg Harbor Township, NJ, USA",
+      "category": "Workforce and Recruiting",
+      "site": "indeed",
+      "job_url": "https://www.indeed.com/viewjob?jk=9d39d5911d4db536",
+      "job_url_direct": "",
+      "description": "**Overview**\n\nPOSITION SUMMARY\n\nQ360 Group is seeking a Senior Vice President of Commercial Operations to lead its commercial organization and accelerate organic growth across the flexographic printing and packaging market. The SVP will own the full sales strategy for consumables, parts and equipment, building a high-performing, analytically driven team that deepens customer relationships and wins new business.\n\nAs a member of the executive leadership team reporting directly to the CEO, this leader will translate company strategy into a scalable revenue engine, set the standard for sales excellence, and serve as the senior voice of the customer inside Q360 Group. The role also leads commercial operations, including sales operations, pricing, customer service, marketing and commercial analytics.\n\nKEY RESPONSIBILITIES\n\nStrategy and Growth\n\n\u25a0Develop and execute a multi-year sales strategy that delivers sustained organic revenue and margin growth.\n\n\u25a0Identify and prioritize growth opportunities by segment, region, product line and customer, across consumables, parts, service and capital equipment.\n\n\u25a0Partner with the CEO and executive team on annual budgeting, monthly forecasting and go-to-market planning.\n\n\u25a0Drive sales team on outbound selling, account penetration, cross-selling and attachment rate between consumables, parts and equipment to grow share of wallet.\n\nTeam Leadership and Scale\n\n\u25a0Lead, coach and scale the sales organization, including outside sales, inside sales and technical sales/service specialists.\n\n\u25a0Recruit and retain top talent; build a bench and clear career paths.\n\n\u25a0Design territories, coverage models, quotas and incentive compensation plans that reward profitable growth.\n\n\u25a0Establish a performance culture built on accountability, clear expectations and consistent coaching.\n\nAnalytics and Sales Operations\n\n\u25a0Align with CEO vision to build a data-driven sales operating rhythm: pipeline reviews, forecasting cadence, KPI dashboards and win/loss analysis.\n\n\u25a0Use CRM and BI tools to measure productivity, pricing effectiveness, customer profitability and pipeline health.\n\n\u25a0Apply analytics to set targets, allocate resources and spot risks and opportunities early.\n\n\u25a0Work with sales team to roll up accurate, timely revenue forecasts to the CEO and leadership team.\n\nCommercial Operations\n\n\u25a0Sales Operations: Own CRM administration, territory and account assignment, quota setting, incentive compensation administration and sales process standards.\n\n\u25a0Pricing: Set pricing strategy and governance for consumables and equipment, including discount authority, contract pricing and margin management.\n\n\u25a0Customer Service and Inside sales: Lead order management, quoting and customer support so customers get fast, accurate service from quote to delivery. Drive lower cost to serve through use of web sales portal\n\n\u25a0Marketing: Direct portfolio expansion, product marketing, trade shows, e-campaigns and lead generation that feed the sales pipeline.\n\n\u25a0Commercial Analytics: Partner with finance to build and lead the reporting and BI function that supplies dashboards, forecasts and customer and product profitability insight.\n\n\u25a0AI Driven Systems and Process Improvement: Utilize AI to drive adoption and continuous improvement of commercial tools and quote-to-cash processes, working with finance and IT.\n\nCustomer and Market Relationships\n\n\u25a0Personally own and expand executive relationships with key converters, printers, brand owners and strategic accounts.\n\n\u25a0Lead negotiation of major contracts, capital equipment deals and long-term supply agreements.\n\n\u25a0Represent Q360 Group at industry events and associations (e.g., FTA, Labelexpo, PRINTING United).\n\n\u25a0Bring market and competitor insight back to product, marketing, operations and service teams.\n\n\u25a0Partner with CEO to identify M&A opportunities\n\nCross-functional Partnership\n\n\u25a0Work closely with finance, marketing, product development, technical service, inside sales and operations to align pricing, product launches, inventory and customer experience.\n\n\u25a0Improve and ensure a seamless handoff from equipment sale to installation, training and recurring consumables supply.\n\nREQUIRED QUALIFICATIONS\n\n\u25a015+ years of B2B sales experience, including 7+ years in senior sales leadership roles.\n\n\u25a0Deep experience in the flexographic printing and packaging market (labels, flexible packaging, corrugated or folding carton).\n\n\u25a0Proven success leading teams that sell both consumables (e.g., plates, inks, tapes, sleeves, anilox, blades) and capital equipment.\n\n\u25a0Deep, active relationships with converters, printers, trade shops and brand owners across the flexo value chain.\n\n\u25a0Documented record of driving sales performance through analytics: KPI design, pipeline management, forecasting accuracy and data-led coaching.\n\n\u25a0Demonstrated success scaling a sales organization \u2014 hiring, structuring and developing teams through periods of growth.\n\n\u25a0Track record of delivering consistent organic revenue growth, with quantifiable results.\n\n\u25a0Strong command of CRM and BI tools (e.g., Salesforce, Dynamics, Power BI).\n\n\u25a0Experience leading commercial operations functions, such as sales operations, pricing, customer service and marketing.\n\n\u25a0Bachelor's degree required.\n\nPREFERRED QUALIFICATIONS AND LEADERSHIP COMPETENCIES\n\nPreferred\n\n\u25a0MBA or advanced degree.\n\n\u25a0Experience in a distribution or multi-line supplier model.\n\n\u25a0Background in a private equity\u2013backed or high-growth environment.\n\n\u25a0Experience integrating acquired sales teams or territories.\n\nLeadership Competencies\n\n\u25a0Results-driven and Execution Edge: Loves to win. Sets ambitious targets and consistently hits them.\n\n\u25a0Analytical: makes decisions from data and builds that discipline in others.\n\n\u25a0Talent Builder: attracts, develops and retains high performers.\n\n\u25a0Customer-Centric: earns trust as a long-term partner, not a vendor.\n\n\u25a0Executive Presence: communicates clearly with the CEO, board, customers and front-line sellers.\n\n\u25a0Collaborative: works across functions to win as one company.\n\nCOMPENSATION AND LOGISTICS\n\n\u25a0Compensation: Competitive base salary, performance bonus, benefits and long term compensation. [Range to be confirmed]\n\n\u25a0Location: [To be confirmed \u2014 HQ / remote / hybrid]\n\n\u25a0Travel: Significant travel to customers, trade shows and company sites. [Estimated %]\n\nABOUT Q360 GROUP\n\nQ360 Group (formerly QDPP&E) exists to keep presses running and people productive through quality parts, responsive expertise and a relentless commitment to uptime. Building on a legacy of more than 30 years, we serve flexographic and narrow-web printing operations, particularly label and packaging converters, with aftermarket press parts, consumables and equipment. As a platform company, we are growing both organically and through acquisition.\n\nOur vision is to become the industry\u2019s most trusted, technology-enabled source for press parts and consumables, known for effortless replenishment, unbeatable turnaround times and customer relationships that are truly partnership-driven.\n\nBuilt on Trust. Rooted in Know-How. Driven by Progress. Powered by Partnership.\n\nPay: From $80,000.00 per year\n\nBenefits:\n\n* 401(k)\n* 401(k) matching\n* Dental insurance\n* Health insurance\n* Paid time off\n* Vision insurance\n\nWork Location: Hybrid remote in Egg Harbor Township, NJ 08234",
+      "salary": "\ud83d\udcb0 80000.0 USD/yearly",
+      "match_score": 99,
+      "matched_terms": [
+        "customer service",
+        "inside sales",
+        "base salary",
+        "customer support",
+        "specialist",
+        "remote",
+        "operations"
+      ],
+      "queued_at": null
+    },
+    "6a569cb8eaf7f436c4fb": {
+      "id": "6a569cb8eaf7f436c4fb",
+      "title": "Inside Sales & Estimating Coordinator \u2013 Pavement Maintenance",
+      "company": "1-800-Striper of Fort Myers & Naples",
+      "location": "Remote, USA",
+      "category": "Customer Success",
+      "site": "indeed",
+      "job_url": "https://www.indeed.com/viewjob?jk=d5f25c5b05897890",
+      "job_url_direct": "",
+      "description": "**1-800-STRIPER of Fort Myers & Naples**  \n**Location:** Work from home. Candidates in the Fort Myers\u2013Naples area of Southwest Florida are preferred. Qualified applicants who live elsewhere are welcome to apply.  \n**Pay:** $18\u2013$25 per hour, depending on experience, plus a phone and internet stipend.  \n**Start date:** Full-time starting Monday, January 4, 2027. Optional paid, part-time training is available in December.\n\n**About the role**\n\nYour primary goal is to **generate new business**. You\u2019ll call property managers, commercial property owners, and general contractors across Southwest Florida to find out what projects are coming up and earn the opportunity to quote. Our pavement maintenance services include sealcoating, crack repair, asphalt patching, striping, signage, and wheel stop installation.\n\nWe\u2019re looking for a self-motivated, results-driven person who takes initiative and enjoys working independently. You\u2019ll plan your day, make outbound calls, prepare proposals, and follow up with customers. Success means finding projects to bid, getting accurate proposals into customers\u2019 hands, and working with the owner to win the work.\n\n**What you\u2019ll do**\n\n* Make outbound sales calls daily to introduce our services, reach decision-makers, and identify upcoming projects.\n* Prepare takeoffs from plans, photos, and field measurements. Depending on the job, you might calculate square footage for sealcoating, measure linear feet of crack repair, or count parking lines, signs, and wheel stops.\n* Build and send proposals in Jobber. Follow up by phone and email to get feedback, answer questions, and ask for the work.\n* Work directly with the owner on technical questions, pricing discussions, and closing deals.\n* Respond to customer inquiries, document conversations in Jobber, and follow through when you promise to call someone back.\n* Assist with permit paperwork and track submissions. As the role develops, you may also help with job scheduling updates, customer communication, and invoicing.\n\n**What you\u2019ll bring**\n\n* Confidence making cold calls, the ability to handle rejection professionally, and persistence when a prospect asks you to call back later.\n* The ability to manage your own schedule, set aside time for prospecting, and keep multiple proposals moving without daily reminders.\n* Your own reliable computer and internet connection, plus the ability to work independently with email, spreadsheets, PDFs, and online software.\n* Clear communication and attention to detail. You double-check quantities, pricing, and scope before sending a proposal.\n\nExperience in a trade or service business is helpful. Familiarity with civil or site plans is a plus. We\u2019ll teach you our services, plan-reading basics, takeoffs, and pricing. Prior pavement maintenance experience is optional.\n\n**Performance bonuses**\n\nThis position is eligible for discretionary performance bonuses.\n\nPay: $18.00 - $25.00 per hour\n\nExpected hours: 30.0 \u2013 45.0 per week\n\nApplication Question(s):\n\n* How often have you made outbound sales calls to prospective customers, and how comfortable are you making those calls daily?\n* Do you have your own reliable computer and internet connection for remote work, and can you use email, spreadsheets, and PDFs independently? A yes or no is fine. If any part is new to you, please note which.\n* Which parts of quoting have you personally handled: gathering project details, measuring or counting quantities, preparing and sending estimates, or calling customers to follow up? Just list the tasks you\u2019ve done. If you\u2019re new to quoting, write \u201cnew to quoting.\u201d\n\nWork Location: Remote",
+      "salary": "\ud83d\udcb0 18.0\u201325.0 USD/hourly",
+      "match_score": 89,
+      "matched_terms": [
+        "inside sales",
+        "scheduling",
+        "coordinator",
+        "remote",
+        "pay \u2265 $16/hr"
+      ],
+      "queued_at": null
+    },
+    "53ade42b39b441fd2d14": {
+      "id": "53ade42b39b441fd2d14",
+      "title": "Executive Recruiting Coordinator - Associate - EY Global Delivery Services",
+      "company": "EY",
+      "location": "Buenos Aires, Buenos Aires Province, Argentina",
+      "category": "Workforce and Recruiting",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4454926983",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 72,
+      "matched_terms": [
+        "associate",
+        "coordinator",
+        "recruiting"
+      ],
+      "queued_at": null
+    },
+    "ec60dbb2bf96d6cc2df4": {
+      "id": "ec60dbb2bf96d6cc2df4",
+      "title": "Advanced Associate, Customer Service",
+      "company": "Pearson",
+      "location": "Malaysia",
+      "category": "Customer Success",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4481905067",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 69,
+      "matched_terms": [
+        "customer service",
+        "associate"
+      ],
+      "queued_at": null
+    },
+    "68af02da561b1e64e3ee": {
+      "id": "68af02da561b1e64e3ee",
+      "title": "Legal Recruiting Coordinator",
+      "company": "Morgan, Lewis & Bockius LLP",
+      "location": "Pittsburgh, PA, USA",
+      "category": "Workforce and Recruiting",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4489355185",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 69,
+      "matched_terms": [
+        "coordinator",
+        "recruiting"
+      ],
+      "queued_at": null
+    },
+    "7592945f8fdf47cbed40": {
+      "id": "7592945f8fdf47cbed40",
+      "title": "Talent Operations Specialist - Onboarding & Recruiting",
+      "company": "TalentHop",
+      "location": "USA",
+      "category": "Workforce and Recruiting",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4496421175",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 69,
+      "matched_terms": [
+        "specialist",
+        "recruiting",
+        "operations"
+      ],
+      "queued_at": null
+    },
+    "3315ad6df446ab2c7f64": {
+      "id": "3315ad6df446ab2c7f64",
+      "title": "Customer Service Coordinator",
+      "company": "Vistry Group",
+      "location": "Exeter, England, UK",
+      "category": "Customer Success",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4496198583",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 67,
+      "matched_terms": [
+        "customer service",
+        "coordinator"
+      ],
+      "queued_at": null
+    },
+    "edeac37f3becebc69137": {
+      "id": "edeac37f3becebc69137",
+      "title": "Customer Service Coordinator",
+      "company": "Vistry Group",
+      "location": "Basingstoke, England, UK",
+      "category": "Customer Success",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4496406556",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 67,
+      "matched_terms": [
+        "customer service",
+        "coordinator"
+      ],
+      "queued_at": null
+    },
+    "f629814decda589f0452": {
+      "id": "f629814decda589f0452",
+      "title": "Special Markets Customer Service _- Customer Service Coordinator",
+      "company": "Standard Motor Products",
+      "location": "Independence, KS, USA",
+      "category": "Customer Success",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4481937875",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 67,
+      "matched_terms": [
+        "customer service",
+        "coordinator"
+      ],
+      "queued_at": null
+    },
+    "0ae7ce26e55e38a83ad2": {
+      "id": "0ae7ce26e55e38a83ad2",
+      "title": "Customer Care Coordinator-Denver, CO Req# 313",
+      "company": "Lifeway Mobility",
+      "location": "Denver, CO, USA",
+      "category": "Customer Success",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4496411609",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 65,
+      "matched_terms": [
+        "customer care",
+        "coordinator"
+      ],
+      "queued_at": null
+    },
+    "c550dd6f65a66f20e125": {
+      "id": "c550dd6f65a66f20e125",
+      "title": "Recruiting Coordinator",
+      "company": "The Fountain Group",
+      "location": "Frisco, TX, USA",
+      "category": "Workforce and Recruiting",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4498971530",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 65,
+      "matched_terms": [
+        "coordinator",
+        "recruiting"
+      ],
+      "queued_at": null
+    },
+    "c3d58a0bc15ba1281a3a": {
+      "id": "c3d58a0bc15ba1281a3a",
+      "title": "Recruiting Coordinator",
+      "company": "Pebl",
+      "location": "Colombia",
+      "category": "Workforce and Recruiting",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4487693795",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 65,
+      "matched_terms": [
+        "coordinator",
+        "recruiting"
+      ],
+      "queued_at": null
+    },
+    "d46adea58851c9120977": {
+      "id": "d46adea58851c9120977",
+      "title": "Recruiting Coordinator",
+      "company": "Datadog",
+      "location": "Boston, MA, USA",
+      "category": "Workforce and Recruiting",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4475301005",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 65,
+      "matched_terms": [
+        "coordinator",
+        "recruiting"
+      ],
+      "queued_at": null
+    },
+    "90bb22d82bff245ba08c": {
+      "id": "90bb22d82bff245ba08c",
+      "title": "Recruiting Coordinator",
+      "company": "Factory",
+      "location": "San Francisco, CA, USA",
+      "category": "Workforce and Recruiting",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4475082411",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 65,
+      "matched_terms": [
+        "coordinator",
+        "recruiting"
+      ],
+      "queued_at": null
+    },
+    "e85eed6faee95fd98e0e": {
+      "id": "e85eed6faee95fd98e0e",
+      "title": "Recruiting Coordinator, Palo Alto",
+      "company": "Quince",
+      "location": "Palo Alto, CA, USA",
+      "category": "Workforce and Recruiting",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4464886622",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 65,
+      "matched_terms": [
+        "coordinator",
+        "recruiting"
+      ],
+      "queued_at": null
+    },
+    "d5e6a0b4a326b7f103ba": {
+      "id": "d5e6a0b4a326b7f103ba",
+      "title": "Recruiting Coordinator",
+      "company": "Carrier Enterprise",
+      "location": "Orlando, FL, USA",
+      "category": "Workforce and Recruiting",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4491237301",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 65,
+      "matched_terms": [
+        "coordinator",
+        "recruiting"
+      ],
+      "queued_at": null
+    },
+    "d41456387ce98eb426df": {
+      "id": "d41456387ce98eb426df",
+      "title": "Talent Acquisition Coordinator",
+      "company": "Emirates NBD Egypt",
+      "location": "Cairo, Egypt",
+      "category": "Workforce and Recruiting",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4497779668",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 64,
+      "matched_terms": [
+        "coordinator",
+        "talent acquisition"
+      ],
+      "queued_at": null
+    },
+    "6479e8d63ff1971e09a8": {
+      "id": "6479e8d63ff1971e09a8",
+      "title": "Bilingual Talent Acquisition & Onboarding Coordinator",
+      "company": "Toromont Cat",
+      "location": "Vaughan, Ontario, Canada",
+      "category": "Workforce and Recruiting",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4483346052",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 64,
+      "matched_terms": [
+        "coordinator",
+        "talent acquisition"
       ],
       "queued_at": null
     }
