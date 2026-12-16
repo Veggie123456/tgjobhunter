@@ -1,342 +1,8 @@
 {
   "offset": 843503515,
-  "search_cursor": 95,
+  "search_cursor": 115,
   "apply_queue": {},
   "alert_jobs": {
-    "6a569cb8eaf7f436c4fb": {
-      "id": "6a569cb8eaf7f436c4fb",
-      "title": "Inside Sales & Estimating Coordinator \u2013 Pavement Maintenance",
-      "company": "1-800-Striper of Fort Myers & Naples",
-      "location": "Remote, USA",
-      "category": "Customer Success",
-      "site": "indeed",
-      "job_url": "https://www.indeed.com/viewjob?jk=d5f25c5b05897890",
-      "job_url_direct": "",
-      "description": "**1-800-STRIPER of Fort Myers & Naples**  \n**Location:** Work from home. Candidates in the Fort Myers\u2013Naples area of Southwest Florida are preferred. Qualified applicants who live elsewhere are welcome to apply.  \n**Pay:** $18\u2013$25 per hour, depending on experience, plus a phone and internet stipend.  \n**Start date:** Full-time starting Monday, January 4, 2027. Optional paid, part-time training is available in December.\n\n**About the role**\n\nYour primary goal is to **generate new business**. You\u2019ll call property managers, commercial property owners, and general contractors across Southwest Florida to find out what projects are coming up and earn the opportunity to quote. Our pavement maintenance services include sealcoating, crack repair, asphalt patching, striping, signage, and wheel stop installation.\n\nWe\u2019re looking for a self-motivated, results-driven person who takes initiative and enjoys working independently. You\u2019ll plan your day, make outbound calls, prepare proposals, and follow up with customers. Success means finding projects to bid, getting accurate proposals into customers\u2019 hands, and working with the owner to win the work.\n\n**What you\u2019ll do**\n\n* Make outbound sales calls daily to introduce our services, reach decision-makers, and identify upcoming projects.\n* Prepare takeoffs from plans, photos, and field measurements. Depending on the job, you might calculate square footage for sealcoating, measure linear feet of crack repair, or count parking lines, signs, and wheel stops.\n* Build and send proposals in Jobber. Follow up by phone and email to get feedback, answer questions, and ask for the work.\n* Work directly with the owner on technical questions, pricing discussions, and closing deals.\n* Respond to customer inquiries, document conversations in Jobber, and follow through when you promise to call someone back.\n* Assist with permit paperwork and track submissions. As the role develops, you may also help with job scheduling updates, customer communication, and invoicing.\n\n**What you\u2019ll bring**\n\n* Confidence making cold calls, the ability to handle rejection professionally, and persistence when a prospect asks you to call back later.\n* The ability to manage your own schedule, set aside time for prospecting, and keep multiple proposals moving without daily reminders.\n* Your own reliable computer and internet connection, plus the ability to work independently with email, spreadsheets, PDFs, and online software.\n* Clear communication and attention to detail. You double-check quantities, pricing, and scope before sending a proposal.\n\nExperience in a trade or service business is helpful. Familiarity with civil or site plans is a plus. We\u2019ll teach you our services, plan-reading basics, takeoffs, and pricing. Prior pavement maintenance experience is optional.\n\n**Performance bonuses**\n\nThis position is eligible for discretionary performance bonuses.\n\nPay: $18.00 - $25.00 per hour\n\nExpected hours: 30.0 \u2013 45.0 per week\n\nApplication Question(s):\n\n* How often have you made outbound sales calls to prospective customers, and how comfortable are you making those calls daily?\n* Do you have your own reliable computer and internet connection for remote work, and can you use email, spreadsheets, and PDFs independently? A yes or no is fine. If any part is new to you, please note which.\n* Which parts of quoting have you personally handled: gathering project details, measuring or counting quantities, preparing and sending estimates, or calling customers to follow up? Just list the tasks you\u2019ve done. If you\u2019re new to quoting, write \u201cnew to quoting.\u201d\n\nWork Location: Remote",
-      "salary": "\ud83d\udcb0 18.0\u201325.0 USD/hourly",
-      "match_score": 89,
-      "matched_terms": [
-        "inside sales",
-        "scheduling",
-        "coordinator",
-        "remote",
-        "pay \u2265 $16/hr"
-      ],
-      "queued_at": null
-    },
-    "53ade42b39b441fd2d14": {
-      "id": "53ade42b39b441fd2d14",
-      "title": "Executive Recruiting Coordinator - Associate - EY Global Delivery Services",
-      "company": "EY",
-      "location": "Buenos Aires, Buenos Aires Province, Argentina",
-      "category": "Workforce and Recruiting",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4454926983",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 72,
-      "matched_terms": [
-        "associate",
-        "coordinator",
-        "recruiting"
-      ],
-      "queued_at": null
-    },
-    "ec60dbb2bf96d6cc2df4": {
-      "id": "ec60dbb2bf96d6cc2df4",
-      "title": "Advanced Associate, Customer Service",
-      "company": "Pearson",
-      "location": "Malaysia",
-      "category": "Customer Success",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4481905067",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 69,
-      "matched_terms": [
-        "customer service",
-        "associate"
-      ],
-      "queued_at": null
-    },
-    "68af02da561b1e64e3ee": {
-      "id": "68af02da561b1e64e3ee",
-      "title": "Legal Recruiting Coordinator",
-      "company": "Morgan, Lewis & Bockius LLP",
-      "location": "Pittsburgh, PA, USA",
-      "category": "Workforce and Recruiting",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4489355185",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 69,
-      "matched_terms": [
-        "coordinator",
-        "recruiting"
-      ],
-      "queued_at": null
-    },
-    "7592945f8fdf47cbed40": {
-      "id": "7592945f8fdf47cbed40",
-      "title": "Talent Operations Specialist - Onboarding & Recruiting",
-      "company": "TalentHop",
-      "location": "USA",
-      "category": "Workforce and Recruiting",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4496421175",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 69,
-      "matched_terms": [
-        "specialist",
-        "recruiting",
-        "operations"
-      ],
-      "queued_at": null
-    },
-    "3315ad6df446ab2c7f64": {
-      "id": "3315ad6df446ab2c7f64",
-      "title": "Customer Service Coordinator",
-      "company": "Vistry Group",
-      "location": "Exeter, England, UK",
-      "category": "Customer Success",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4496198583",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 67,
-      "matched_terms": [
-        "customer service",
-        "coordinator"
-      ],
-      "queued_at": null
-    },
-    "edeac37f3becebc69137": {
-      "id": "edeac37f3becebc69137",
-      "title": "Customer Service Coordinator",
-      "company": "Vistry Group",
-      "location": "Basingstoke, England, UK",
-      "category": "Customer Success",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4496406556",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 67,
-      "matched_terms": [
-        "customer service",
-        "coordinator"
-      ],
-      "queued_at": null
-    },
-    "f629814decda589f0452": {
-      "id": "f629814decda589f0452",
-      "title": "Special Markets Customer Service _- Customer Service Coordinator",
-      "company": "Standard Motor Products",
-      "location": "Independence, KS, USA",
-      "category": "Customer Success",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4481937875",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 67,
-      "matched_terms": [
-        "customer service",
-        "coordinator"
-      ],
-      "queued_at": null
-    },
-    "0ae7ce26e55e38a83ad2": {
-      "id": "0ae7ce26e55e38a83ad2",
-      "title": "Customer Care Coordinator-Denver, CO Req# 313",
-      "company": "Lifeway Mobility",
-      "location": "Denver, CO, USA",
-      "category": "Customer Success",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4496411609",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 65,
-      "matched_terms": [
-        "customer care",
-        "coordinator"
-      ],
-      "queued_at": null
-    },
-    "c550dd6f65a66f20e125": {
-      "id": "c550dd6f65a66f20e125",
-      "title": "Recruiting Coordinator",
-      "company": "The Fountain Group",
-      "location": "Frisco, TX, USA",
-      "category": "Workforce and Recruiting",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4498971530",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 65,
-      "matched_terms": [
-        "coordinator",
-        "recruiting"
-      ],
-      "queued_at": null
-    },
-    "c3d58a0bc15ba1281a3a": {
-      "id": "c3d58a0bc15ba1281a3a",
-      "title": "Recruiting Coordinator",
-      "company": "Pebl",
-      "location": "Colombia",
-      "category": "Workforce and Recruiting",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4487693795",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 65,
-      "matched_terms": [
-        "coordinator",
-        "recruiting"
-      ],
-      "queued_at": null
-    },
-    "d46adea58851c9120977": {
-      "id": "d46adea58851c9120977",
-      "title": "Recruiting Coordinator",
-      "company": "Datadog",
-      "location": "Boston, MA, USA",
-      "category": "Workforce and Recruiting",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4475301005",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 65,
-      "matched_terms": [
-        "coordinator",
-        "recruiting"
-      ],
-      "queued_at": null
-    },
-    "90bb22d82bff245ba08c": {
-      "id": "90bb22d82bff245ba08c",
-      "title": "Recruiting Coordinator",
-      "company": "Factory",
-      "location": "San Francisco, CA, USA",
-      "category": "Workforce and Recruiting",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4475082411",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 65,
-      "matched_terms": [
-        "coordinator",
-        "recruiting"
-      ],
-      "queued_at": null
-    },
-    "e85eed6faee95fd98e0e": {
-      "id": "e85eed6faee95fd98e0e",
-      "title": "Recruiting Coordinator, Palo Alto",
-      "company": "Quince",
-      "location": "Palo Alto, CA, USA",
-      "category": "Workforce and Recruiting",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4464886622",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 65,
-      "matched_terms": [
-        "coordinator",
-        "recruiting"
-      ],
-      "queued_at": null
-    },
-    "d5e6a0b4a326b7f103ba": {
-      "id": "d5e6a0b4a326b7f103ba",
-      "title": "Recruiting Coordinator",
-      "company": "Carrier Enterprise",
-      "location": "Orlando, FL, USA",
-      "category": "Workforce and Recruiting",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4491237301",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 65,
-      "matched_terms": [
-        "coordinator",
-        "recruiting"
-      ],
-      "queued_at": null
-    },
-    "d41456387ce98eb426df": {
-      "id": "d41456387ce98eb426df",
-      "title": "Talent Acquisition Coordinator",
-      "company": "Emirates NBD Egypt",
-      "location": "Cairo, Egypt",
-      "category": "Workforce and Recruiting",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4497779668",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 64,
-      "matched_terms": [
-        "coordinator",
-        "talent acquisition"
-      ],
-      "queued_at": null
-    },
-    "6479e8d63ff1971e09a8": {
-      "id": "6479e8d63ff1971e09a8",
-      "title": "Bilingual Talent Acquisition & Onboarding Coordinator",
-      "company": "Toromont Cat",
-      "location": "Vaughan, Ontario, Canada",
-      "category": "Workforce and Recruiting",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4483346052",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 64,
-      "matched_terms": [
-        "coordinator",
-        "talent acquisition"
-      ],
-      "queued_at": null
-    },
-    "aae8311b75d6b7302380": {
-      "id": "aae8311b75d6b7302380",
-      "title": "Strategic Partnerships Manager",
-      "company": "Southern FiberLink Solutions",
-      "location": "Remote, USA",
-      "category": "Reservations and Travel",
-      "site": "indeed",
-      "job_url": "https://www.indeed.com/viewjob?jk=71a53b708c45140b",
-      "job_url_direct": "",
-      "description": "About Southern FiberLink Solutions\n\nSouthern FiberLink Solutions (SFL) is a rapidly growing fiber optic infrastructure contractor specializing in mission-critical networks for hyperscale data centers, AI infrastructure, colocation facilities, and large-scale telecommunications projects throughout the United States.\n\nOur core services include:\n\n* High-density fiber optic cable installation\n* Inside Plant (ISP) and Outside Plant (OSP) infrastructure\n* High-density ribbon fiber splicing\n* Fiber optic testing, certification, and documentation\n* Mission-critical network deployment\n* Large-scale data center fiber infrastructure\n* Turnkey fiber installation, splicing, and testing\n\nSFL has supported more than 50 hyperscale data center projects, installed over 3 million feet of fiber optic cable, and completed more than 5 million fiber splices.\n\nOur mission is to deliver mission-critical fiber infrastructure with world-class standards, exceptional efficiency, and uncompromising quality.\n\nPosition Overview\n\nSouthern FiberLink Solutions is seeking an experienced, highly motivated Strategic Partnerships Manager to lead new business development efforts and expand our presence within the hyperscale data center and mission-critical infrastructure industries.\n\nThe ideal candidate will have established industry relationships, a strong understanding of data center construction and infrastructure deployment, and a proven ability to identify, develop, and secure multimillion-dollar contracting opportunities.\n\nThis position will work directly with executive leadership to develop strategic customer relationships, expand into new markets, identify upcoming projects, and support the company's long-term growth objectives.\n\nWe are looking for someone who can do more than generate leads. We want someone who can establish meaningful industry relationships, earn the trust of prospective customers, and position SFL as a preferred long-term infrastructure partner.\n\nEssential Duties and Responsibilities\n\n* Identify, pursue, and secure new business opportunities throughout the United States.\n* Establish and maintain relationships with hyperscalers, data center owners, general contractors, engineering firms, telecommunications companies, and infrastructure contractors.\n* Identify upcoming data center construction projects and infrastructure opportunities before formal bidding begins.\n* Develop strategies to position SFL as a preferred contractor and strategic partner.\n* Facilitate vendor qualification, contractor onboarding, and Master Service Agreement (MSA) opportunities.\n* Represent SFL at industry conferences, trade shows, networking events, and customer meetings.\n* Maintain and manage a qualified sales pipeline, including opportunity values, anticipated award dates, and probability of award.\n* Coordinate with executive leadership, estimating, project management, and operations to develop competitive and profitable proposals.\n* Assist in preparing and presenting proposals, capabilities presentations, RFP responses, and service offerings.\n* Monitor industry trends, competitive activity, market developments, and emerging opportunities.\n* Develop relationships with key procurement personnel, construction executives, project directors, and other industry decision-makers.\n* Support contract negotiations and commercial discussions in coordination with executive leadership.\n* Maintain relationships with existing customers and identify opportunities for additional services.\n* Provide weekly business development reports and accurate revenue forecasts.\n* Ensure new business opportunities align with SFL's operational capabilities, financial objectives, and quality standards.\n\nRequired Qualifications\n\n* Minimum of 5 years of experience in business development, strategic sales, account management, or a related position within construction, telecommunications, data centers, or mission-critical infrastructure.\n* Demonstrated ability to develop and secure multimillion-dollar business opportunities.\n* Established professional relationships within the data center, telecommunications, or mission-critical construction industries.\n* Understanding of commercial construction, subcontracting, procurement, and project bidding processes.\n* Experience working with general contractors, enterprise customers, infrastructure providers, or data center developers.\n* Strong negotiation, communication, presentation, and interpersonal skills.\n* Ability to communicate effectively with executive leadership and senior-level customer representatives.\n* Ability to independently identify opportunities and manage the business development process from initial contact through contract award.\n* Strong organizational, analytical, and strategic planning skills.\n* Proficiency with CRM platforms, Microsoft Office, and sales reporting tools.\n* Ability and willingness to travel nationwide.\n* Valid driver's license.\n\nPreferred Qualifications\n\n* 7\u201310 or more years of relevant industry experience.\n* Existing relationships with hyperscale data center owners, operators, developers, and major general contractors.\n* Experience securing direct contracts with hyperscale or colocation data center customers.\n* Knowledge of fiber optic infrastructure, structured cabling, telecommunications, ISP/OSP construction, or low-voltage systems.\n* Familiarity with high-density fiber deployment and mission-critical network infrastructure.\n* Experience negotiating Master Service Agreements and large-scale construction contracts.\n* Proven history of generating $10 million or more in annual business opportunities.\n* Experience with national accounts and large-scale infrastructure programs.\n\nKey Performance Expectations\n\n* Develop and maintain a substantial pipeline of qualified business opportunities.\n* Work toward generating $10 million or more in new awarded business annually following an appropriate ramp-up period.\n* Establish new strategic customer relationships.\n* Expand SFL's presence within the hyperscale and mission-critical infrastructure markets.\n* Generate profitable and sustainable business opportunities.\n* Maintain accurate sales forecasts and consistent communication with executive leadership.\n\nCompensation and Benefits\n\n* Competitive annual base salary of $120,000\u2013$150,000, based on experience and industry relationships.\n* Uncapped, performance-based commission opportunities tied to project profitability.\n* Target annual earnings of $200,000\u2013$275,000+, with additional earning potential based on performance.\n* Company-paid business travel and lodging.\n* Opportunities to attend major industry conferences and networking events.\n* Company employee benefits and paid time off.\n* Significant opportunities for professional advancement as the company continues to expand.\n* Direct access to executive leadership and the opportunity to influence the company's long-term growth strategy.\n\nWho We Are Looking For\n\nWe are looking for a self-motivated professional who understands that successful business development is built on relationships, credibility, trust, and consistent execution.\n\nThe successful candidate will be entrepreneurial, accountable, results-driven, and capable of representing SFL professionally at the highest levels of the data center and construction industries.\n\nWe are not simply looking for someone to sell our services. We are looking for someone who can help build the future of Southern FiberLink Solutions.\n\n**Mission-Critical Fiber. World-Class Standards.**\n\nSouthern FiberLink Solutions, LLC is an Equal Opportunity Employer. Qualified applicants will receive consideration for employment without regard to any legally protected characteristic.\n\nPay: $125,000.00 - $225,000.00 per year\n\nBenefits:\n\n* Dental insurance\n* Flexible schedule\n* Health insurance\n* Life insurance\n* Paid time off\n* Vision insurance\n\nWork Location: Remote",
-      "salary": "\ud83d\udcb0 125000.0\u2013225000.0 USD/yearly",
-      "match_score": 99,
-      "matched_terms": [
-        "business development",
-        "account management",
-        "base salary",
-        "representative",
-        "documentation",
-        "remote",
-        "operations"
-      ],
-      "queued_at": null
-    },
     "a11e3f05e3e322f27a06": {
       "id": "a11e3f05e3e322f27a06",
       "title": "Business Development Manager",
@@ -5372,6 +5038,418 @@
         "remote",
         "operations",
         "pay \u2265 $16/hr"
+      ],
+      "queued_at": null
+    },
+    "91964722c76be0a4cc5c": {
+      "id": "91964722c76be0a4cc5c",
+      "title": "Customer Support Specialist",
+      "company": "CRST, The Transportation Solution",
+      "location": "Charlotte, NC, USA",
+      "category": "Customer Success",
+      "site": "indeed",
+      "job_url": "https://www.indeed.com/viewjob?jk=1ec3bf159c57e45f",
+      "job_url_direct": "https://crst1.rec.pro.ukg.net/CRS1000CTEI/JobBoard/3f7ab554-0055-4ddb-8ad8-b320514f51ca/OpportunityDetail?opportunityId=99e56fc5-c941-4cd2-ba38-9d6346869ea9&postingId=e8bc1d5c-fb44-458d-a613-3b59df483448",
+      "description": "#### **Customer Support Specialist**\n\n**Charlotte, NC**\n\n  \n\n**How You\u2019ll Work**\n\n* **Schedule**: This position offers remote work after completing a mandatory **3-week training period (7:00 AM to 4:00 PM).** The regular schedule will be **12:00 PM to 8:00** **PM** to support West Coast operations.\n* **Location**: Charlotte, NC WFH\n* **Compensation**: This pay scale represents a good faith estimate of the fixed rate the company reasonably expects to pay upon hire for this position: **$21 per hour**. This rate reflects a good faith estimate of the compensation offered for this role and is expected to apply uniformly to all candidates selected.\n* **Benefits**: Comprehensive package including medical, dental, and vision coverage; prescription drug and telemedicine services; company-paid life and disability insurance; retirement savings with company match; paid time off, holidays, and parental leave; plus additional voluntary benefits and employee discounts.\n\n**About the Role**  \nAs a Customer Support Specialist, you will manage customer inquiries and service issues across multiple channels, including phone and email. You will navigate multiple systems, interpret general guidelines, and determine appropriate next steps in situations that often involve urgency, emotion, or incomplete information.\n\nYour work directly impacts customer satisfaction, service accuracy, and CRST\u2019s reputation with our retail and service partners.\n\n**What You\u2019ll Do**\n\n* Respond to inbound customer contacts involving scheduling and rescheduling, order modifications, payment processing, complaints, and general service inquiries\n* Assess customer concerns, identify root causes, determine appropriate solutions, and follow through to resolution\n* Update, track, and maintain service orders and customer records across internal and external systems\n* Support sales-related interactions by receiving warm leads and assisting with timely, accurate service procurement\n* Act as a liaison between customers, clients, servicers, and internal teams to ensure clear communication and issue escalation when needed\n* Navigate multiple systems to upload documentation, update statuses, and accurately log customer interactions\n* Apply sound judgment in non-routine or high-emotion situations while operating within established guidelines\n\n**What You Bring**\n\n* Experience handling customer inquiries, complaints, or service coordination in a fast-paced environment\n* Strong verbal and written communication skills with the ability to explain information clearly and professionally\n* Sound judgment and problem-solving ability, especially in non-routine situations\n* Comfort navigating multiple systems and maintaining accurate documentation\n* Reliability, adaptability, and the ability to learn new tools and processes quickly\n\n**Preferred Qualifications**\n\n* Experience handling high-volume or high-emotion customer interactions\n* Background supporting scheduling, order management, or service delivery processes\n* A two-year degree or applicable work experience with demonstrated success\n\n**Why CRST?**  \nCRST is celebrating 70 years of service, growth, and forward momentum\u2014a legacy built on safety, integrity, and delivering on our commitments. Our Home Solutions business plays a critical role in how we serve some of the most recognized retail brands in the country.\n\nAt CRST, you\u2019ll lead with influence and impact, backed by a company committed to operational excellence, strong partnerships, and long-term success.\n\n**Core Values**\n\n* Safety at the Core of All We Do\n* Integrity in Every Decision and Action\n* Commitment to the Success of Employees, Customers, Agents, Contractors, and Communities\n\n**Equal Opportunity Employer**: CRST The Transportation Solution, Inc. is an equal opportunity employer. The Company prohibits unlawful discrimination against any applicant or employee based on race (including hair texture and protective hairstyles), color, religion, creed, religious practices, sex (including pregnancy, childbirth, breastfeeding, reproductive health decision-making, sexual orientation, gender identity, gender expression, and related conditions), national origin, ancestry, age, disability, genetic information, military status, veteran status, marital status, or any other status protected by applicable federal, state, or local law.\n\nEqual Opportunity Employer  \nThis employer is required to notify all applicants of their rights pursuant to federal employment laws. For further information, please review the Know Your Rights (https://www.eeoc.gov/poster) notice from the Department of Labor.",
+      "salary": "\ud83d\udcb0 21.0\u201321.0 USD/hourly",
+      "match_score": 99,
+      "matched_terms": [
+        "warm leads",
+        "customer support",
+        "specialist",
+        "inbound",
+        "scheduling",
+        "documentation",
+        "remote"
+      ],
+      "queued_at": null
+    },
+    "bc453ef0d6e1b1c0b238": {
+      "id": "bc453ef0d6e1b1c0b238",
+      "title": "Customer Success Trainer",
+      "company": "New lantern",
+      "location": "San Francisco, CA, USA",
+      "category": "Customer Success",
+      "site": "indeed",
+      "job_url": "https://www.indeed.com/viewjob?jk=19eceaaf57bbc4ce",
+      "job_url_direct": "https://jobs.ashbyhq.com/newlantern/94edb18c-cc6c-4644-a776-ae0771ce6d88?utm_source=DE31KgmRYn",
+      "description": "**About New Lantern**\n---------------------\n\nNew Lantern, Inc. is a cloud-based software-as-a-service (SaaS) platform for radiology practices that provides medical image viewing (PACS), workflow management, AI-assisted report generation, and EHR integration.\n\nWe are replacing a stack of legacy tools that radiologists have tolerated for decades with a modern AI-powered software stack. New Lantern improves how radiologists work and improves patient care by making it faster and more efficient.\n\n**About the Role**\n------------------\n\nNew Lantern is seeking Customer Success Trainers to help radiologists and practice administrators get the most out of our platform. As more practices go live, demand for hands-on training and support continues to grow. Our hands-on, high-touch onboarding is a key reason customers stay with New Lantern and expand their partnership over time. Radiologists read about 50% more cases with New Lantern, and you'll play a central role in helping every new customer achieve those results.\n\nIn this role, you'll train radiologists and administrators on our viewer, worklist, and reporter, guide them through new workflows, and serve as a trusted partner throughout their journey. This role is ideal for someone who loves teaching, builds strong relationships, and is motivated by helping customers succeed.\n\n**Key Responsibilities**\n------------------------\n\n* Lead live training sessions, remote and onsite, for radiologists and practice admins, covering worklists, hanging protocols, prior studies, templates, macros, dictation, and AI-assisted reporting.\n* Set up each user's workstation, including the Chrome extension, desktop app, multi-monitor layouts, and hotkey devices (such as Stream Deck or Shuttle Pro).\n* Help each radiologist personalize New Lantern to their reading style, including templates, pick lists, hanging protocols, and AI reporting preferences.\n* Help new customers go live quickly by working with our operations team during implementation.\n* Build and run onboarding plans for each new site, and track progress until the team is fully up and running.\n* Drive product adoption by helping customers set up and use new workflows, such as worklists.\n* Handle customer support questions and resolve issues quickly, passing bugs and feature requests to engineering and following up with customers until they're resolved.\n* Guide customers to the right support channels, including email, our support bot, and ticketing.\n* Create and update training materials, such as guides, checklists, and short how-to videos.\n* Turn support requests and customer feedback into clear, useful input for our product and engineering teams.\n* Support sales with product demos as needed.\n* Travel to customer sites for onsite training when needed.\n\n**Required Qualifications**\n---------------------------\n\n* Experience in customer success, training, customer support, or another client-facing role.\n* Excellent communication skills, with the ability to explain software clearly and patiently.\n* Strong relationship-building skills and a positive, customer-first attitude.\n* Quick learner who is comfortable picking up new software and workflows.\n* Comfortable troubleshooting software and hardware setups live with users.\n* Organized, reliable, and able to manage multiple customers at once.\n* Comfortable handling sensitive patient information with care and discretion.\n* Willing to travel to customer sites as needed.\n\n**Preferred Qualifications**\n----------------------------\n\n* Clinical or radiology background (for example, radiology technologist, PACS administrator, or clinical applications specialist).\n* Experience training clinicians or physicians on software.\n* Familiarity with PACS, radiology worklists, or dictation and reporting tools.\n* Experience setting up radiology workstations, speech recognition, or reporting templates.\n* Experience with customer support or CRM tools.\n* Experience at an early-stage startup or fast-growing healthcare technology company.\n\n**What Success Looks Like**\n---------------------------\n\n* Radiologists and admins feel confident using New Lantern after training.\n* Customers go live faster and adopt new workflows quickly.\n* Support questions are answered quickly and clearly.\n* Customer feedback reaches the product team in a clear, useful way.\n\n**Work Location**\n-----------------\n\nSan Francisco, CA or Remote (US). East Coast candidates are welcome, as we need help covering early mornings.\n\n**Compensation**\n----------------\n\nBase Salary: $80,000-$130,000\n\n**Equal Employment Opportunity**\n--------------------------------\n\nNew Lantern is committed to providing equal employment opportunities to all applicants and employees. Employment decisions are made without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other status protected by applicable law.\n\nCompensation Range: $80K - $130K",
+      "salary": "\ud83d\udcb0 80000.0\u2013130000.0 USD/yearly",
+      "match_score": 99,
+      "matched_terms": [
+        "base salary",
+        "customer support",
+        "specialist",
+        "troubleshooting",
+        "remote",
+        "operations",
+        "pay \u2265 $16/hr"
+      ],
+      "queued_at": null
+    },
+    "aa8d3662f43dbc8a137a": {
+      "id": "aa8d3662f43dbc8a137a",
+      "title": "User Support Specialist",
+      "company": "Array",
+      "location": "Remote, USA",
+      "category": "Customer Success",
+      "site": "indeed",
+      "job_url": "https://www.indeed.com/viewjob?jk=45be568db74b6a71",
+      "job_url_direct": "https://grnh.se/yz7begwj4us",
+      "description": "Array is a financial innovation platform that helps digital brands, financial institutions, and fintechs get compelling consumer products to market faster. We deliver a suite of credit and identity monitoring tools, privacy protection, and a financial ads marketplace via embeddable widgets or a clean, modern API. Our private label offerings help drive revenue and increase engagement for our customers while empowering millions of consumers to achieve their financial goals.\n\nAs a remote-first company, we're focused on providing opportunities for high performing individuals to have deep impact in the fast growing fintech space. A clear mission, a commitment to continuous improvement and a willingness to experiment empower us individually and together deliver the best products for our clients and users.\n\nAs a User Support Specialist at Array, you will resolve inbound customer calls, review customer account and billing details, and deliver accurate solutions for our customers. You'll bring patience and empathy to customers navigating financial stress and surface systemic issues as an advocate for the customer. This role reports to the Senior Manager, Technical Support.\n\n**You will:**\n\n* Successfully resolve customer calls by determining the reason for customer outreach, identifying solutions, and executing or escalating as necessary.\n* Manage inbound and outbound calls in a timely, efficient manner.\n* Responsible for providing accurate support from start to finish to resolve customer inquiries or concerns.\n* Understand and strive to meet or exceed call center or other operational metrics while providing excellent and consistent customer service.\n* Identify trends or systemic issues and escalate internally within the organization, as an advocate for the customer.\n* Effectively listen and demonstrate empathy with customers who may be frustrated or stressed about finances or other experiences.\n* Review customer accounts, providing updates and information about billing and payments.\n* Responsible for keeping records of information received in conversations and logging it into the database.\n* De-escalate situations involving dissatisfied customers, offering patient assistance and support\n* Maintain up-to-date familiarity with our product offerings to deliver accurate support.\n\n**You have:**\n\n* 2 + years of call center experience (Customer service).\n* Experience in the Fintech or financial services fields, with a focus and/or understanding of loan or mortgage support.\n* Ability to dissect customers' situations to define the request and create a resolution for the problem.\n* Listening, verbal, and written communication skills in both Spanish and English with the ability to build empathy and rapport with our customers.\n* Ability to thrive in a fast-paced and goal-oriented environment with a track record of top-tier performance.\n* Positive attitude and the ability to collaborate with other team members and internal departments.\n* Basic understanding of REST APIs and SQL for reviewing and querying data is a plus.\n\n**Pay transparency:** $55,000 + for base salary, depending on experience. Full time employee compensation includes an Incentive Stock Option (ISO) grant, subject to Board approval.\n\n**Expected interview process:** Recruiter Conversation - Hiring Manager Interview - Loop round: How We Work, Meet the Support Lead\n\n**Expected onboarding process:** Onboarding at Array is active, not passive: new hires spend their first two weeks building fluency in our products, customers, and value proposition, and are expected to pass scored assessments before beginning role-specific work. Success means meeting defined performance standards through a six-month evaluation period \u2014 with continuous feedback and ongoing accountability as core parts of working at Array.\n\n**Array Offers All Full Time Employees the following Benefits and Perks:**\n\n* Full medical, dental, and vision, premiums covered at 100% for full-time employees and 70% for dependents\n* Flexible PTO and sick leave + 14 company holidays to encourage a healthy work-life blend\n* 100% 401k match up to 4% with immediate vesting\n* Generous and competitive parental leave for all parents\n* $1,000 desk setup subsidy to set-up your unique remote office\n* $100/month to subsidize wifi/cell phone expenses\n* Summer Fridays (half-day Fridays) typically from late May to the end of August\n* Commuter benefits for those who choose to go into our New York City\n\n*Not sure if you meet the Qualifications? We know that folks tend to only apply if they check every box. If you think you have the appropriate qualifications, but don't meet every single one, we encourage you to still apply. We'd love to hear from you.*\n\n*We are proud to be an equal opportunity workplace; we are committed to equal employment opportunity regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity or Veteran status. Array will provide reasonable accommodations to qualified applicants\u2014if you need an accommodation to participate in the application or interview process, please email talent@array.com to make your request.*\n\n*Array uses CLEAR to conduct identity verification as part of the application process. We encourage you to review CLEAR's* *Privacy Notice* *and* *Terms of Use* *to understand how your personal data will be processed.*",
+      "salary": "\ud83d\udcb0 55000.0\u201355000.0 USD/yearly",
+      "match_score": 99,
+      "matched_terms": [
+        "customer service",
+        "base salary",
+        "specialist",
+        "inbound",
+        "recruiter",
+        "remote",
+        "pay \u2265 $16/hr"
+      ],
+      "queued_at": null
+    },
+    "af73b6a8d130bb9428d1": {
+      "id": "af73b6a8d130bb9428d1",
+      "title": "Procurement Specialist Remote",
+      "company": "ISS World",
+      "location": "Remote, USA",
+      "category": "Customer Success",
+      "site": "indeed",
+      "job_url": "https://www.indeed.com/viewjob?jk=62c25f9330de755c",
+      "job_url_direct": "https://olivia.paradox.ai/co/ISS13/Job?job_id=P1-1314834-1&posting_type=1&source=indeed",
+      "description": "**Procurement Specialist**\n\n**Key Purpose**\n\n**The Procurement Specialist** will perform general duties for the Procurement Department, which will require knowledge of company and department procedures. Duties performed may include data gathering and consolidation, file organization and maintenance, auditing of current procurement programs, and analyzing data in multiple categories through our ERP system. The Procurement Specialist may also process field order requests for equipment, supplies, materials, maintain contract records, cross check invoice spend, and assist with procurement issues via internal customers.\n\n**Success Criteria**\n\n* Develop own skill base in line with agreed appraisal, taking responsibility for increased performance, and ensuring continued self-improvement\n* Participate and embrace the development opportunities within group\n* A clear vision on solutions and problem solving combined with strong communication skills and the ability to work with people from different backgrounds, cultures, and professional levels\n* Providing strong leadership across the accounts\n* Ensuring quality and timeliness of service delivery in accordance with contractual terms\n* Participating in presentations and negotiations\n* Instilling trust\n\n**Key Areas of Collaboration and Influence**\n\n* Communicate effectively with colleagues within business units and across the company so that information is disseminated effectively and participate in project groups and meetings as required\n* Promote the OneISS Vision within the ISS community\n* Transfer best practice\n* Use the account to promote and further develop ISS\n* Maintain positive relationships with customers throughout the business unit\n* Report to the account Key Account Manager\n\n**Ideal Candidate Experience**\n\n* High School Diploma and Business Administration Skills (Finance, Supply Chain, Business)\n* One-year related experience or equivalent education and customer service experience\n* Strong knowledge of MS Office, Word, Excel, and data entry knowledge\n* Must be a team player and committed to working in a quality environment\n* Excellent verbal and written skills required\n* Excellent time management and organizational skills required\n* ERP experience preferred\n* Demonstrated exceptional professional and customer service skills\n\n**Key Accountabilities**\n\n* Address the needs of internal customers throughout the United States\n* Conduct a no less than annual review of the office supply, travel and fleet policies, guidelines\n* and budgets to provide process improvement recommendations based on the contractor knowledge\n* of the programs\n* Maintain positive relationships, evaluate, and communicate with vendors Johnson's desire for office supply, travel, and fleet management. Attend operational meetings with vendors and act as their first point of contact for questions or concerns. Audit programs to ensure proper policies and procedures are being followed\n* Create, manage, and analyze office supply, travel, and fleet management documentation such as inventories, usage and trend reports, financial reports and other analytics that enable fact-based decision making. Process, track, and communicate shipments and returns of product\n* Escalating any requests for repairs or replacements by Johnson employees to Johnson or vehicle leasing provider as appropriate. Analyze and compare pricing in multiple categories\n* Monitor vendor contract adherence of office supply, travel, and fleet management contracts. Contractor will promptly communicate any concerns or known issues to Johnson and/or to the vendor as appropriate\n* Monitor adherence by Johnson to their contractual obligations and Johnson's employees' adherence to Johnson policies that are provided to the Operations Manager and that are relevant to office supply, travel, and fleet management\n* Suggest potential areas to improve Johnson Policies related to office supply, travel, and fleet management suppliers\n\n**Physical Demands & Work Environment**\n\n* Prolonged periods of sitting at a desk and working on a computer\n* Must be able to lift up to 15 pounds at a time\n* Work is performed primarily in an office setting\n\n**HSEQ Compliance:** All employees must adhere to Health, Safety, Environment, and Quality (HSEQ) policies and procedures to ensure a safe and compliant work environment. This includes following safety protocols, maintaining environmental responsibility, and upholding quality standards in all tasks. Employees are expected to actively participate in HSEQ training and report any potential hazards or compliance concerns.\n\nISS offers full time employees a variety of benefits including medical, dental, life and disability insurance, as well as a comprehensive leave program based on employment status. The annual salary range for this position is $69000.00 per year - $84000.00 per year Final compensation will be determined based on experience and skills and may vary from the range listed above.\n\n***To Executive Search Firms and Staffing Agencies: ISS Facility Services / Guckenheimer does not accept unsolicited resumes from agencies. All unsolicited resumes will be considered ISS Facility Services / Guckenheimer property, and ISS Facility Services / Guckenheimer will not be obligated to pay a referral fee. This includes resumes submitted directly to Hiring Managers without contacting the ISS Facility Services / Guckenheimer Human Resources Talent Acquisition Department.***\n\n*As a global organization, ISS Group is committed to making the international community more resilient and just for all people. We encourage diversity and inclusion in their broadest terms, including ethnicity, race, age, gender, gender identity, disability, sexual orientation, religious beliefs, language, culture, and educational background. We look to lead our industry by example and to positively influence the market wherever we operate.*\n\nEmployment with ISS/Guckenheimer may be contingent upon successful completion of a background check and, where appliable, a drug and/or alcohol screening, in accordance with applicable laws and Company requirements.",
+      "salary": "\ud83d\udcb0 69000.0\u201384000.0 USD/yearly",
+      "match_score": 99,
+      "matched_terms": [
+        "customer service",
+        "specialist",
+        "data entry",
+        "talent acquisition",
+        "staffing",
+        "documentation",
+        "remote"
+      ],
+      "queued_at": null
+    },
+    "47e85ed1a3dd35ef8dc2": {
+      "id": "47e85ed1a3dd35ef8dc2",
+      "title": "Customer Service, Commercial Operations Portal Specialist",
+      "company": "Belnick",
+      "location": "Canton, GA, USA",
+      "category": "Customer Success",
+      "site": "indeed",
+      "job_url": "https://www.indeed.com/viewjob?jk=62cacb7eed7d400d",
+      "job_url_direct": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=176d5db1-da68-4a36-b4e3-b17b4e8ef976&ccId=19000101_000001&jobId=597675&source=IN&lang=en_US",
+      "description": "**Are you the next Ubique Employee? Come be a part of our dynamic team!**\n\n**Remote**\n\n**Monday- Friday 8 am- 5 pm EST**\n\n$17.00-18.00/Hour\n\nUbique Group is a digital-forward, consumer-driven powerhouse featuring an expansive portfolio of furniture brands. With over 20 years of building multiple brands from inception to success, Ubique Group offers a wide assortment of furniture solutions and furnishings that perfectly balance form, function, and style. At Ubique Group, our fingers aren't just on the pulse of the marketplace; we anticipate it, transforming the typical point-and-click shopping experience into an inspired, rewarding consumer journey.\n\nUbique Group is more than a company; we are a community of passionate, hard-working, and supportive people who believe in our business and each other. We champion our employees' individual capabilities and the team's collective power, and we extend that commitment to the families and communities around us.\n\n**About the Role:**\n\nThe Commercial Operations Portal Specialist manages the company\u2019s commercial account vendor and marketplace portals, serving as a key liaison between vendors, customers, and internal teams to ensure orders, inquiries, shipments, and related activities are handled accurately and efficiently. The role monitors portal activity, resolves order-related issues, maintains accurate information, and ensures compliance with established service levels, vendor requirements, and company processes. The position requires strong attention to detail, prioritization, problem-solving, and the ability to manage a high-volume workload, while providing additional Commercial Operations support, including order entry, during periods of increased demand or staffing shortages.\n\n**Essential Functions:**\n\n* Manage assigned commercial account vendor and marketplace portals throughout the day.\n* Process and respond to vendor portal inquiries, cases, messages, and requests accurately and timely.\n* Maintain accurate order, shipment, inventory, and related information within vendor portals.\n* Monitor portal activity for orders, cancellations, modifications, backorders, shipment issues, and other exceptions.\n* Ensure vendor-specific requirements, procedures, and service-level expectations are consistently followed.\n* Research and resolve order and fulfillment issues originating through vendor portals.\n* Coordinate with Sales, Customer Service, Warehouse, Purchasing, Transportation, and other internal teams to resolve operational issues.\n* Own assigned issues and follow through to resolution or appropriate escalation.\n* Monitor orders for potential delays or issues that could impact fulfillment, customers, vendors, or SLAs.\n* Communicate order status, delays, backorders, shipment issues, and resolutions to vendors, customers, and internal stakeholders.\n* Maintain accurate and detailed documentation of inquiries, actions, communications, and resolutions in Salesforce and other applicable systems.\n* Meet established Commercial Operations productivity, accuracy, quality, case-aging, and service-level expectations.\n* Identify recurring portal, order, or fulfillment issues and communicate trends and process improvement opportunities to leadership.\n* Support Commercial Operations initiatives and provide order-entry assistance during month-end or planned/unplanned staffing shortages.\n* Perform other Commercial Operations responsibilities as needed while managing competing priorities effectively.\n\n**Qualifications:**\n\n* 1\u20132 years of experience in customer service, order management, sales support, operations, e-commerce, marketplace management, or a related field.\n* Experience working in a high-volume, detail-oriented environment with established productivity and quality expectations.\n* Experience managing multiple priorities while consistently meeting deadlines and service-level expectations.\n* Strong attention to detail and commitment to accuracy.\n* Experience working with commercial account vendor, marketplace, or e-commerce portals preferred.\n* Experience with Salesforce, CRM, ERP, order management, or similar business systems preferred.\n* Strong analytical, problem-solving, research, and critical-thinking skills.\n* Ability to interpret and follow vendor-specific requirements, processes, and procedures.\n* Excellent written and verbal communication skills with the ability to manage customer and vendor expectations.\n* Strong organizational and time-management skills with the ability to work independently, collaborate cross-functionally, and adapt to changing business needs.\n\n**Physical Requirements:**\n\n* Prolonged periods of sitting and working on a computer\n* Must be able to lift 15 pounds at a time\n\n**Benefits:**\n\n* Position is fully remote\n\nWe offer a competitive benefit package that includes:\n\n* Major medical, dental and vision coverage available with no waiting period\n* Free Employee Assistance Program\n* 401K with match\n* Employee discount-Receive Ubique Group products at company cost\n* On demand pay option available\n\nUbique offers **9** paid holidays plus **1** floating holiday per year and up to **13** Accrued PTO days per year\n\nD/V/F/M EOE\n\n  \nMonday- Friday 8 am- 5 pm",
+      "salary": "\ud83d\udcb0 17.0\u201318.0 USD/hourly",
+      "match_score": 99,
+      "matched_terms": [
+        "customer service",
+        "specialist",
+        "staffing",
+        "documentation",
+        "remote",
+        "operations",
+        "pay \u2265 $16/hr"
+      ],
+      "queued_at": null
+    },
+    "cde2ac0f356592c2b78b": {
+      "id": "cde2ac0f356592c2b78b",
+      "title": "Claims Operation CRM Specialist - Peak Health",
+      "company": "PHH Peak Health Holdings",
+      "location": "Remote, USA",
+      "category": "Customer Success",
+      "site": "indeed",
+      "job_url": "https://www.indeed.com/viewjob?jk=e1d816ad4125a286",
+      "job_url_direct": "https://wvumedicine.wd1.myworkdayjobs.com/en-US/WVUH/job/Remote/Claims-Operation-CRM-Specialist---Peak-Health_JR26-51973",
+      "description": "**Welcome! We\u2019re excited you\u2019re considering an opportunity with us! To apply to this position and be considered, click the Apply button located above this message and complete the application in full. Below, you\u2019ll find other important information about this position.**\n------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin the Peak Health team at WVU Medicine as a Customer Relationship Management (CRM) Specialist and help lay the foundation for an innovative new health plan. This position will report to the Medicare Claims Manager and contribute to our mission of changing healthcare for the better. As a CRM Specialist, you will support a high-performing claims team tasked with ensuring timely, accurate, and compliant adjudication of insurance claims.\n  \n  \nExperience in the healthcare industry, combined with strong critical thinking skills will be vital in helping the organization build an effective and efficient claims team. The claims team reviews and oversees the adjudication of claims ranging from simple data entry to complex specialty claim research. The claims team is responsible for evaluating the validity of claims in accordance with all CMS guidelines and determining appropriate outcomes- whether to return, deny, or approve claims- while adhering to organizational policies and procedures.\n  \n  \nSuccess in this role involves a comprehensive understanding of Peak Health Benefit options and payment policies. The CRM Specialist will require clear and effective communication skills with a focus on delivering exceptional customer service and providing insightful direction to internal and external departments.\n\n**MINIMUM QUALIFICATIONS** **:**\n\n**EDUCATION, CERTIFICATION, AND/OR LICENSURE:**\n\n1. Associate degree in related healthcare field\n\n**OR** high school diploma and three (3) years of healthcare claims billing and processing experience\n\n**EXPERIENCE:**\n\n1. Two (2) years of Medicare and Commercial claims processing experience\n\n2. Two (2) years of experience working with CMS/professional and UB/institutional claims\n\n3. Two (2) years of customer service experience\n\n**PREFERRED QUALIFICATIONS** **:**\n\n**EDUCATION, CERTIFICATION, AND/OR LICENSURE:**\n\n1. Bachelor\u2019s degree in medical coding or related healthcare field, OR 5 (five) years of equivalent industry work experience\n\n**EXPERIENCE:**\n\n1. Three (3) years of claims processing on a senior level, managing claims volumes with multiple lines of business.\n\n2. Three (3) plus years of Medicare and/or Commercial claims processing experience.\n\n3. Three (3) plus years of medical or institutional claims processing and customer service experience.\n\n4. Experience in Medicare medical insurance and Medicare supplement required.\n\n5. Proficiency in Customer Relations, especially with Medicare senior population.\n\n**CORE DUTIES AND RESPONSIBILITIES:** The statements described here are intended to describe the general nature of work being performed by people assigned to this position. They are not intended to be constructed as an all-inclusive list of all responsibilities and duties. Other duties may be assigned.\n\n1. Primary focus will be reviewing and processing all CRMs in a timely and compliant manner according to both Peak and CMS guidelines.\n\n2. Ensure that CRMs are appropriately routed based on claim scenarios.\n\n3. Review CRMs for accuracy of claims inquiry.\n\n4. Analyze claims to determine if initial processing was appropriate.\n\n5. Assigning CRMs to claim processors, providing educational coaching and guidance on CRM processing as needed.\n\n6. Provide clear, concise, and detailed responses to CRMs ensuring feedback and historic claims are cited within responses to internal and external stakeholders.\n\n7. Collaborate with Peak\u2019s Appeals and Grievance team on CRM processing, acting as a resource and SME on benefits and claims adjudication.\n\n8. Should a claim need reprocessed, resolve claim edits, review history records, and determine benefit eligibility for service.\n\n9. Identify claim and benefit trends that need address and elevate issues to the next level of supervision, as appropriate.\n\n10. Review payment levels to arrive at final payment determination.\n\n11. Interpret contract benefits and adjudicate claims in accordance with the specific claims processing guidelines.\n\n12. Meet all production and quality standards, maintaining CRM work queues according to departmental standards.\n\n13. Act as a support to claims processing work queues as necessary.\n\n14. Provide mentorship to less experienced staff as deemed necessary and assigned by leadership.\n\n15. Maintain strict confidentiality of patient/member as specified under PHI and HIPAA guidelines.\n\n16. Screen, review within Tapestry, evaluate online entry, error correction, and quality control for final adjudication of paper/electronic claims\n\n17. Other duties as deemed appropriate by claims leadership.\n\n**PHYSICAL REQUIREMENTS:** The physical demands described here are representative of those that must be met by an employee to successfully perform the essential functions of this job. Reasonable accommodation may be made to enable individuals with disabilities to perform the essential functions.\n\n1. Ability to sit for extended periods of time\n\n2. Comfortable working at times with limited social interaction\n\n**WORKING ENVIRONMENT:** The work environment characteristics described here are representative of those an employee encounters while performing the essential functions of this job. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions.\n\n1. Standard office environment\n\n2. Some travel may be required to offsite meetings\n\n**SKILLS AND ABILITIES:**\n\n1. Working Knowledge of medical insurance and claims procedures, diagnosis codes and HIPPA requirements\n\n2. The ability to utilize systems such as word processing and excel spreadsheets.\n\n3. Ability to take direction and to navigate through multiple systems simultaneously.\n\n4. Excellent written and oral communication, customer service, interpersonal skills, and telephone etiquette.\n\n5. Ability to solve problems with predefined methods and guidelines to drive improved efficiencies and customer satisfaction.\n\n6. Ability to use mathematics to adjudicate claims.\n\n7. Knowledge and understanding of medical terminology, third party payors and insurance preferred.\n\n8. Requires attention to detail, the ability to be organized, ability to work independently, ability to apply critical thinking, time management and to be able to perform multiple tasks simultaneously.\n\n9. Maintain an open, a positive and a collaborative perspective with internal and external colleagues and leadership.\n\n10. Proficiency navigating the EPIC/Tapestry software programs.\n\n**Additional Job Description:**\n\n**Scheduled Weekly Hours:**\n\n40\n\n**Shift:**\n\n**Exempt/Non-Exempt:**\n\nUnited States of America (Non-Exempt)\n\n**Company:**\n\nPHH Peak Health Holdings\n\n**Cost Center:**\n\n2902 PHH Claims Operations",
+      "salary": "",
+      "match_score": 99,
+      "matched_terms": [
+        "customer service",
+        "representative",
+        "associate",
+        "specialist",
+        "data entry",
+        "remote",
+        "operations"
+      ],
+      "queued_at": null
+    },
+    "91709b79c2e32be874b0": {
+      "id": "91709b79c2e32be874b0",
+      "title": "Recruiting Coordinator - Contract",
+      "company": "SiteOne Landscape Supply",
+      "location": "Roswell, GA, USA",
+      "category": "Customer Success",
+      "site": "indeed",
+      "job_url": "https://www.indeed.com/viewjob?jk=3ba823bd54f40be0",
+      "job_url_direct": "https://careers.siteone.com/jobs/28888/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+      "description": "Company Overview:\n\n**Recruiting Coordinator - Contract - (Remote)**\n\nSiteOne Landscape Supply is the largest national distributor of landscaping products across the United States and Canada. As a leading supplier of wholesale goods for green industry professionals, we have a long history of serving those who design, build, and maintain outdoor spaces \u2013 from lawns and gardens to golf courses, sport fields and more. We pride ourselves on knowing our customers and their business better than anyone else and providing them with a one-stop shop of extensive inventory covering irrigation, lighting, turf and landscape maintenance, hardscapes, nursery, and pest control supplies.\n\nAt SiteOne, we are passionate about delivering an outstanding customer experience and will stop at nothing to help our customers win. We know that our associates are the key to this success, and our commitment to the SiteOne DNA and support for our associates through development programs, benefits, and perks align with our vision to \"Be a Great Place to Work for Our Associates\". We foster a culture of safety, teamwork, and continuous improvement. With over 700 locations and exciting expansion ahead, now is the perfect time to join SiteOne and grow Stronger Together\u2122!\n\nPosition Overview:\n\nWe are seeking a Contract Recruiting Coordinator to support our Talent Acquisition team by managing the pre-employment process and ensuring a seamless, positive experience for candidates and hiring managers. This individual will serve as the primary point of contact once a candidate has been identified for hire, taking ownership of candidate communication, coordinating pre-employment requirements including background checks and drug screenings, and partnering closely with hiring managers and internal HR teams to facilitate timely hiring decisions. The ideal candidate is highly organized, detail-oriented, and committed to delivering exceptional service while keeping the hiring process moving efficiently.\n\n**WHAT YOU\u2019LL DO**\n\n* Responsible for facilitating the onboarding of new hires in a designated regions, including, but not limited to paperwork for background and drug testing and related forms\n* Serve as key contact for all candidate issue resolution during onboarding\n* Launch and track new hire background and drug screens\n* Serve as main point of contact between SiteOne and vendor for system troubleshooting\n* Collaborate with other Recruiting Coordinators on daily tracking of background progress\n* Manage & resolve any background flags and adjudication issues in coordination with the HR team and ensure appropriate action is taken to expedite\n* May serve as backup for other HR Support positions as necessary; performs other duties as assigned\n* Serve as liaison between recruiting team, candidates, hiring managers and HR Services\n* Support Field Recruiters with candidate management, as needed, including reviewing candidates, light sourcing, conducting preliminary phone screens and submitting candidates to hiring teams for consideration\n* Support Field Recruiters with requisition management, as needed, including posting jobs, removing job posting in iCIMS\n* Regularly use Recruiting and Onboarding tools and systems, which may include: iCIMS, Workday, indeed, LinkedIn, Text Recruit and Interview Schedulers\n\nSkills We Are Seeking::\n\n* Bachelor\u2019s degree\n* Minimum 3-4 years of HR or Recruiting support experience\n* Excellent customer service skills and the ability to represent the organization in a professional and energetic manner\n* Strong attention to detail, sense of urgency, time management & organizational skills\n* Proven ability to thrive in fast-paced environment\n* Ability to handle confidential information with discretion\n* Previous experience with Applicant Tracking Systems, Job Boards, Workday, iCims is preferred\n\n**Compensation & Benefits:**\n\n* Competitive Compensation\n* Medical, Dental and Vision plans\n* Paid Time Off, Paid Holidays\n* DailyPay available!\n* 401k with company match\n* Tuition Reimbursement\n* Lucrative Associate Referral Program\n* Company Apparel and Work Boot Vouchers\n* Opportunity for Advancement\n* Paid Training and Business Certifications Available\n* Free Counseling Services/Employee Assistance Program\n* Life Insurance and Short- and Long-Term Disability Insurance\n* Product Discounts\n* Most Branches never work Sundays!\n\n**SiteOne Landscape Supply is strongly committed to providing equal employment opportunities for all associates and all applicants for employment. All employment decisions at SiteOne-including those relating to hiring, promotion, transfers, benefits, compensation, placement, and termination-will be made without regard to race, color, national origin, genetic information, creed, sex, sexual orientation, gender, gender identity, religion, age, veteran status, uniform service, pregnancy, disability, or any other factor protected by applicable law.**\n\nIf you are ever unsure whether a message is really from SiteOne, here\u2019s how to protect yourself from recruiting scams:\n\n* SiteOne will **never** ask for payment, sensitive personal info, or documents over email, messaging apps., or interviews\n* All SiteOne job openings and updates will be posted on our official careers page: **https://careers.siteone.com/**\n* SiteOne job related emails will be sent with a @siteone.com. All other variations are likely fraudulent.\n* You can always reach our SiteOne team directly at **Recruiting@siteone.com** to confirm\n\nStarting pay will depend on factors such as location and experience, and will always meet or exceed applicable state and local minimum wage laws.",
+      "salary": "\ud83d\udcb0 25.0\u201328.0 USD/hourly",
+      "match_score": 99,
+      "matched_terms": [
+        "customer service",
+        "associate",
+        "coordinator",
+        "recruiter",
+        "recruiting",
+        "talent acquisition",
+        "troubleshooting"
+      ],
+      "queued_at": null
+    },
+    "89ba5f40e6468241ea5e": {
+      "id": "89ba5f40e6468241ea5e",
+      "title": "Kaiser Field Clinical Coordinator, Endoscopy",
+      "company": "FujiFilm",
+      "location": "Remote, USA",
+      "category": "Customer Success",
+      "site": "indeed",
+      "job_url": "https://www.indeed.com/viewjob?jk=4053f83ae7111c48",
+      "job_url_direct": "https://uscareers-fujifilm.icims.com/jobs/40895/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+      "description": "Position Overview:\n\nThe Kaiser Field Clinical Coordinator is the primary field-based point of contact for all Kaiser Permanente clinical and implementation activities within the designated regional coverage area. This senior clinical role leads local site relationships, coordinates the field execution of installs, supports complex implementations, aligns clinical workflows, and drives long term customer success and adoption of Fujifilm ES equipment.\n\nThe Kaiser Field Clinical Coordinator partners closely with the Kaiser Program Manager and the Director of National Corporate Accounts to ensure that field execution aligns with national program strategy while providing real time visibility into site level performance, training needs, and customer satisfaction.\n\nThe position also provides field leadership and coordination for Kaiser focused Clinical Specialists in the West Zone. This role coordinates all activities including mentoring, guidance, training support, and alignment with Kaiser expectations.\n\nThis role reports directly to the Zone Sales Director or Regional Sales Manager.\n\nCompany Overview:\n\nAt FUJIFILM Healthcare Americas Corporation, we\u2019re on a mission to innovate for a healthier world, and we need passionate, driven people like you to help us get there. Our cutting-edge healthcare solutions span diagnostic imaging, enterprise imaging, endoscopic and surgical imaging, as well as in-vitro diagnostics.\n\n  \n\nBut we don\u2019t stop at healthcare; our Non-Destructive Testing (NDT) team harnesses advanced radiography solutions to keep transportation infrastructure, aerospace, and oil and gas assets safe and running smoothly.\n\n  \n\nReady to innovate, collaborate, and make a difference? Join us and bring your big ideas to life while working in a dynamic, flexible environment that fuels your creativity and drive.\n\n  \n\nOur headquarters is in Lexington, Massachusetts, an inspiring healthcare research hub in a historic town.\n\nFujifilm is globally headquartered in Tokyo with over 70,000 employees across four key business segments of healthcare, electronics, business innovation, and imaging. We are guided and united by our Group Purpose of \u201cgiving our world more smiles.\u201d Visit: https://www.fujifilm.com/us/en/about/region/careers\n\nJob Description:\n\n**Duties and responsibilities:**\n\n* Serve as the lead field based clinical contact for Kaiser Permanente facilities in the designated coverage area, overseeing all site level implementation, workflow alignment, clinical education, and post install support.\n* Lead local Kaiser relationships across physicians, nurses, endoscopy leadership, sterile processing, and clinical engineering to ensure successful adoption and performance of Fujifilm technologies.\n* Partner closely with the Kaiser Program Manager to support national planning, site readiness, install sequencing, and updates related to project progress and timelines.\n* Coordinate with the Director of National Corporate Accounts and local CS team to ensure field execution aligns with national contract priorities.\n* Lead field execution of complex capital installations including site walk throughs, equipment configuration recommendations, coordination of training schedules, and post install follow up.\n* Provide all aspects of clinician education including servicing, case support, advanced troubleshooting, and reinforcement of proper product use.\n* Strengthen long term clinician relationships and monitor ongoing performance, satisfaction, utilization, and reprocessing compliance.\n* Support adoption by identifying workflow barriers, recommending solutions, and coordinating internal resources to address issues.\n* Identify accessory and peripheral opportunities, support quoting accuracy, and ensure appropriate training and field level adoption.\n* Coordinate the activities of Kaiser focused Clinical Specialists including scheduling guidance, field alignment, coaching, and clinical readiness.\n* Lead the pre-demonstration process when required to ensure a successful clinical evaluation of Fujifilm equipment.\n* Partner with Product and Marketing teams on the development and improvement of educational and training resources used by customers and field personnel.\n* Maintain documentation related to install status, customer engagement, improvement opportunities, and field-based performance indicators.\n* Provide weekly and monthly reports to management and maintain customer data required for internal systems.\n* Support VIP customers as directed.\n* Attend local, regional, and national trade shows or meetings when requested.\n* Adhere to all safety policies and procedures.\n* Comply with all applicable U.S. Food and Drug Administration medical device regulatory requirements, ISO 13485 standard requirements, and all other applicable laws, regulations, and standards.\n* Comply with all vendor credentialing requirements needed to access Kaiser facilities.\n\n**Qualifications:**\n\n* High School Diploma or equivalency is required.\n* Bachelor\u2019s degree in business, healthcare, science, or related fields preferred.\n* Project management experience preferred.\n* Minimum 5 years of clinical experience or field sales support experience in GI or pulmonary endoscopy.\n* Strong proficiency with flexible endoscopy equipment is required.\n* Experience with advanced therapeutic procedures is preferred.\n* Experience with installations, workflow mapping, or clinical program coordination preferred.\n* Experience supporting integrated delivery networks or Kaiser Permanente is a plus.\n* Ability to use Microsoft Word, Excel, PowerPoint, and Outlook efficiently.\n* Strong communication skills to present technical information clearly and interact professionally at all organizational levels.\n* Ability to mentor and support the development of Clinical Specialists.\n* Strong time management and organizational skills.\n* Emphasis on strong customer service and support skills.\n* Ability to handle multiple field-based projects at the same time.\n* Strong written communication skills including accurate and timely report writing.\n* Ability to prioritize customer needs and support customer success across multiple sites.\n* Ability to present confidently in front of small groups including clinicians and hospital leadership.\n* Ability to understand basic mathematical requirements for quote and discount calculations.\n* Ability to work independently in a fast-paced field environment.\n\n**Physical Requirements:**\n\nThe position requires the ability to perform the following physical demands and/or have the listed capabilities:\n\n* Ability to use hands and fingers to handle and manipulate items including keyboards.\n* Ability to stand, talk, hear, and travel for extended periods.\n* Ability to lift and carry 25 to 50 pounds.\n* Close vision required for reviewing documents and equipment.\n\n**Travel:**\n\n* Ability to travel up to 75 percent of the time across Kaiser Permanente facilities.\n\n**Salary and Benefits:**\n\n* $90,000.00 + $50k variable compensation opportunity\n* Medical, Dental, Vision\n* Life Insurance\n* 401k\n* Paid Time Off\n* #LI-Remote\n\n*In the event that COVID-19 vaccine mandates issued by the federal government, or by state or local government become effective and enforceable, the Company will require that the successful candidate hired for positions covered under relevant government vaccine mandate(s) be fully vaccinated against COVID-19, absent being granted an accommodation due to medical or sincerely held religious belief or other legally required exemption.*\n\n*Applicants to positions where vendor credentialing or other similar requirements exist to enter facilities will be required to comply with the credentialing requirements of the facilities, including complying with vaccine requirements.*\n\n*For all positions, the Company encourages vaccination against COVID-19 and requires that the successful candidate hired be willing to test for the COVID-19 virus periodically and wear a face covering indoors as required, absent being granted an accommodation due to medical or sincerely held religious belief or other legally required exemption.*\n\n  \nEEO Information:\n\nFujifilm is committed to providing equal opportunities in hiring, promotion and advancement, compensation, benefits, and training regardless of nationality, age, gender, sexual orientation or gender identity, race, ethnicity, religion, political creed, ideology, national, or social origin, disability, veteran status, etc.\n\nADA Information:\n\nIf you require reasonable accommodation in completing this application, interviewing, completing any pre-employment testing, or otherwise participating in the employee selection process, please direct your inquiries to our HR Department (hcushr.department@fujifilm.com or (330) 425-1313).",
+      "salary": "\ud83d\udcb0 90000.0\u201390000.0 USD/yearly",
+      "match_score": 99,
+      "matched_terms": [
+        "customer service",
+        "specialist",
+        "scheduling",
+        "coordinator",
+        "troubleshooting",
+        "documentation",
+        "remote"
+      ],
+      "queued_at": null
+    },
+    "776efaac88932e6eea01": {
+      "id": "776efaac88932e6eea01",
+      "title": "Senior Recruiting Coordinator - Contractor",
+      "company": "TRM Labs",
+      "location": "Los Angeles, CA, USA",
+      "category": "Customer Success",
+      "site": "indeed",
+      "job_url": "https://www.indeed.com/viewjob?jk=de9f5369d505621a",
+      "job_url_direct": "https://jobs.ashbyhq.com/trm-labs/a0a01b27-d165-4366-9fa1-df5610c9a9f9?utm_source=KaWmZ89zGg",
+      "description": "**Build a Safer World.**\n------------------------\n\nTRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure.\n\nWe\u2019re looking for a Senior Recruiting Coordinator to deliver an exceptional candidate and interviewer experience and help lead the day-to-day work of our global coordination team. You\u2019ll own complex interview scheduling, bring deep Ashby expertise, use metrics to improve performance, and mentor fellow coordinators. You\u2019ll also manage the day-to-day work of the AI agents we\u2019re building to support recruiting coordination.\n\nPartnering closely with Talent Operations, you\u2019ll improve how our people, systems, and AI agents work together. This is a hands-on role for someone who communicates proactively, brings solutions, and moves with urgency, with opportunities to grow into people management over time.\n\n**The impact you will have:**\n-----------------------------\n\n* Own complex interview scheduling across teams and time zones, delivering a responsive, well-organized experience for candidates and interviewers.\n* Serve as the team\u2019s Ashby expert, resolving scheduling issues, coaching coordinators, and partnering with Talent Operations to improve workflows.\n* Own day-to-day coordination operations and support Talent Operations projects, keeping Ashby records, interview plans, and scheduling data accurate and up to date.\n* Drive coordination performance through accurate reporting on interview volume, time to schedule, SLA adherence, reschedules, and candidate and interviewer feedback.\n* Develop fellow coordinators through onboarding, training, and practical coaching, helping the team manage priorities, workloads, and coverage.\n* Manage AI agents that support recruiting coordination, reviewing their work, resolving exceptions, and improving their accuracy and reliability with Talent Operations.\n* Partner closely with recruiters and the Talent team, aligning on priorities, communicating risks early, and bringing clear recommendations that keep interviews moving.\n\n**What we\u2019re looking for:**\n---------------------------\n\n* 4+ years of recruiting coordination experience, with demonstrated success managing complex, high-volume scheduling in a fast-moving environment.\n* Advanced Ashby expertise is required, including interview plans, interviewer pools, scheduling links, calendar integrations, and independent troubleshooting.\n* Experience supporting Talent Operations or coordination operations, including ATS data quality, workflow maintenance, and process documentation.\n* Strong command of Ashby reporting and coordination metrics, with a track record of translating data into better scheduling outcomes.\n* Experience mentoring coordinators, leading training, and helping teammates use Ashby confidently and effectively.\n* Clear, proactive communication and the ability to build trusted partnerships with candidates, interviewers, recruiters, and Talent Operations.\n* Sound judgment and a strong sense of urgency: you investigate problems, recommend solutions, and follow through without repeated direction.\n* Applied AI fluency, including writing instructions, evaluating outputs, and identifying when human judgment is needed. Experience managing AI agents is a strong plus.\n\n**About the Team:**\n-------------------\n\n* Our talent team is fully remote, embracing async communication and collaboration through Slack channels, thorough documentation, and proactive updates to keep work moving forward smoothly across time zones.\n* We hold weekly RC team syncs to review priorities and solve coordination challenges. Coordinators also participate in hiring syncs for the roles they support, staying close to candidate progress, hiring decisions, and upcoming needs.\n* Driven by a dedication to our craft, we continuously refine our best practices and data quality to deliver an exceptional experience for both internal stakeholders and candidates, supported by precise, reliable reporting.\n\n**Team Operating Rhythms:**\n---------------------------\n\n* Based in the Pacific Time Zone, working 8:30 a.m.\u20135:30 p.m. PT.\n* As a globally distributed team, we operate across various time zones, yet most of us overlap for collaboration and meetings between 7 a.m.\u201312 p.m. PT.\n* An active scheduling workload alongside coordination operations, Ashby data maintenance, mentoring, reporting, and AI agent oversight.\n* Advance coverage planning for holidays and absences, with clear owners and next steps.\n\n**Learn about TRM Speed in this position:**\n-------------------------------------------\n\n* When an interviewer cancels, you promptly identify alternatives, recommend a solution, and confirm the revised plan with the candidate and interview team.\n* When scheduling misses turnaround targets, you use Ashby data to diagnose the issue, recommend a change, and track whether performance improves.\n* When an AI agent sends incomplete instructions, you correct the affected communications and partner with Talent Operations to test a fix.\n\n**Application Instructions**\n----------------------------\n\nIf you\u2019re interested in joining TRM, we encourage you to apply directly. Every application is reviewed by our Talent team.\n\nBefore applying, review the job description carefully and highlight the experience and impact that best demonstrate the required qualifications. Please also provide thoughtful and accurate answers to the application questions, as these will be used to evaluate your skills and qualifications for the role.\n\nIf you send your resume directly to someone at TRM, we can\u2019t guarantee it will reach the appropriate hiring team. Applying directly is the best way to ensure your application will be considered.\n\n**Interviewing with TRM**\n-------------------------\n\nOur process is designed to understand how you think, solve problems, and deliver impact, while allowing you to evaluate TRM. Most interview processes include a case study, an AI skills assessment, and a Leadership Principles interview.\n\n* **Recruiter Intro:** Qualifications, motivations, and alignment with the role.\n* **Hiring Manager:** Deep dive into your relevant experience, skills, and impact.\n* **First Round:** 1\u20132 interviews focused on the skills most critical to the role.\n* **Final Round:** Hands-on case study. This is usually a panel-style session where we go deeper into your craft, problem-solving, and alignment with TRM.\n* **References:** Former colleagues who can provide insight into your work and impact.\n* **Offer:** Congrats! Your recruiter will present the offer and compensation details.\n* **Welcome to TRM:** We're excited to build a safer world with you!\n\nYour recruiter will share your specific interview plan and preparation guidance along the way.\n\n**AI Fluency at TRM**\n---------------------\n\nAI fluency is a baseline expectation at TRM.\n\nWe believe AI meaningfully changes how top performers operate. We expect every team member to use AI to accelerate and reimagine their craft, not just automate surface tasks.\n\nAt TRM, AI fluency means you are among the top 10 percent of operators in your function in how you apply AI to:\n\n* Accelerate repeatable workflows\n* Structure and solve problems\n* Improve output quality\n* Increase speed and leverage\n\nYou will be evaluated on applied AI fluency during the interview process.\n\n**Life at TRM**\n---------------\n\nWe are building a safer world. That promise shows up in how we work every day.\n\nTRM moves FAST. We are a high-velocity, high-ownership team that expects clarity, follow-through, and impact. People who thrive here are energized by hard problems, experimentation, and continuous feedback. If something takes months elsewhere, it will ship here in days.\n\nOur work sits at the intersection of AI, national security, and fighting crime. The problems are complex, the stakes are real, and the environment evolves quickly. The pace and intensity of the work reflect the importance of the mission. As a result, the way we operate requires a high level of ownership, adaptability, collaboration, and creative problem-solving.\n\nAt TRM, you should expect:\n\n* Priorities and targets to change quickly\n* Operating with a high degree of ambiguity\n* A high level of personal ownership and accountability\n* Close collaboration across teams and functions\n* Frequent, high-touch communication\n* Creative problem-solving and out-of-the-box thinking\n* A pace that rewards urgency, adaptability, and outcomes\n\nThis environment is energizing for people who enjoy building, solving hard problems, and making progress in situations that are not always fully defined. It also requires thriving in ambiguity, adjusting course as new information emerges, and maintaining focus and positivity in a fast-moving and intense environment.\n\nWe also recognize that this style of operating is not for everyone. If you are primarily optimizing for predictability or a consistently balanced workload, we encourage you to use the interview process to pressure-test whether this environment is truly the right fit. We want teammates who thrive here, not just survive here.\n\nIf you are excited by meaningful problems, motivated by ambitious goals, and energized by working alongside mission-driven colleagues, there is a good chance you will find TRM to be an exceptional place to grow and contribute.\n\n**Leadership Principles**\n-------------------------\n\nWe hire and grow against three leadership principles. They\u2019re the standards for how we operate, treat each other, and make decisions.\n\n* Impact-Oriented Trailblazer: We put customers first and move with speed, focus, and adaptability. We treat every plan like an experiment \u2013 test, ship, measure, and iterate quickly.\n* Master Craftsperson: We care deeply about our craft. We balance speed with high standards, own outcomes end\u2011to\u2011end, and invest in getting better everyday.\n* Inspiring Colleague: We add clarity and energy, not noise. We bring humility, candor, and a one\u2011team mindset \u2014 giving and receiving feedback to make the team stronger.\n\n**Join our Mission**\n--------------------\n\nAt TRM, we care deeply about our craft. We are looking for individuals who want their work to matter, who experiment with speed and rigor, and who take pride in building a safer world for billions of people. If you\u2019re excited by TRM\u2019s mission but don\u2019t check every box, we encourage you to apply \u2014 we hire for slope, judgment, and the will to learn fast.\n\nTRM is a Series C company with $220M in total funding, backed by Goldman Sachs, Bessemer, Y Combinator, Thoma Bravo, and others. Headquartered in San Francisco, TRM operates as a distributed-first company with hubs in Los Angeles, San Francisco, New York, Washington D.C., London, and Singapore.\n\n**Privacy Policy and Additional Information**\n---------------------------------------------\n\nBy submitting your application, you agree to allow TRM Labs to process your personal information in accordance with our Privacy Policy.\n\nWe collect the information you provide (such as your resume, work history, and contact details) solely for the purpose of evaluating your candidacy for current and future roles at TRM.\n\nBecause our hiring cycles for certain positions may span 24 to 36 months, we retain your personal information for up to 36 months from the date of your application. After that period, your data is deleted unless a different retention period is required or permitted by law.\n\nIf you are located in the European Economic Area, the United Kingdom, or another jurisdiction with applicable data protection laws, you have the right to access, correct, or request deletion of your personal data at any time before that period ends. To exercise any of these rights, contact us at privacy@trmlabs.com.\n\nTo notify TRM Labs that you believe this job posting is non-compliant, please submit a report through this form. No response will be provided to inquiries unrelated to job posting compliance.\n\nThe use of AI tools of any kind (including but not limited to notetakers, interview assistants, and real-time coaching tools such as Otter.ai, Fireflies, Fathom, Cluey, or similar) during TRM interviews is not permitted without prior approval from TRM. TRM uses its own internal tools for note-taking to ensure a consistent and confidential experience for all candidates.\n\nWe are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this form.\n\n### **Recruitment agencies**\n\nTRM Labs does not accept unsolicited agency resumes. Please do not forward resumes to TRM employees. TRM Labs is not responsible for any fees related to unsolicited resumes and will not pay fees to any third-party agency or company without a signed agreement.",
+      "salary": "",
+      "match_score": 99,
+      "matched_terms": [
+        "scheduling",
+        "coordinator",
+        "recruiter",
+        "recruiting",
+        "troubleshooting",
+        "documentation",
+        "remote"
+      ],
+      "queued_at": null
+    },
+    "e95699aff629d131664e": {
+      "id": "e95699aff629d131664e",
+      "title": "Clinical Coordinator",
+      "company": "Streamline Imaging",
+      "location": "Remote, USA",
+      "category": "Customer Success",
+      "site": "indeed",
+      "job_url": "https://www.indeed.com/viewjob?jk=cb19c0d8d9730634",
+      "job_url_direct": "https://apply.appone.com:443/job/6b2056f19963961ef779fc31?utm_source=INDEED",
+      "description": "#### **Streamline Work Comp \u2014 Full Time Clinical Coordinator (Remote)**\n\nPay: $19.00/hour\n\nSchedule: Monday\u2013Friday 100% Remote | Equipment Provided\n\nLocation Restrictions: Not currently hiring in NY, WA, DC, OR, or UT\n\nReference checks required\n\n#### **About the Position**\n\nStreamline is seeking a detail-oriented and organized Clinical Coordinator to support the daily operations of our Clinical Services Department. This position plays an important role in coordinating communication between healthcare providers, clients, and internal teams to ensure timely processing of clinical documentation, reporting, and service authorizations for injured workers.\n\nThe ideal candidate will have strong communication skills, excellent attention to detail, and the ability to manage multiple tasks in a fast-paced environment.\n\n#### **Key Responsibilities**\n\n* Communicate with healthcare providers, insurance adjusters, and nurse case managers regarding assigned injured worker referrals.\n* Coordinate with providers to obtain required clinical documentation, treatment updates, and visit attendance information.\n* Assist with tracking and coordinating authorizations and reauthorizations for rehabilitation services.\n* Manage the assignment, coordination, and distribution of clinical reports between Streamline's clinical staff and clients.\n* Maintain consistent communication with internal departments to support efficient workflows and timely resolution of outstanding requests.\n* Follow up on missing documentation, pending reports, and outstanding authorization requests.\n* Maintain accurate and organized records of communications, documentation requests, and referral updates.\n* Perform additional administrative and coordination duties as assigned.\n\n#### **Required Qualifications:**\n\n* High school diploma or equivalent.\n* Proficiency in Microsoft Word and Excel.\n* Strong written and verbal communication skills.\n* Customer service experience or demonstrated customer service skills.\n* Excellent organizational skills and attention to detail.\n* Ability to manage multiple priorities and meet deadlines.\n* Ability to communicate professionally and effectively by phone and email.\n\n#### **Preferred Qualifications:**\n\n* Familiarity with medical terminology.\n* Previous experience in healthcare administration, medical coordination, or a related field.\n\n#### **We're looking for someone who is:**\n\n* Organized and detailoriented: Able to track multiple requests, follow up on outstanding items, and maintain accurate information.\n* A strong communicator: Comfortable communicating with healthcare providers, insurance professionals, and internal teams by phone and email.\n* Proactive and dependable: Takes initiative to follow up on pending requests and keep processes moving.\n* Adaptable: Comfortable managing changing priorities in a fastpaced environment.\n* Teamoriented: Works effectively with others while independently managing assigned responsibilities.\n\n#### **Join Our Team**\n\nIf you're an organized, dependable professional who enjoys coordinating information, communicating with others, and keeping processes running smoothly, we encourage you to apply for our Clinical Coordinator position at Streamline.\n\n#### **Hiring Process:**\n\n* Recruiter phone screen\n* Virtual interview\n* Reference verification\n\n#### **Application Status and Communication:**\n\nOnly candidates selected to move forward will be contacted directly via email. Please do not call or email our home office for application status updates. There is no direct phone number for Recruiting. Application updates are available only from the recruiter via email.\n\n#### **About Streamline Imaging LLC**\n\nStreamline is a fast-growing company looking for capable individuals who want to grow with our company and establish a stable career in the workers\u2019 compensation industry. Streamline strongly supports the internal advancement of our employees with promotional opportunities extended exclusively to in-house employees, along with annual, above-market merit increases and generous paid-time off and medical benefits.",
+      "salary": "\ud83d\udcb0 \u201319.0 USD/hourly",
+      "match_score": 99,
+      "matched_terms": [
+        "customer service",
+        "administrative",
+        "coordinator",
+        "recruiter",
+        "recruiting",
+        "documentation",
+        "remote"
+      ],
+      "queued_at": null
+    },
+    "22df71bd691dc88f98c9": {
+      "id": "22df71bd691dc88f98c9",
+      "title": "Registration Coordinator",
+      "company": "Maritz",
+      "location": "Remote, USA",
+      "category": "Customer Success",
+      "site": "indeed",
+      "job_url": "https://www.indeed.com/viewjob?jk=85b686a7268191e7",
+      "job_url_direct": "https://maritz.wd1.myworkdayjobs.com/en-US/Maritz/job/Virtual/Registration-Coordinator_R15469",
+      "description": "**Where Human Connection Fuels Possibility**\n\nAt Maritz, decades of innovation and perseverance have built more than just a strong reputation \u2014 they\u2019ve shaped a culture where human connection and collaboration are at the heart of everything we do.\n\nJoining Maritz means becoming part of a workplace grounded in a critical truth; people and their potential is our greatest resource.\n\nMaritz helps companies achieve their business goals by inspiring people to perform their best. We design experiences, incentives, and recognition programs that spark action and deliver measurable impact.\n\nAnd we\u2019ve brought this human-first design inward \u2013 intentionally building teams that care for each other and collaborate powerfully. In our most recent employee survey, nearly 90% of respondents said that their managers care about their concerns and 82% said they feel genuinely appreciated. We know that when employees feel seen, supported, and celebrated for who they are, they thrive and so does our business.\n\nThat\u2019s why we\u2019ve created a flexible, environment that empowers you to do your best work without sacrificing what matters most to you. In fact, in that same survey, nearly 90% of respondents said they have the flexibility they need to balance work and personal life and nearly 80% said Maritz does a great job prioritizing employee well being.\n\nWe have a passion for excellence and genuine care for the people making it possible.\n\nThe Registration Coordinator gathers client requirements, builds basic website functionality and translates programming customizations to developers in order to deliver a quality online registration site within the constraints of project cost, time and scope. The Registration Coordinator serves as part of the overall project team.\n\nThis position can be 100% remote located in the following states: **AL, FL, GA, ID, IN, IA, KS, KY, LA, MI, MS, MO, MT, NE, NV, NH, NC, ND, OH, OK, PA, SC, SD, TN, TX, UT, VA, WV, WI, WY.**\n\n**What You\u2019ll Be** **Doing**\n\n* Serve as the primary contact for client registration service needs across a portfolio of moderately complex accounts.\n* Test websites and internal applications for functionality and quality control; proof confirmations, tickets, and registrant communications.\n* Collaborate with internal departments to gather website specifications and deliver to IT for build.\n* Provide customer service support, including data entry instructions and financial processing information.\n* Assist with scheduling production jobs for ticketing, credentialing, collation, and mailings.\n* Manage workload within project budget hours and provide weekly status reports.\n* Support onsite services and contribute to final event preparations.\n\n**What You\u2019ll Bring**\n\n* College degree or equivalent work experience (Business or Hospitality degree a plus).\n* Strong analytical and problem-solving skills.\n* Proficiency in Microsoft Office Suite, including Outlook, Word, and Excel.\n* Excellent customer service skills with the ability to multitask.\n* Professional communication and presentation skills.\n\n**Nice To Have**\n\n* Basic understanding of HTML.\n* Experience working with registration platforms or event technology systems.\n* Familiarity with SharePoint and Workday for training and documentation.\n\n**Working Logistics & Things You Should Know**\n\nThis is a remote role.\n\nThis position requires up to 10\u201315% travel for onsite event support.\n\nThis position operates on CST.\n\n**DISCLAIMER:** This job description is designed to indicate the general nature and level of work performed by associates within this classification. It is not designed to confirm or be interpreted as a comprehensive summary of all duties, responsibilities and qualifications required of associates assigned to this job.\n\n**Regular and reliable attendance is an essential requirement of this position and is necessary to successfully perform the duties of the role.**\n\nMaritz offers a comprehensive benefits package for full-time employees including medical, dental, vision, life insurance, disability, paid parental leave, 401k, tuition reimbursement, paid time off, year end holiday closure, and more!\n\n**View all details at:** www.MaritzBenefits.com\n\nMaritz will only employ applicants who have authorization to work permanently in the U.S. This is not a position for which sponsorship will be provided. Those who need sponsorship for work authorization now or in the future are not eligible for hire. No calls or agencies please.\n\nMaritz is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to sex, race, color, religion, national origin, age, marital status, political affiliation, sexual orientation, gender identity, genetic information, disability or protected veteran status. We are committed to providing a workplace free of any discrimination or harassment.\n\nIf you have a disability and are having difficulty accessing or using this website to apply for a position, you can request help by calling 1-636-827-0380 or by sending an email to recruitment@maritz.com.",
+      "salary": "",
+      "match_score": 99,
+      "matched_terms": [
+        "customer service",
+        "associate",
+        "scheduling",
+        "data entry",
+        "coordinator",
+        "documentation",
+        "remote"
+      ],
+      "queued_at": null
+    },
+    "c9a94cff5eb14e25dedb": {
+      "id": "c9a94cff5eb14e25dedb",
+      "title": "Care Coordinator",
+      "company": "Remedy",
+      "location": "Remote, USA",
+      "category": "Customer Success",
+      "site": "indeed",
+      "job_url": "https://www.indeed.com/viewjob?jk=65833f3575abf8ae",
+      "job_url_direct": "https://grnh.se/462dste02us",
+      "description": "**Thirty Madison is now part of** **Remedy****! You can read more about the acquisition** **here****. We are excited to join forces and continue to revolutionize healthcare accessibility!**\n\nAs a Care Coordinator, you will work closely with our clinical team and patients through many stages of their Remedy journey. The role is both patient and clinical-facing, from helping patients receive medical records, to assisting providers in coordinating treatment plans. You'll partner with and support the Customer Experience team, our medical network, and patients across all of our brands. A successful Care Coordinator must be comfortable speaking with others across various channels (primarily email/message) compassionately and professionally.\n\n**Comp | Perks | Benefits**\n\n* The base pay range for this position is $20.00 per hour\\*\\*\n* Robust and affordable Medical, Dental, and Vision plan options\n* Vacation time off policy - up to 10 vacation days accrued your first year. Vacation time begins accruing immediately\n\n*\\*\\*Base pay offered may vary depending on job-related knowledge, skills, and experience.*\n\n**What you get to do every day**\n\n* Work collaboratively and alongside a multi-disciplinary team of providers, nurses, and customer service agents to ensure a high-quality patient experience by understanding the scope of practice across all patient-facing roles and acting as a patient liaison.\n* Ensure processes and procedures are being followed - which allows efficient, effective, and timely delivery of care\n* Identify potential quality issues in care and escalate as appropriate\n* Escalate urgent patient concerns in a timely manner per workflows\n* Manage patient questions and concerns, properly route patient information/requests to relevant team member(s) as appropriate\n* Provide administrative and communication support for our provider network\n* Coordinate the treatment and resources available to patients\n* Other duties as assigned\n\n**What you bring to the role**\n\n* A certified medical assistant with a minimum of one year of experience in a medical environment\n* Demonstrate excellent verbal and written communication skills, serving as the primary point of contact for patient messages\n* Pay close attention to detail, recognizing the importance of every aspect of patient care, with the ability to problem solve to help resolve patient concerns\n* Possess a service-oriented mindset, empathetically understand patients' perspectives and communicate clearly, kindly, and directly with both patients and internal team members\n* Be self-motivated and willing to go the extra mile to help people navigate a complex industry\n* Skilled at using online tools and technology to deliver care and communicate effectively with patients\n* Adhere to the assigned work schedule, which includes regular weekends and some holidays, must be reliable and dependable\n\n**IT Requirements:**\n\n* Reliable at-home internet with a download speed of at least 25 Mbps and an upload speed of at least 5 Mbps\n* A quiet place in your home to receive inbound and place outbound calls.\n\n**Physical Requirements:**\n\n* Manual dexterity, arm and upper body range of motion sufficient for use of a keyboard, mouse, and telephone 7-8 hours per day.\n* Speech and hearing sufficient for in-person communication 7-8 hours per day.\n* Vision sufficient for use of a computer monitor.\n* Ability to sit or stand at a desk for 7-8 hours per day.\n\n**U.S. Applicants Only**\n\n**Don't meet every single requirement?** Studies have shown that women and people of color are less likely to apply to jobs unless they meet every single qualification. At Remedy we are dedicated to building a diverse, inclusive and authentic workplace, so if you're excited about this role but your past experience doesn't align perfectly with every qualification in the job description, we encourage you to apply anyways. You may be just the right candidate for this or other roles.\n\nWe will ensure that individuals with disabilities are provided reasonable accommodation to participate in the job application or interview process, to perform essential job functions. Contact us at recruiting@thirtymadison.com to request accommodation.\n\n\\*This employer participates in E-Verify and will provide the federal government with your I-9 Form information to confirm that you are authorized to work in the U.S.\\*\n\n* **Please be aware that there are fraudulent entities who are falsely claiming to be or represent Remedy in order to solicit sensitive personal information or payment. Remedy is not in any way associated with these entities or practices. The safety and integrity of those seeking employment with us is of the utmost importance and we actively work with our legal and security teams to prevent future incidents.**\n\n**Remedy will never ask for sensitive information or payment when engaging with job seekers. The entities use many methods to perpetuate these scams, including but not limited to: participating in a text-only interview, using Remedy's trademarks on their correspondence, or providing you with a seemingly legitimate offer letter. If you suspect you are a victim of this scamming, we encourage you to cease further contact and report the crime to** **The Federal Trade Commission****.**",
+      "salary": "\ud83d\udcb0 20.0\u201320.0 USD/hourly",
+      "match_score": 99,
+      "matched_terms": [
+        "customer service",
+        "associate",
+        "inbound",
+        "administrative",
+        "coordinator",
+        "recruiting",
+        "remote"
+      ],
+      "queued_at": null
+    },
+    "b1558211c1e07b1eb681": {
+      "id": "b1558211c1e07b1eb681",
+      "title": "Recruiting Coordinator",
+      "company": "Ampcus Inc",
+      "location": "Washington, DC, USA",
+      "category": "Customer Success",
+      "site": "indeed",
+      "job_url": "https://www.indeed.com/viewjob?jk=91f130ef9bab764c",
+      "job_url_direct": "https://www2.jobdiva.com/portal/?a=f6jdnwfgzljyt8nrqe1m5h4azs51kh0512je8vr38o1mau4o0pj56y1nwo2ig9o1&compid=-1#/jobs/32542389",
+      "description": "Ampcus Inc. is a certified global provider of a broad range of Technology and Business consulting services. We are in search of a highly motivated candidate to join our talented Team.\n  \n**Job Title:** Recruiting Coordinator\n  \n**Location(s):** Remote\n  \n**Duration:** 3 months\n  \n**Standard work hours:** 9 - 4pm. (8hrs a day)\n  \n  \n**Job Summary:**  \nResponsible for supporting the talent acquisition team through the recruitment life cycle. Provide administrative and operational support to help ensure seamless interfaces between recruiters, candidates, and systems. The primary role facilitates the following tasks:\n  \n  \n**Key Responsibilities:**  \n\n* Coordinate interview schedules for external and internal candidates; communicate with candidates, as well as internal interviewers and/or administrators to negotiate and adjust schedules as necessary; manage multiple interview calendars for an array of applicants and Hiring Managers simultaneously through Microsoft Outlook.\n* Create, verify and send interview details to candidates and the selection committee.\n* Arrange travel and accommodations for candidates, as needed.\n* Coordinate with additional internal support teams within TA and outside including HR Operations, Learning and Development, ITS, and other Human Resources Partners to ensure a seamless on-boarding and Day 1 experience for new hires.\n* Assist with department projects and initiatives as needed.\n\n**Required Qualifications:**  \n\n* High school degree or equivalent; Associates or Bachelor\u2019s degree preferred.\n* 3 years of proven experience within a recruitment coordinator role or administrative function where managing complex calendar scheduling was required.\n* Impeccable attention to detail in a fast-paced, ever-changing work environment.\n* Track record of delivering extraordinary customer service.\n* Ability to handle confidential HR information with discretion.\n* Outstanding interpersonal, verbal and written communication.\n* Exceptional time management: proactive with a strong sense of urgency, with the ability to successfully manage multiple tasks at once.\n* Experience working with an applicant tracking system (ATS) and CRM tools; iCIMS and Eightfold are preferred.\n* Highly skilled in MS Outlook, Teams, and Excel.\n\nAmpcus is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, protected veterans or individuals with disabilities.",
+      "salary": "",
+      "match_score": 99,
+      "matched_terms": [
+        "customer service",
+        "associate",
+        "scheduling",
+        "administrative",
+        "coordinator",
+        "recruiter",
+        "recruiting"
+      ],
+      "queued_at": null
+    },
+    "4fdfdf7845fcc1fb70b4": {
+      "id": "4fdfdf7845fcc1fb70b4",
+      "title": "Senior Coordinator, Radiology Operations",
+      "company": "Baylor College of Medicine",
+      "location": "Houston, TX, USA",
+      "category": "Customer Success",
+      "site": "indeed",
+      "job_url": "https://www.indeed.com/viewjob?jk=7693a727e9d8352b",
+      "job_url_direct": "https://jobs.bcm.edu/job/Houston-Senior-Coordinator%2C-Radiology-Operations-TX-77001/1458924400/?feedId=424300&utm_source=Indeed&utm_campaign=Baylor_Indeed",
+      "description": "**Summary**\n-----------\n\nThe Senior Radiology Service Coordinator supports the daily operations of BCM Radiology services at BSLMC by coordinating communication, workflow, and administrative activities between radiologists, referring providers, clinical staff, and patients. This role ensures the efficient flow of imaging studies through the interpretation process, facilitates timely communication of critical results, and provides operational support for radiology information systems. The finalist works closely with physicians and hospital personnel to promote high-quality patient care, service excellence, and regulatory compliance. These positions are included in the staffing plan supporting BCM Radiology services at BSLMC.\n\nThis position will be working a rotating schedule from Monday to Sunday from 7 a.m. to 10 p.m. with rotating weekends. All shifts will be eight hours. Ideal candidates should be open to working flexible schedules with off days during the week\n\n**Job Duties**\n--------------\n\n* Serve as the primary liaison between radiologists, referring physicians, hospital clinical teams, and support departments.\n* Manage inbound and outbound communications, including routing physician calls and facilitating communication regarding imaging studies and results.\n* Verify provider identities and assist with the communication of critical imaging results in accordance with departmental policies.\n* Prepare imaging examinations for radiologist interpretation by obtaining prior studies, clinical documentation, and other relevant materials.\n* Monitor worklists and coordinate workflow assignments to support efficient study turnaround times and balanced workloads.\n* Assist with patient throughput and scheduling activities to support operational efficiency.\n* Navigate and troubleshoot radiology information systems, including PACS, RIS, and voice recognition software, escalating issues as appropriate.\n* Enter, track, and follow up on service requests and technical support tickets.\n* Maintain accurate records and documentation in accordance with departmental and institutional requirements.\n* Support quality, compliance, and patient safety initiatives by adhering to regulatory, accreditation, and organizational standards.\n* Collaborate with physicians, hospital staff, and leadership to resolve operational issues and improve workflow processes.\n* Performs other duties as assigned.\n\n**Minimum Qualifications**\n--------------------------\n\n* Education Required: High School diploma or GED.\n* Experience Required: Four years of relevant experience.\n* Certification/Licenses/Registration: None Required.\n\n**Preferred Qualifications**\n----------------------------\n\n* Education: Associate\u2019s degree in healthcare administration, information technology, or a related field.\n* Experience in healthcare operations, radiology, medical office administration, call center operations, or hospital-based patient services preferred.\n* Working knowledge of PACS, RIS, EMR systems, and Microsoft Office applications preferred.\n* Strong communication, organizational, problem-solving, and customer service skills.\n* Ability to multitask in a fast-paced healthcare environment while maintaining accuracy and professionalism.\n* Knowledge of healthcare privacy, compliance, and patient safety standards preferred.\n\n**Work Authorization Requirement:**\n\n**This position is not eligible for visa sponsorship.** Candidates must be legally authorized to work in the United States at the time of application and throughout the duration of employment.\n\nBaylor College of Medicine is an Equal Opportunity/Affirmative Action/Equal Access Employer.",
+      "salary": "\ud83d\udcb0 52109.0\u201361304.0 USD/yearly",
+      "match_score": 99,
+      "matched_terms": [
+        "customer service",
+        "associate",
+        "inbound",
+        "scheduling",
+        "administrative",
+        "coordinator",
+        "staffing"
+      ],
+      "queued_at": null
+    },
+    "03d66f9fd3dcef39ab01": {
+      "id": "03d66f9fd3dcef39ab01",
+      "title": "Recruiting Coordinator",
+      "company": "Odyssey Behavioral Healthcare",
+      "location": "Franklin, TN, USA",
+      "category": "Customer Success",
+      "site": "indeed",
+      "job_url": "https://www.indeed.com/viewjob?jk=5cb4c1805d6562e1",
+      "job_url_direct": "https://click.appcast.io/t/dD7OeXNVItNn06Pcbx90ryUcH5ioekYRJ0voON34Nn8=",
+      "description": "**\\*\\*This is a full-time TEMPORARY position that we are looking to fill for 6 weeks.\\*\\***\n\n**It is a fully remote position that can be worked from anywhere in the continental U.S. however must work an 8am to 5pm** **EST or CST schedule.**\n\n**Who We Are**\n\nOdyssey Behavioral Healthcare believes that each person deserves the opportunity to embark on a new journey to reach their optimal level of health. Odyssey\u2019s network of behavioral healthcare services provides support to individuals throughout their journey by combining compassionate, evidence-based treatment with concierge-quality amenities.\n\n**Position Summary**\n\nThe Recruiting Coordinator partners with Talent Acquisition team members throughout the organization to source, attract, screen, and help recruit a diverse pool of qualified and capable talent to highly specialized treatment centers. Position assists with recruiting logistics, coordinates interviews, and manages paperwork.\n\n**Relationships and Contacts**\n\n***Within the organization:*** Builds and maintains close professional relationships with Human Resources, Talent Advisors, hiring managers within the organization and other personnel throughout the organization.\n\n***Outside the organization***: Helps to maintain professional relationships with internship programs, and prospective candidates within the behavioral healthcare space.\n\n**Position Responsibilities**\n\n**Essential Responsibilities**\n\n* Supports all phases of the recruitment process along with Talent Advisors.\n* Supports and conducts efficient and effective recruiting methods and strategies based on the available role, industry standards, and the needs of the organization.\n* Assists TA team members with job posting and advertisement processes.\n* Screens applications and selects qualified candidates.\n* Assists with the interview process, coordinates candidate interviews, attending and conducting interviews.\n\n**Additional Responsibilities**\n\n* Ensures position competency compliance with federal, state, and local employment laws and regulations, and company policies.\n* Performs other duties as assigned.\n\n**Minimum Requirements**\n\n**Education and Experience**\n\nPosition requires a High School diploma or equivalent, bachelor\u2019s degree preferred, and 1+ years relevant experience, preferably in healthcare.\n\n**Physical Requirements**\n\n* While performing the duties of this job, the employee will be required to communicate with peers/general public, clients and/or vendors\n* Tolerant to various noise levels: noise level in the work environment varies \u2013 may be very quiet to moderate\n* Job performance will require the ability to sit or remain stationary for extended periods of time\n* While performing the duties of this job, the employee may be required to talk or hear, sit, stand, walk, reach, climb or balance, stoop, kneel, crouch or crawl, taste or smell.\n* Ability to move up to 25 pounds\n\n**Skill Competencies**\n\n* **Accountability:**\n  + Demonstrates a high level of accountability and follow through.\n  + Excellent time management skills.\n* **Ethical Practice:** Maintains high levels of personal and professional integrity, acts an ethical agent within the organization, promotes core values of integrity and accountability throughout the organization.\n* **Communication:** Effectively delivers a high level of professionalism in written and verbal communications, listens to and addresses the concerns of others, appropriately translates information throughout various levels of the organization while exercising a high level of discretion/judgement, models effective communication to others throughout the organization.\n* **Cultural Effectiveness:** Values and considers the perspectives and backgrounds of all customers, interacts with others in a culturally competent context, promotes a culture and practices that promote diversity, equity, inclusion and belonging.\n* **Business Acumen:** Demonstrates an understanding and alignment with the organization\u2019s operations and business/growth objectives, to include competitive external environment; applies business tools and analysis to inform HR initiatives in alignment with the overall strategic direction of the organization.\n  + Proficient use of technology to include Microsoft Office Suite, virtual scheduling platforms, HRIS/ATS systems, and virtual meeting platforms\n* **Consultation:** Works with internal stakeholders to evaluate challenges and identify opportunities/solutions, builds ongoing support solutions to meet the changing needs of the organization and customers.\n* Demonstrates a commitment to the vision and values of the organization.\n\n***Odyssey Behavioral Healthcare provides equal employment opportunities without regard to race, color, creed, ancestry, national origin, ethnicity, sex, gender, sexual orientation, marital status, religion, age, disability, gender identity, genetic information, service in the military, or any other characteristic protected under applicable federal, state, or local law. Equal employment opportunity applies to all terms and conditions of employment. Odyssey Behavioral Healthcare reserves the right to modify, interpret, or apply this job description in any way the organization desires. This job description in no way implies that these are the only duties, including essential duties, to be performed by the employee occupying this position. Reasonable accommodations may be made to reasonably accommodate qualified individuals with disabilities. This job description is not an employment contract, implied or otherwise. The employment relationship remains \u201cAt-Will.\u201d***",
+      "salary": "\ud83d\udcb0 18.0\u201320.0 USD/hourly",
+      "match_score": 99,
+      "matched_terms": [
+        "scheduling",
+        "coordinator",
+        "recruiting",
+        "talent acquisition",
+        "remote",
+        "operations",
+        "pay \u2265 $16/hr"
+      ],
+      "queued_at": null
+    },
+    "5f8d00c60a1be7067125": {
+      "id": "5f8d00c60a1be7067125",
+      "title": "Event Production - Customer Success Manager",
+      "company": "AVI-SPL",
+      "location": "Remote, USA",
+      "category": "Customer Success",
+      "site": "indeed",
+      "job_url": "https://www.indeed.com/viewjob?jk=62328697996d4de7",
+      "job_url_direct": "https://careers.avispl.com/jobs/13271/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+      "description": "Description:\n\n**WHO WE ARE**\n\nAt AVI-SPL, we pride ourselves on our superior customer service, passion for excellence, spirit of teamwork, and the focus on continued innovation. Our employees are the people who enable us to deliver on those values every business day. That\u2019s why we\u2019re always on the lookout for talented, ambitious people who can make a substantial contribution to our team of smart, down-to-earth, hardworking professionals.\n\nOur Managed Services team offers lots of room for growth! Across all of our teams, we support each other and value the importance of collaboration and the growth mindset. You\u2019ll have daily opportunities to develop your individual skills, become an expert of the traditional and virtual video industry, and be part of an innovative organization.\n\nWe offer a competitive package and a balanced work-life culture. We love what we do and hope you do too - come join us!\n\n**DAY TO DAY RESPONSIBILITIES**\n\n* Work closely with the Service Delivery Manager to assess the administrative and reporting needs to ensure account success.\n* Ensure timelines and delivery of required deliverables are met for service reporting and billing.\n* Facilitate work order creation and invoicing for all contracted projects.\n* Maintain the organization and real time accuracy of all financial trackers and provide forecasts on monthly, quarterly, and annual program spend.\n* Oversee vendor onboarding.\n* Ensure all vendor invoices are collected, approved, and posted in a timely manner.\n* Assist with the development and curation of documentation for the program including standard operating procedures, workflow processes, booking forms and facility checklists.\n* Assist with ensuring documentation across all locations is consistently structured, current and available within client-owned platforms as well as available to internal resources as needed.\n* Ensure all account data is captured to allow for the development of reporting on Service Level Agreements and other data driven metrics to provide forecasts and recommendations to management and clients.\n* Assist with creating utilization reports, production trackers and studio usage reports to identify account trends**,** provide information on productivity improvements, and illustrate how to operate service efficiently.\n* Provide data analytics and insight content for Quarterly Business Reviews\n* Gather the relevant data to identify and evaluate potential risks and service deficiencies within client\u2019s event services operations while implementing process improvement strategies.\n* Work with client third party labor resources in each account to ensure all staff maintain access including technology and infrastructure needs and badging.\n* Learn and work with proprietary client tools and systems, including onboarding, billing, and event management systems\n* Participate in brainstorming ideas and solutions to enhance services offered.\n* Contribute to overseeing the progress and cost effectiveness of all productions within the department and provide guidance and support in order to meet goals and revenue objectives.\n* Occasional travel and after-hours work will be required.\n\n**WHAT WE\u2019RE LOOKING FOR**\n\nMust-have skills & job qualifications\n\n* 5+ years of experience with administrative, financial, or data analysis support of video production or event operations, or similar fields including but not limited to audio/video events and studio operations.\n* Experience in project management including coordinating logistics with multiple entities, vendors, or departments.\n* Proficient working with metrics, databases, documents, and presentation tools, and experience with providing reporting and forecasts.\n* Proficient in advanced spreadsheet usage including developing detailed pivot tables and dashboards.\n* Ability to maintain a positive attitude, even during pressure situations.\n* Track record of being organized, detail-oriented, flexible, and working well in a team atmosphere, as well as having the capability to work well individually, is essential.\n* Strong work ethic, self-direction, self-motivation, patience, persistence, and the ability to get along with coworkers and customers.\n* Excellent customer relationship skills, providing white glove service to clients.\n* Consistent, proactive preparation and responding in a timely manner to multiple channels of communication.\n* Ability to collect and analyze metrics, extract trending data, and provide continuous improvement recommendations.\n* Ability to quickly adapt to changing needs and evolving business processes.\n* Ability to work closely with cross-functional teams including functional leads.\n* Process minded: define process, layout the plan and execute.\n* When facing an issue, have a professional, calm demeanor in front of clients and other staff.\n* When problem solving, offer multiple possible solutions, where applicable.\n* Strong written skills, to always communicate in the correct tone of voice via email, website updates, and instant messaging.\n* Able to work flexible hours to support global teams and clients regardless of US location.\n\nNice-to-have skills\n\n* Experience with live studio and event production workflows and roles, including planning and coordination, as well as day-of operations.\n* Experience in event coordination including database and scheduling management.\n* Knowledgeable of scheduling and project management software inclusive of Momentus.\n\n**OTHER REQUIREMENTS**\n\n* Valid driver\u2019s license and safe driving record\n* Occasional travel is required as needed based on account requirements as well as meetings at AVI-SPL Bureaus and headquarters.\n\n**WHY YOU'LL LIKE WORKING HERE**\n\n* Enjoyable company culture\n* Medical benefits, including vision and dental\n* PTO days (vacation, sick days, and personal days) and paid holidays\n* 5 Employee Resource Groups (ERGs)\n* Training and professional development opportunities\n\n**Pay Type**\n\n**Min Base**\n\n**Max Base**\n\nSalary\n\n$75k\n\n$92k",
+      "salary": "\ud83d\udcb0 75000.0\u201392000.0 USD/yearly",
+      "match_score": 99,
+      "matched_terms": [
+        "customer service",
+        "scheduling",
+        "administrative",
+        "documentation",
+        "remote",
+        "operations",
+        "pay \u2265 $16/hr"
+      ],
+      "queued_at": null
+    },
+    "4ac782611c056acc77b2": {
+      "id": "4ac782611c056acc77b2",
+      "title": "Director, Customer Success, Remote",
+      "company": "Business Processing Solutions",
+      "location": "Atlanta, GA, USA",
+      "category": "Customer Success",
+      "site": "indeed",
+      "job_url": "https://www.indeed.com/viewjob?jk=9673f52f892f872f",
+      "job_url_direct": "https://businessprocessingsolutions.bamboohr.com/careers/216?source=indeed&src=indeed&postedDate=2026-12-14",
+      "description": "**Join Our Team at Duncan Solutions, LLC**\n\nDuncan Solutions, LLC, is a full-service transportation management company that focuses on connecting people, technology, and data to make cities more livable and efficient. As a leading provider of parking and tolling management solutions, we support municipal and commercial clients with citation processing, debt collection, DMV registered owner identification, back-office transaction processing, image review, customer service center and customer experience (CX) operations, integrated on-street parking management, and more.\n\n**WORK LOCATION**\n\nThis is a remote position with eligibility in the following states: **AZ, CA, CO, CT, DE, FL, GA, IL, IN, KS, LA, MD, MA, MI, MO, MN, NJ, NY, NC, OH, PA, SC, TN, TX, VA, WA, WI, WV, D.C.** Candidates must reside in one of the following locations for consideration.\n\n**Please note:** Duncan Solutions, LLC, does not provide visa sponsorship now or in the future. Candidates must be legally authorized to work in the United States without current or future sponsorship requirements.\n\n  \n\n**PAY TRANSPARANCY**\n\nThis role will offer **$110,000 - $150,000 per year** depending on experience and skills.\n\nEmployees may also be eligible for performance-based incentives and additional benefits as part of our total rewards package.\n\n**POSITION SUMMARY**\n\nThe Director, Customer Success is responsible for establishing and executing the strategic vision for customer success across a portfolio of municipal clients within the parking and mobility sector. This role provides leadership over highly strategic customer relationships and drives initiatives that enhance customer retention, operational performance, and business growth. The Director serves as a senior advisor to executive leadership and municipal stakeholders, exercising significant independent judgment in developing customer strategies, resolving complex business issues, and influencing organizational priorities. Success in this role requires exceptional leadership, commercial acumen, and the ability to drive enterprise-wide initiatives that deliver measurable value to customers and the organization.\n\n**ESSENTIAL DUTIES AND RESPONSIBILITIES**\n\n* Establish and execute customer success strategies that align with organizational objectives and drive long-term customer value, retention, and growth.\n* Lead a portfolio of highly strategic municipal partnerships with significant operational, financial, and reputational impact.\n* Serve as the executive relationship owner for key customer accounts, elected officials, and senior municipal stakeholders.\n* Provide strategic direction and oversight for complex customer initiatives, implementations, escalations, and service transformation efforts.\n* Lead complex contract negotiations, renewals, and expansion opportunities that support revenue growth and profitability objectives.\n* Make critical business decisions regarding customer strategy, risk management, resource prioritization, and service delivery within established organizational guidelines.\n* Partner with executive leadership to identify market trends, emerging customer needs, and strategic growth opportunities.\n* Influence cross-functional priorities and organizational initiatives to improve customer experience, scalability, and operational performance.\n* Establish governance frameworks, performance metrics, and account management standards to ensure consistent delivery and customer success outcomes.\n* Represent the organization with municipal leaders, industry organizations, strategic partners, and external stakeholders to strengthen market presence and business development opportunities.\n* Lead, develop, and mentor Customer Success team members while fostering a culture of accountability, collaboration, and continuous improvement.\n* Provide executive reporting and strategic recommendations regarding customer performance, risks, opportunities, and market trends.\n* Sponsor enterprise initiatives that improve customer retention, profitability, and organizational effectiveness.\n* Other duties as assigned.\n\n  \n\n**What You\u2019ll Need to Succeed**\n\n* Demonstrated success managing highly complex customer relationships, multi-year government contracts, and executive-level stakeholder partnerships.\n* Significant experience leading strategic initiatives that influence customer outcomes and organizational performance.\n* Strong commercial and financial acumen, including experience driving contract negotiations, business planning, and revenue growth initiatives.\n* Demonstrated ability to make independent decisions in complex and ambiguous situations with significant business implications.\n* Exceptional executive communication, negotiation, and influencing skills.\n* Proven ability to lead through influence across multiple functions and align diverse stakeholders around strategic priorities.\n* Experience developing teams, establishing operating frameworks, and driving organizational change.\n* Willingness to travel as needed to support customer relationships and business growth objectives.\n\n  \n\n**EDUCATION / EXPERIENCE / SKILLS**\n\n* High school diploma or GED equivalent.\n* 8-10 years of experience in customer success, strategic account management, government contracting, municipal services, or equivalent leadership roles.\n* Excellent, high-energy, verbal, written, and presentation communication skills.\n* Strong organizational skills.\n* Effective negotiation and stakeholder management skills.\n* Ability to work collaboratively in a cross-functional environment.\n* Proficient in Microsoft Office Suite (Excel, Word, PowerPoint, Outlook, Teams).\n* Experience in project management tools, CRM platforms and Databricks is preferred.\n\n  \n\n**PREFERRED**\n\n* Bachelor's degree in Business Administration, Public Administration, Public Policy, or a related field, or equivalent combination of education and experience.\n\n  \n\n**Physical Demands and Working Conditions**\n\n* This role is primarily computer-based and may be performed in an office or remote work environment. Reasonable accommodation may be made to enable individuals with disabilities to perform the essential functions.\n\n  \n\n**WHAT WE OFFER**\n\nDuncan Solutions, LLC, offers a professional environment, stability, upward mobility, and a wide breadth of benefits. We offer our full-time regular employees who meet eligibility criteria the following which include:\n\n**Medical, Dental, & Vision Insurance**\n\n* Medical, Dental, & Vision Insurance\n* Healthcare & Dependent Flexible Spending Accounts (FSA)\n* Health Savings Account (HSA) with Employer Contribution\n* Company Paid Life and AD&D Insurance\n* Company Paid Short- & Long-Term Disability\n* Employee Assistance Program (EAP)\n* 401(k) with Employer Match (Traditional/Roth/Safe Harbor)\n\n**Paid Time Off**\n\n* 10 Company Holidays\n* PTO Accrual\n* Sick Time Accrual\n* Parental Leave\n* Jury Duty\n* Military Leave\n* Bereavement\n\n**Other Voluntary Benefits**\n\n* Life and AD&D Insurance for Employees/Spouse/Child(ren)\n* Critical Illness\n* Accident Insurance\n* Dependent Care Flexible Spending Account (DCFSA)\n\n  \n\n*Duncan Solutions, LLC is proud to be an Equal Opportunity Employer. We actively encourage applications from everybody. All qualified job applicants will receive consideration without regard to race, color, religion, creed, national origin, aboriginality, genetic information, ancestry, marital status, sex, sexual orientation, gender identity or expression, physical or mental disability, pregnancy, veteran status, age, political affiliation or any other non-merit characteristic.*\n\nPlease visit our website to learn more about us https://www.duncansolutions.com/\n\nTo view all of our current job opportunities, please visit  \nhttps://businessprocessingsolutions.bamboohr.com/careers",
+      "salary": "\ud83d\udcb0 110000.0\u2013150000.0 USD/yearly",
+      "match_score": 99,
+      "matched_terms": [
+        "customer service",
+        "business development",
+        "account management",
+        "remote",
+        "operations",
+        "pay \u2265 $16/hr"
+      ],
+      "queued_at": null
+    },
+    "32884ee78d99cd001c29": {
+      "id": "32884ee78d99cd001c29",
+      "title": "Clinician Recruitment Coordinator",
+      "company": "Lehigh Valley Health Network",
+      "location": "Allentown, PA, USA",
+      "category": "Workforce and Recruiting",
+      "site": "indeed",
+      "job_url": "https://www.indeed.com/viewjob?jk=edbf8f907ad7bae8",
+      "job_url_direct": "https://www.lvhn.org/job/clinician-recruitment-coordinator",
+      "description": "Full-Time\n\nDay Shift\n\nDepartment\n\nCOH-Physician & Executive Recruit\n\nShift Details\n\nDay Shift, Monday-Friday; 8:00a-4:30p\n\nJob ID\n\nwd-JR145726\n\nPosted\n\nDecember 15, 2026\n\n**Clinician Recruitment Coordinator**\n=====================================\n\n**Join a team that delivers excellence.**\n\nLehigh Valley Health Network (LVHN) is home to nearly 23,000 colleagues who make up our talented, vibrant and diverse workforce.\n\nJoin our team and experience firsthand what it's like to be part of a healthcare organization that's nationally recognized, forward-thinking and offers plenty of opportunity to do great work.\n\nImagine a career at one of the nation's most advanced health networks.\n\nBe part of an exceptional health care experience. Join the inspired, passionate team at Lehigh Valley Health Network, a nationally recognized, forward-thinking organization offering plenty of opportunity to do great work.\n\nLVHN has been ranked among the \"Best Hospitals\" by U.S. News & World Report for 23 consecutive years. We're a Magnet(tm) Hospital, having been honored five times with the American Nurses Credentialing Center's prestigious distinction for nursing excellence and quality patient outcomes in our Lehigh Valley region. Finally, Lehigh Valley Hospital - Cedar Crest, Lehigh Valley Hospital - Muhlenberg, Lehigh Valley Hospital- Hazleton, and Lehigh Valley Hospital - Pocono each received an 'A' grade on the Hospital Safety Grade from The Leapfrog Group in 2020, the highest grade in patient safety. These recognitions highlight LVHN's commitment to teamwork, compassion, and technology with an unrelenting focus on delivering the best health care possible every day.\n\nWhether you're considering your next career move or your first, you should consider Lehigh Valley Health Network.\n\n **Summary**\n\nSchedules all virtual and on-site interviews schedules for Provider candidates. Processes all credit card charges as well as other charges. Provides assistance with job postings and supports APC applications. Supports the Provider Referral program. Assists recruiters with candidates visiting and performing project work and assists in the ongoing development of processes related to the recruitment of providers.\n  \n  \n**Job Duties**\n\n  \n\n* Arranges all candidate visit/travel activities including the preparation and distribution of interview schedules.\n* Sets the expectations with the candidates about what to expect and provides a clear hand off to the coordinator to schedule.\n* Collects and compiles all feedback from interviewers after on-site visits and compiles into an interview assessment summary.\n* Ensures that all communication sent to candidates and key stakeholders is error-free and personalized to ensure a warm welcome and fond farewell.\n* Develops extensive informational packets including search specific, general, hospital, and community information.\n* Conducts search related activities and provides support during the recruitment process.\n* Assists in the creation and production of search-related marketing materials and maintains the most up-to-date materials to share with candidates.\n* Places approved ads in professional journals, job boards, and on websites and advises recruiters of deadlines and updates advertisements.\n* Provides backup support to the recruiters by escorting candidates to their interviews.\n* Assists with activity logs for each search and creates and maintains candidate databases. Assists the team with database requests such as compiling resident/fellow information.\n\n  \n**Minimum Qualifications**\n\n* Associate\u2019s Degree or\n* High School Diploma/GED plus 3 years of additional relevant experience\n* 3 years professional administrative experience.\n* Knowledge of Microsoft Office software.\n\n  \n**Preferred Qualifications**\n\n* Bachelor\u2019s Degree\n* 2 years scheduling experience.\n\n  \n**Additional Qualifications**  \n**Physical Demands**\n\nLift and carry 25 lbs. frequent sitting/standing, frequent keyboard use, \\*patient care providers may be required to perform activities specific to their role including kneeling, bending, squatting and performing CPR.  \n  \nJob Description Disclaimer: This position description provides the major duties/responsibilities, requirements and working conditions for the position. It is intended to be an accurate reflection of the current position, however management reserves the right to revise or change as necessary to meet organizational needs. Other responsibilities may be assigned when circumstances require.\n\nLehigh Valley Health Network is an equal opportunity employer. In accordance with, and where applicable, in addition to federal, state and local employment regulations, Lehigh Valley Health Network will provide employment opportunities to all persons without regard to race, color, religion, sex, age, national origin, sexual orientation, gender identity, disability or other such protected classes as may be defined by law. All personnel actions and programs will adhere to this policy. Personnel actions and programs include, but are not limited to recruitment, selection, hiring, transfers, promotions, terminations, compensation, benefits, educational programs and/or social activities.\n\nhttps://youtu.be/GD67a9hIXUY\n\nLehigh Valley Health Network does not accept unsolicited agency resumes. Agencies should not forward resumes to our job aliases, our employees or any other organization location. Lehigh Valley Health Network is not responsible for any agency fees related to unsolicited resumes.\n\n.\n\n**Location**\n------------\n\nREMOTE IN PENNSYLVANIA\n\n1200 S Cedar Crest Blvd, 18103, Allentown, United States (Map)",
+      "salary": "",
+      "match_score": 99,
+      "matched_terms": [
+        "associate",
+        "scheduling",
+        "administrative",
+        "coordinator",
+        "recruiter",
+        "remote"
       ],
       "queued_at": null
     }
