@@ -1,355 +1,8 @@
 {
   "offset": 843503515,
-  "search_cursor": 189,
+  "search_cursor": 209,
   "apply_queue": {},
   "alert_jobs": {
-    "d7e115a8919be9b05ced": {
-      "id": "d7e115a8919be9b05ced",
-      "title": "Dental Office Front desk/Treatment coordinator",
-      "company": "JLEE Dental",
-      "location": "Fort Washington, PA, USA",
-      "category": "Scheduling and Appointments",
-      "site": "indeed",
-      "job_url": "https://www.indeed.com/viewjob?jk=5ed66c2299e0b706",
-      "job_url_direct": "",
-      "description": "We invite you to join our dental office as a front desk. We are a fee-for-service general dental practice that has been serving our community for a long time. You will be the first point of contact for our existing and new patients and connect them to our clinical team for successful dental care. This is a place where your expertise can shine through the day. We are looking for a professional team player who can communicate between our patients and clinical team members. If you are a great communicator or a people person with a knowledge and working experience on dental term and dental insurance, submit your resume through Indeed today.\n\nWe are open **4 days per week** (we are open on Monday, Tuesday, Thursday, and Friday)\n\n**Position roles include:**\n\nIncluding, but not limited to, this list\n\n- Treatment plan presentation and review of any insurance benefits with patient  \n- Patient scheduling for unscheduled treatment plan  \n- Maintenance of clinical records in order  \n- Patient continuing care  \n- Great and prompt communication with patients and other specialty offices  \n- Answering phone calls and messages  \n- Providing the insurance coverage estimates and verification of coverage  \n- Collection/Insurance claim submission & management/ billing  \n- Processing all financials and accurate presentation to patients  \n- Good skills on computer and typing  \n- Paying attention to details, organization, problem-solving skills\n\n- Experience as a receptionist and dental assistant will be plus.\n\n- Experience with dental insurance billing is must.\n\n**Benefits we offer for full time:**  \n- Health insurance support  \n- Retirement Matching Pay  \n- Paid Time Off (PTO)  \n- Holiday Paid Off  \n- Employee dental discount\n\nPlease apply with your resume and contact us if you have any questions via Indeed.\n\nWe are looking forward to working with you!\n\nPay: $20.00 - $24.00 per hour\n\nExpected hours: 30.0 \u2013 35.0 per week\n\nBenefits:\n\n* 401(k) matching\n* Employee discount\n* Health insurance\n* Paid time off\n* Retirement plan\n\nExperience:\n\n* Dental Office Front Desk: 1 year (Required)\n\nSecurity clearance:\n\n* Confidential (Preferred)\n\nWork Location: In person",
-      "salary": "\ud83d\udcb0 20.0\u201324.0 USD/hourly",
-      "match_score": 75,
-      "matched_terms": [
-        "scheduling",
-        "coordinator",
-        "pay \u2265 $16/hr"
-      ],
-      "queued_at": null
-    },
-    "a7332647aecde31f17c3": {
-      "id": "a7332647aecde31f17c3",
-      "title": "Customer Service & Operations Coordinator.",
-      "company": "Segrest Sewers LLC",
-      "location": "Merchantville, NJ, USA",
-      "category": "Scheduling and Appointments",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4504522919",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 70,
-      "matched_terms": [
-        "customer service",
-        "coordinator",
-        "operations"
-      ],
-      "queued_at": null
-    },
-    "3fdcf4a8ea405cafd106": {
-      "id": "3fdcf4a8ea405cafd106",
-      "title": "Customer Service Representative",
-      "company": "AmeriVet Veterinary Partners",
-      "location": "Pagosa Springs, CO, USA",
-      "category": "Scheduling and Appointments",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4436155261",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 70,
-      "matched_terms": [
-        "customer service",
-        "representative"
-      ],
-      "queued_at": null
-    },
-    "547ca1a6c8ca03a0a9f0": {
-      "id": "547ca1a6c8ca03a0a9f0",
-      "title": "Travel Customer Service Representative",
-      "company": "TELUS Digital",
-      "location": "Las Vegas, NV, USA",
-      "category": "Scheduling and Appointments",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4436157420",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 70,
-      "matched_terms": [
-        "customer service",
-        "representative"
-      ],
-      "queued_at": null
-    },
-    "6410db26a76ff87a4335": {
-      "id": "6410db26a76ff87a4335",
-      "title": "Customer Service Representative",
-      "company": "i35 MarketPlace Animal Hospital",
-      "location": "New Braunfels, TX, USA",
-      "category": "Scheduling and Appointments",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4503611692",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 70,
-      "matched_terms": [
-        "customer service",
-        "representative"
-      ],
-      "queued_at": null
-    },
-    "bcc35f0f0906e06a0bd6": {
-      "id": "bcc35f0f0906e06a0bd6",
-      "title": "hiring CHHA's",
-      "company": "Maya Home Care",
-      "location": "Township of Hamilton, NJ, USA",
-      "category": "Scheduling and Appointments",
-      "site": "indeed",
-      "job_url": "https://www.indeed.com/viewjob?jk=886f15bd3a5d72fd",
-      "job_url_direct": "https://apply-jobs.apploi.com/job/1334547?utm_campaign=integration&utm_medium=job-board-feed&utm_source=indeed-apply-feed",
-      "description": "**About Us:** Maya Home Care is a boutique PCA/Companion agency dedicated to providing exceptional home care services throughout New Jersey. Our unique company culture prioritizes compassion, excellence, and personalized care, setting us apart from any other agency. We are looking to expand our team with dedicated HHA certified caregivers who are passionate about making a difference in the lives of our clients.\n\nJob Description: We are seeking HHA certified caregivers to join our growing team at Maya Home Care. As a caregiver, you will provide high-quality personal care and companionship to our clients, ensuring their comfort, safety, and well-being in their home. This is an exciting opportunity to work in a supportive and innovative environment where your contributions are valued. We give you patients around your area!\n\n**Key Responsibilities:**\n\n* Assist clients with daily living activities, including bathing, dressing, grooming, and meal preparation.\n\n* Provide companionship and engage clients in meaningful activities.\n\n* Perform light housekeeping tasks to maintain a clean and safe environment.\n\n* Monitor and report any changes in clients' health status to the care coordinator.\n\n* Follow individualized care plans and provide care with compassion and respect.\n\n* Ensure clients' comfort and safety at all times.\n\n* Maintain accurate and timely documentation of care provided.\n\n**Qualifications:**\n\n* HHA certification in the state of New Jersey.\n\n* Previous experience in home care or a related field is preferred.\n\n* Strong interpersonal and communication skills.\n\n* Compassionate, reliable, and dedicated to providing excellent care.\n\n* Ability to work independently and as part of a team.\n\n* Valid driver's license and reliable transportation are preferred.\n\n**What We Offer:**\n\n* Competitive compensation.\n\n* Aggressive Bonus structure\n\n* A supportive and positive work environment.\n\n* Opportunities for professional growth and development.\n\n* Flexible scheduling to accommodate your needs.\n\n* Comprehensive training and ongoing support.\n\n* A company culture that values and appreciates its employees.\n\n**How to Apply:**\n\nIf you are a compassionate and dedicated caregiver looking to join a unique and supportive home care agency, we would love to hear from you! Please submit your resume and a brief cover letter explaining why you are the ideal candidate for this position.\n\nMaya Home Care is an Equal Opportunity Employer. We celebrate diversity and are committed to creating an inclusive environment for all employees.\n\n  \n\nApply today and become a valued member of the Maya Home Care family!\n\n**Requirements**  \n**Pass background check**  \n**High school diploma/GED**\n\n  \n\n**Must be CHHA certified in the state of NJ**",
-      "salary": "\ud83d\udcb0 19.0\u201319.0 USD/hourly",
-      "match_score": 67,
-      "matched_terms": [
-        "scheduling",
-        "coordinator",
-        "documentation",
-        "pay \u2265 $16/hr"
-      ],
-      "queued_at": null
-    },
-    "8aae4dec292aea040e15": {
-      "id": "8aae4dec292aea040e15",
-      "title": "Hiring CHHA'S like YOU TODAY!",
-      "company": "Maya Home Care",
-      "location": "Absecon, NJ, USA",
-      "category": "Scheduling and Appointments",
-      "site": "indeed",
-      "job_url": "https://www.indeed.com/viewjob?jk=9dd4b04138a93796",
-      "job_url_direct": "https://apply-jobs.apploi.com/job/1334883?utm_campaign=integration&utm_medium=job-board-feed&utm_source=indeed-apply-feed",
-      "description": "**About Us:** Maya Home Care is a boutique PCA/Companion agency dedicated to providing exceptional home care services throughout New Jersey. Our unique company culture prioritizes compassion, excellence, and personalized care, setting us apart from any other agency. We are looking to expand our team with dedicated HHA certified caregivers who are passionate about making a difference in the lives of our clients.\n\nJob Description: We are seeking HHA certified caregivers to join our growing team at Maya Home Care. As a caregiver, you will provide high-quality personal care and companionship to our clients, ensuring their comfort, safety, and well-being in their home. This is an exciting opportunity to work in a supportive and innovative environment where your contributions are valued. We give you patients around your area!\n\n**Key Responsibilities:**\n\n* Assist clients with daily living activities, including bathing, dressing, grooming, and meal preparation.\n\n* Provide companionship and engage clients in meaningful activities.\n\n* Perform light housekeeping tasks to maintain a clean and safe environment.\n\n* Monitor and report any changes in clients' health status to the care coordinator.\n\n* Follow individualized care plans and provide care with compassion and respect.\n\n* Ensure clients' comfort and safety at all times.\n\n* Maintain accurate and timely documentation of care provided.\n\n**Qualifications:**\n\n* HHA certification in the state of New Jersey.\n\n* Previous experience in home care or a related field is preferred.\n\n* Strong interpersonal and communication skills.\n\n* Compassionate, reliable, and dedicated to providing excellent care.\n\n* Ability to work independently and as part of a team.\n\n* Valid driver's license and reliable transportation are preferred.\n\n**What We Offer:**\n\n* Competitive compensation.\n\n* Aggressive Bonus structure\n\n* A supportive and positive work environment.\n\n* Opportunities for professional growth and development.\n\n* Flexible scheduling to accommodate your needs.\n\n* Comprehensive training and ongoing support.\n\n* A company culture that values and appreciates its employees.\n\n**How to Apply:**\n\nIf you are a compassionate and dedicated caregiver looking to join a unique and supportive home care agency, we would love to hear from you! Please submit your resume and a brief cover letter explaining why you are the ideal candidate for this position.\n\nMaya Home Care is an Equal Opportunity Employer. We celebrate diversity and are committed to creating an inclusive environment for all employees.\n\n  \n\nApply today and become a valued member of the Maya Home Care family!\n\n**Requirements**  \n**Pass background check**  \n**High school diploma/GED**\n\n  \n\n**Must be CHHA certified in the state of NJ**",
-      "salary": "\ud83d\udcb0 18.0\u201319.0 USD/hourly",
-      "match_score": 67,
-      "matched_terms": [
-        "scheduling",
-        "coordinator",
-        "documentation",
-        "pay \u2265 $16/hr"
-      ],
-      "queued_at": null
-    },
-    "2dc894aaeca252c96ea0": {
-      "id": "2dc894aaeca252c96ea0",
-      "title": "Concierge/Front Desk",
-      "company": "Monarch Communities",
-      "location": "Englishtown, NJ, USA",
-      "category": "Administrative Support",
-      "site": "indeed",
-      "job_url": "https://www.indeed.com/viewjob?jk=3cf30fff93481f2e",
-      "job_url_direct": "https://jobs.smartrecruiters.com/MonarchCommunities/744000168039548-concierge-front-desk",
-      "description": "**Company Description**\n\nAt Brandywine Governor's Crossing, we take pride in knowing that our residents receive top-tier services and amenities. Our personable team is committed to delivering an excellent experience and takes great pride in their work. We offer spacious Assisted Living, and Memory Care apartments and we ensure each resident is getting the attentive and personalized care they deserve.\n\n **Job Description**\n\n***This opportunity is per diem Saturday and Sundays.***\n\n***We are also looking for per diem coverage - days and evenings as needed.***\n\n**Reports To**\n\nThe Concierge will report to the Business/community Operations Director. This position is a non-exempt, hourly position.\n\n**Job Overview**\n\nProvides a positive first impression to all who enter the community. Provides an overview of community information for those inquiries in support of sales and marketing efforts. Responds to incoming calls and provides clerical support to all departments.\n\n$17.00 - $18.00 per hour\n\n**Responsibilities and Duties**\n\n* Answers and screens all incoming calls in a courteous and professional manner\n* Receives and processes mail for the community\n* Maintains and updates log of emergency phone numbers and resident emergency face sheets\n* Monitors security alarms, resident emergency call system, and front door security\n* Orders and maintains appropriate office supplies\n* Assists the Business Operations Director in administrative tasks as assigned\n* Participates in and attends all in-service training as scheduled\n* Ensures compliance with all Federal, State, and local regulations, as well as community policies and procedures\n* Other duties as assigned\n\n**Physical Abilities**\n\n* While performing the duties of this job, the associate is often required to stand, walk, sit, use fine and gross motor skills, reach with hands and arms, balance, stoop, kneel, crouch, talk, hear, and smell.\n* An individual in this position will be required to lift or carry weight in up to 25 lbs. The associate must use proper body mechanics.\n\n**Monarch/Brandywine:**\n\n**Company Culture and Values:** At Brandywine by Monarch Communities, we value compassion, innovation, and community. Our team is committed to making a meaningful impact on the lives of our residents and fostering a collaborative and supportive work environment.\n\n**Additional Benefits for Full-time Team Members:**\n\n* Paid Time Off (PTO)\n* Medical Coverage\n* Health Advocacy\n* Dental Coverage\n* Vision Coverage\n* Ancillary Benefits (Life/AD&D, Short Term Disability and Long Term Disability)\n* Voluntary Life\n* Flexible Spending Account\n* 401(k) Retirement and Matching\n* Employee Assistance Program\n* Free Parking\n* Supportive Leadership\n* Referral Bonuses\n* And More!\n\n **Qualifications**\n\n**Qualifications**\n\n* High school diploma preferred\n* Strong interpersonal skills and capable of relating to a variety of people and personalities\n* Experience working with the senior population\n* Proficiency in computer skills, Microsoft Office (Windows, Outlook, Excel) with the ability to learn new applications\n\n  \n**Additional Information**\n\n**Benefits Offered (Per Diem Employees):**\n\n* Flexible Schedule\n* On the job training\n* Free Parking\n\n**Equal Opportunity Statement:**\n\nMonarch Communities and Brandywine Senior Living is an Equal Opportunity Employer.\n\nWe comply with all applicable federal, state, and local laws. We celebrate diversity and are committed to creating an inclusive environment for all employees.",
-      "salary": "\ud83d\udcb0 17.0\u201318.0 USD/hourly",
-      "match_score": 66,
-      "matched_terms": [
-        "associate",
-        "administrative",
-        "operations",
-        "pay \u2265 $16/hr"
-      ],
-      "queued_at": null
-    },
-    "aa09173e9bcdcf8b07d1": {
-      "id": "aa09173e9bcdcf8b07d1",
-      "title": "Patient Access Specialist II #Full Time #Remote",
-      "company": "Remote Hunter",
-      "location": "USA",
-      "category": "Scheduling and Appointments",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4503621247",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 65,
-      "matched_terms": [
-        "specialist",
-        "patient access",
-        "remote"
-      ],
-      "queued_at": null
-    },
-    "60b5149cd4b5eb214c20": {
-      "id": "60b5149cd4b5eb214c20",
-      "title": "Associate Business Development Executive (Commercial Services)",
-      "company": "PCI Pharma Services",
-      "location": "Philadelphia, PA, USA",
-      "category": "Scheduling and Appointments",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4492189909",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 64,
-      "matched_terms": [
-        "business development",
-        "associate"
-      ],
-      "queued_at": null
-    },
-    "2b83f285ffe383335215": {
-      "id": "2b83f285ffe383335215",
-      "title": "Reservations & Travel Coordinator | Remote",
-      "company": "Work From Home Careers",
-      "location": "Las Vegas, NV, USA",
-      "category": "Scheduling and Appointments",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4502834786",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 64,
-      "matched_terms": [
-        "coordinator",
-        "remote"
-      ],
-      "queued_at": null
-    },
-    "3c37b50436cdde26aa2f": {
-      "id": "3c37b50436cdde26aa2f",
-      "title": "Homecare Scheduling Coordinator - Plymouth, MA",
-      "company": "Guardian Angel Senior Services",
-      "location": "Plymouth, MA, USA",
-      "category": "Scheduling and Appointments",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4504540129",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 63,
-      "matched_terms": [
-        "scheduling",
-        "coordinator"
-      ],
-      "queued_at": null
-    },
-    "d46170b1f2d1eb16ed83": {
-      "id": "d46170b1f2d1eb16ed83",
-      "title": "Scheduling Coordinator",
-      "company": "EAE USA",
-      "location": "Adairsville, GA, USA",
-      "category": "Scheduling and Appointments",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4470955390",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 63,
-      "matched_terms": [
-        "scheduling",
-        "coordinator"
-      ],
-      "queued_at": null
-    },
-    "575a7588eb2d2a06080c": {
-      "id": "575a7588eb2d2a06080c",
-      "title": "Scheduling Coordinator",
-      "company": "Tenet Healthcare",
-      "location": "El Paso, TX, USA",
-      "category": "Scheduling and Appointments",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4470955976",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 63,
-      "matched_terms": [
-        "scheduling",
-        "coordinator"
-      ],
-      "queued_at": null
-    },
-    "e7cd851df161fb010e5c": {
-      "id": "e7cd851df161fb010e5c",
-      "title": "Assoc Eng Syst Admin - Incident Response Support Team",
-      "company": "Unisys",
-      "location": "Remote, USA",
-      "category": "Administrative Support",
-      "site": "indeed",
-      "job_url": "https://www.indeed.com/viewjob?jk=64c5b2025442448b",
-      "job_url_direct": "https://unisys.wd5.myworkdayjobs.com/en-US/External/job/USA-Remote/Assoc-Eng-Syst-Admin---Incident-Response-Support-Team_REQ577008",
-      "description": "**What success looks like in this role:**\n\n\u2022 Gains familiarity with Systems Administration concepts, practices and methodologies. \u2022 With guidance, performs standard Systems Administration duties, including: o Creating, updating and publishing network diagrams and configurations, o Performing daily administrative tasks such as, device configuration and troubleshooting, o Responding to issues and client requests, o Evaluating client hardware requests for compliance, conformity, applicability, performance and cost effectiveness, o Researching and analyzing systems issues, and o Assisting in the development, implementation and documentation of project tasks. \u2022 Documenting assigned activities and progress. \u2022 Learns and applies company and industry standard systems administration policies and guidelines. \u2022 Assists with special projects as assigned.\n\n**You will be successful in this role if you have:**\n\nBA/BS degree and 0-2 years\u2019 relevant experience OR equivalent combination of education and experience\n\n  \n\n**Benefits**\n\n*Unisys offers an outstanding benefits package, featuring unlimited paid time off, a 401(k) match, comprehensive healthcare, HSA matching, ongoing learning opportunities, and more! We\u2019re committed to supporting work-life balance and investing in your future success.*\n\n**Video Interview**\n\n*At Unisys, we incorporate video interviews as a key part of our hiring process. This allows us to get to know you better and provide a more engaging and convenient interview experience. We appreciate your understanding and look forward to connecting with you virtually!*\n\n#LI-MT1\n\nThis role may require access to export-controlled commodities and technology. Therefore, to conform to U.S. export control regulations, applicant should be eligible for any required authorizations from the U.S. Government.\n\nUnisys is proud to be an equal opportunity employer that considers all qualified applicants without regard to age, caste, citizenship, color, disability, family medical history, family status, ethnicity, gender, gender expression, gender identity, genetic information, marital status, national origin, parental status, pregnancy, race, religion, sex, sexual orientation, transgender status, veteran status or any other category protected by law.\n\nThis commitment includes our efforts to provide for all those who seek to express interest in employment the opportunity to participate without barriers. If you are a US job seeker unable to review the job opportunities herein, or cannot otherwise complete your expression of interest, without additional assistance and would like to discuss a request for reasonable accommodation, please contact our Global Recruiting organization at GlobalRecruiting@unisys.com or alternatively Toll Free: 888-560-1782 (Prompt 4). US job seekers can find more information about Unisys\u2019 EEO commitment here .",
-      "salary": "",
-      "match_score": 84,
-      "matched_terms": [
-        "administrative",
-        "recruiting",
-        "troubleshooting",
-        "documentation",
-        "remote"
-      ],
-      "queued_at": null
-    },
-    "ea8ea7a23e6ce12b6920": {
-      "id": "ea8ea7a23e6ce12b6920",
-      "title": "Diagnostic Scheduler - Veterans Evaluation Services",
-      "company": "Maximus",
-      "location": "Remote, USA",
-      "category": "Healthcare Support",
-      "site": "indeed",
-      "job_url": "https://www.indeed.com/viewjob?jk=186478baa3aac187",
-      "job_url_direct": "https://maximus.avature.net/careers/Job-Description?folderId=45695&source=Indeed",
-      "description": "Description & Requirements\n  \nMaximus is currently hiring for Diagnostic Schedulers to join our Veterans Evaluation Services (VES) team. This is a remote opportunity. The Diagnostic Scheduler is responsible for scheduling diagnostic appointments for veterans within time and distance guidelines set by the VA, working to find and negotiate appointments that are the most convenient for veterans as far as date and time of service and distance traveled, and communicating with facilities to ensure they have all necessary veteran information, pertinent billing information, and Doctor credentialing information pertaining to VES and its affiliates.\n  \n  \nDue to contract requirements, only US Citizen or a Green Card holder can be considered for this opportunity.\n  \n  \n**Essential Duties and Responsibilities:**  \n\n* Schedule veterans based on regional availability of facilities, availability of veterans, and VA expectations while utilizing mapping software and other tools.\n* Prioritize scheduling based on VA and VES expectations.\n* Act as a point of contact for facilities in order to certify that veterans are seen according to VES guidelines and in a timely manner.\n* Access vendor websites and materials to coordinate shipping.\n* Assist diagnostic management with reschedules while adhering to internal and VA guidelines.\n* Ensure that all HIPAA standards are met throughout the scheduling and Claimant Appointment Packet (CAPS) process.\n* Calculate mileage to safeguard the compensation of veterans for travel to Diagnostic appointments.\n* Assist diagnostic uploaders with redundancy checks by cross referencing facility correspondence with VES databases to ensure all diagnostic results have been received.\n* Assist add- on scheduler with last minute scheduling requests from the QA dept.\n* Contact veterans via phone or email to ensure effective communication regarding cases when necessary.\n* Provide assistance to various individuals in other VES departments directly in relation to specific VES cases.\n* Maintain facility information and obtain up-to-date contact information for facilities in order to execute a cohesive scheduling process.\n* Continuous monitoring of improvements in ICD10 coding, to certify that veterans are being seen for the correct diagnoses.\n\nMinimum Requirements\n  \n\n* High School diploma or GED required.\n\nEEO Statement\n  \nMaximus is an equal opportunity employer. We evaluate qualified applicants without regard to race, color, religion, sex, age, national origin, disability, veteran status, genetic information and other legally protected characteristics.\n  \n  \nPay Transparency\n  \nFor positions on this contract, Maximus will pay the prevailing wage rate for the location in which the employee is working, as determined by the Department of Labor. That wage rate will vary depending on locality. An applicant's salary history will not be used in determining compensation.\n  \n  \nAccommodations\n  \nMaximus provides reasonable accommodations to individuals requiring assistance during any phase of the employment process due to a disability, medical condition, or physical or mental impairment. If you require assistance at any stage of the employment process\u2014including accessing job postings, completing assessments, or participating in interviews,\u2014please contact People Operations at applicantaccom@maximus.com.",
-      "salary": "\ud83d\udcb0 19.53\u201325.41 USD/hourly",
-      "match_score": 81,
-      "matched_terms": [
-        "scheduling",
-        "appointment",
-        "remote",
-        "operations",
-        "QA",
-        "pay \u2265 $16/hr"
-      ],
-      "queued_at": null
-    },
-    "d1445c6fb70561de796e": {
-      "id": "d1445c6fb70561de796e",
-      "title": "Patient Access / Patient Registration / Intake Specialist - REMOTE - Central Time Zone",
-      "company": "Option Care Health",
-      "location": "Jackson, MS, USA",
-      "category": "Healthcare Support",
-      "site": "indeed",
-      "job_url": "https://www.indeed.com/viewjob?jk=6a0c856ce4be8ff8",
-      "job_url_direct": "https://optioncare.wd1.myworkdayjobs.com/OptionCare/job/Little-Rock-AR/Patient-Access---Patient-Registration---Intake-Specialist---REMOTE---Central-Time-Zone_R37811",
-      "description": "**Extraordinary Careers. Endless Possibilities.**\n\n**With the nation\u2019s largest home infusion provider, there is no limit to the growth of your career.**\n\nOption Care Health, Inc. is the largest independent home and alternate site infusion services provider in the United States. With over 8,000 team members including 5,000 clinicians, we work compassionately to elevate standards of care for patients with acute and chronic conditions in all 50 states. Through our clinical leadership, expertise and national scale, Option Care Health is re-imagining the infusion care experience for patients, customers and team members.\n\nJoin a company that is taking action to develop an inclusive, respectful, engaging and rewarding culture for all team members. At Option Care Health your voice is heard, your work is valued, and you\u2019re empowered to grow. Cultivating a team with a variety of talents, backgrounds and perspectives makes us stronger, innovative, and more impactful. Our organization requires extraordinary people to provide extraordinary care, so we are investing in a culture that attracts, hires and retains the best and brightest talent in healthcare.\n\n**Job Description Summary:**\n\nThe Patient Registration / Patient Access Specialist is responsible for facilitating new patient\u2019s transition to Option Care Health services with the goal of delivering a consistent onboarding experience where patients and referral partners feel Option Care Health makes it easy to transition care. They work in conjunction with Sales to prepare patients for OCH services and facilitates all aspects of the patient\u2019s transition to home/AIS.\n\n**Job Description:**\n\n**Job Responsibilities**\n\n* Engages with patient, referral source, sales, pharmacy, and nursing to coordinate discharge and secure nursing and delivery.\n* Creates, communicates and obtains all required documentation for new referrals.\n* Secures patient\u2019s upfront payment including assisting patients to find avenues for payment where needed (identifies opportunities and directs patient to financial assistance program).\n* Supports the ongoing activities needed to ensure clean claims on hold and denial management (follow-up on paperwork where missing).\n* Assist Patient Registration Supervisor and Manager with special assignments as needed.\n\n**Basic Education and/or Experience Requirements**\n\nHigh school diploma or equivalent is required.\n\nMinimum of two years of experience in related experience required.\n\n**Basic Qualifications**\n\nAbility to multi-task and support numerous referrals/priorities at one time.\n\nAbility to work in a fast past environment.\n\nMust be detail-oriented and have a high degree of quality focus.\n\nHigh degree of customer service skills required.\n\nAbility to trouble shoot, problem solves and collaborate with cross-functional team members across sales and operation functions.\n\nMay perform other duties as assigned\n\nDue to state pay transparency laws, the full range for the position is below:\n\nSalary to be determined by the applicant's education, experience, knowledge, skills, and abilities, as well as internal equity and alignment with market data.\n\n**Benefits:**\n\n* Medical, Dental, & Vision Insurance\n* Paid Time off\n* Bonding Time Off\n* 401K Retirement Savings Plan with Company Match\n* HSA Company Match\n* Flexible Spending Accounts\n* Tuition Reimbursement\n* myFlexPay\n* Family Support\n* Mental Health Services\n* Company Paid Life Insurance\n* Award/Recognition Programs\n\n*Option Care Health subscribes to a policy of equal employment opportunity, making employment available without regard to race, color, religion, national origin, citizenship status according to the Immigration Reform and Control Act of 1986, sex, sexual orientation, gender identity, age, disability, veteran status, or genetic information.*",
-      "salary": "",
-      "match_score": 81,
-      "matched_terms": [
-        "customer service",
-        "specialist",
-        "patient access",
-        "documentation",
-        "remote"
-      ],
-      "queued_at": null
-    },
-    "ed5777dd8cd345397e3f": {
-      "id": "ed5777dd8cd345397e3f",
-      "title": "Jewelry Product Listing Specialist",
-      "company": "Market Square Jewelers",
-      "location": "Remote, USA",
-      "category": "Administrative Support",
-      "site": "indeed",
-      "job_url": "https://www.indeed.com/viewjob?jk=a824306861f43b0e",
-      "job_url_direct": "",
-      "description": "**Position Overview**\n\nMarket Square Jewelers is seeking a detail-oriented Jewelry Product Listing Specialist to manage and maintain accurate product listings across the company's online sales channels and digital catalogs. This position supports e-commerce and retail operations by preparing product descriptions, entering jewelry specifications, organizing product photographs, updating pricing information, and ensuring listings are complete and consistent.\n\nThe ideal candidate has strong writing and data-entry skills, an interest in fine jewelry, and the ability to work with detailed product information while maintaining an organized and appealing online catalog.\n\n**Key Responsibilities**\n\n**Product Listing Management**\n\n* Create, update, and maintain jewelry product listings across designated online platforms.\n* Enter product titles, descriptions, specifications, and identifying details.\n* Ensure listings contain accurate information about jewelry styles, materials, and available features.\n* Review existing listings for outdated, incomplete, or inconsistent information.\n* Maintain consistent formatting and product presentation across sales channels.\n\n**Jewelry Product Information**\n\n* Coordinate with inventory and sales teams to gather product details.\n* Document available information about precious metals, gemstones, diamond characteristics, settings, and designs.\n* Organize product measurements, model numbers, brand information, and inventory identifiers.\n* Verify listing details against approved product records and source documentation.\n* Escalate missing or unclear technical information to qualified jewelry personnel.\n\n**Photography & Digital Catalog Coordination**\n\n* Organize and upload product photographs to the appropriate listings.\n* Match images with the correct jewelry items and inventory records.\n* Review images for clarity, consistency, and appropriate presentation.\n* Coordinate requests for additional product photography when needed.\n* Maintain organized digital image libraries and product reference files.\n\n**Pricing & Inventory Updates**\n\n* Update product pricing and availability using information approved by management.\n* Coordinate listing changes with inventory and merchandising teams.\n* Track products that are sold, discontinued, or temporarily unavailable.\n* Assist with identifying duplicate listings and inventory discrepancies.\n* Maintain accurate product identifiers and catalog records.\n\n**E-Commerce & Merchandising Support**\n\n* Support promotional updates and seasonal product listing changes.\n* Assist with organizing product categories, collections, and search tags.\n* Review listings for spelling, formatting, and information accuracy.\n* Monitor listing completion and maintain product upload schedules.\n* Recommend improvements to product descriptions and catalog organization.\n\n**Qualifications**\n\n**Required**\n\n* Experience in data entry, e-commerce administration, product cataloging, or retail operations.\n* Strong written communication and proofreading skills.\n* Excellent attention to detail and organizational abilities.\n* Proficiency with Microsoft Office, spreadsheets, and digital content systems.\n* Ability to manage multiple product listings and deadlines.\n* Comfortable working with detailed product specifications and images.\n\n**Preferred**\n\n* Experience in jewelry retail, luxury goods, or e-commerce merchandising.\n* Familiarity with jewelry terminology, gemstones, precious metals, and diamond specifications.\n* Experience with online store platforms or product information management systems.\n* Knowledge of SEO-friendly product descriptions and digital merchandising.\n* Experience managing inventory databases or online product catalogs.\n\n**Core Competencies**\n\n* Jewelry product catalog management\n* E-commerce listing administration\n* Product description writing\n* Inventory data accuracy\n* Digital image organization\n* Merchandising support\n* Data entry and quality control\n\n**Role Scope**\n\nThis position focuses on product listing accuracy and digital catalog administration. The specialist does not independently authenticate jewelry, grade gemstones or diamonds, determine appraised values, or make final pricing decisions. Technical product specifications and valuation information must be verified by qualified jewelry professionals or authorized management.\n\n**Equal Opportunity**\n\nMarket Square Jewelers is an equal opportunity employer. Applicants are considered based on qualifications, experience, and organizational needs.\n\n**To Apply:** Submit a r\u00e9sum\u00e9 highlighting relevant e-commerce, product listing, jewelry retail, or catalog administration experience.\n\nPay: $49,700.00 - $60,000.00 per year\n\nBenefits:\n\n* 401(k)\n* Flexible schedule\n* Health insurance\n* Paid time off\n\nWork Location: Remote",
-      "salary": "\ud83d\udcb0 49700.0\u201360000.0 USD/yearly",
-      "match_score": 79,
-      "matched_terms": [
-        "specialist",
-        "data entry",
-        "documentation",
-        "remote",
-        "operations",
-        "pay \u2265 $16/hr"
-      ],
-      "queued_at": null
-    },
     "ee5da093549c73cd2473": {
       "id": "ee5da093549c73cd2473",
       "title": "Virtual Assistant",
@@ -5377,6 +5030,369 @@
         "documentation",
         "remote",
         "pay \u2265 $16/hr"
+      ],
+      "queued_at": null
+    },
+    "dac00441a6b586ee01c8": {
+      "id": "dac00441a6b586ee01c8",
+      "title": "Clinical Administrative Coordinator",
+      "company": "UnitedHealthcare",
+      "location": "Brentwood, TN, USA",
+      "category": "Scheduling and Appointments",
+      "site": "indeed",
+      "job_url": "https://www.indeed.com/viewjob?jk=21d4e406f9b7983b",
+      "job_url_direct": "https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2398340&lang=en",
+      "description": "UnitedHealth Group is seeking **Clinical Administrative Coordinators** who share our passion for helping others live healthier lives. As one of the world's leading health care companies, UnitedHealth Group is pursuing innovative new ways to operate our service centers and improve on our ability to deliver high-quality care. As part of our clinical administrative team, you will work collaboratively with our clinical partners and other internal stakeholders. You'll be a key component in member satisfaction and have a responsibility to make every contact informative, productive and positive for our members and providers. Bring your skills and talents to a role where you'll have the opportunity to make an impact on a huge scale. Take this opportunity and begin doing your life's best work. sm\n\nWhat makes your career greater with UnitedHealth Group? You'll work within an incredible team culture; a clinical and business collaboration that is learning and evolving every day. And, when you contribute, you'll open doors for yourself that simply do not exist in any other organization, anywhere.\n\nSchedule: Monday through Friday between the hours of 8 am to 5 pm Central Standard time. This is for a full-time (40 hours/week) position.\n\nLocation: Remote Tennessee\n\nIf you are located in **Tennessee**, you will have the flexibility to work remotely\\* as you take on some tough challenges.\n\nPrimary Responsibilities:\n\n* Collaborate with clinical teams and Home and Community-Based Services (HCBS) providers to coordinate services and facilitate timely authorization of care\n* Research, address, and resolve service authorization inquiries from members, providers, and clinical partners in a timely and professional manner\n* Conduct proactive outreach to providers regarding service availability, authorization requirements, and compliance-related matters\n* Partner with internal and external stakeholders, including Member Advocates, Clinical Teams, HCBS providers, and Leadership, to address operational concerns, resolve provider compliance issues, and support effective service delivery\n* Maintain strict confidentiality of member information and ensure adherence to HIPAA regulations, organizational policies, and applicable compliance standards\n* Consistently achieve established productivity, scheduling, accuracy, and quality performance expectations\n* Efficiently navigate multiple clinical applications and systems while maintaining accurate, complete, and timely documentation\n* Demonstrate strong verbal and written communication skills when interacting with members, providers, clinical teams, and other stakeholders\n* Apply sound judgment, analytical thinking, and effective problem-solving skills to identify concerns, resolve issues, and support operational efficiency\n* Maintain a high level of accuracy, organization, and attention to detail when processing information, managing authorizations, and documenting activities\n\nYou'll be rewarded and recognized for your performance in an environment that will challenge you and give you clear directions on what it takes to succeed in your role as well as provide development for other roles you may be interested in.\n\nRequired Qualifications:\n\n* High School Diploma or GED\n* 2+ years of customer service experience\n* Experience with MS Word, Excel and Outlook\n\nPreferred Qualifications:\n\n* Experience working within the health care Industry and with health care insurance\n* Experience working in a hospital, physician's office or medical clinic setting\n* A clerical or administrative support background\n* Knowledge of ICD-9 and CPT codes\n* Experience working in a call center\n* All Telecommuters will be required to adhere to UnitedHealth Group's Telecommuter Policy.\n\nPay is based on several factors including but not limited to local labor markets, education, work experience, certifications, etc. In addition to your salary, we offer benefits such as, a comprehensive benefits package, incentive and recognition programs, equity stock purchase and 401k contribution (all benefits are subject to eligibility requirements). No matter where or when you begin a career with us, you'll find a far-reaching choice of benefits and incentives. The hourly pay for this role will range from $18.00 to $32.00 per hour based on full-time employment. We comply with all minimum wage laws as applicable.\n\n*At UnitedHealth Group, our mission is to help people live healthier lives and make the health system work better for everyone. We believe everyone-of every race, gender, sexuality, age, location, and income-deserves the opportunity to live their healthiest life. Today, however, there are still far too many barriers to good health which are disproportionately experienced by people of color, historically marginalized groups, and those with lower incomes. We are committed to mitigating our impact on the environment and enabling and delivering equitable care that addresses health disparities and improves health outcomes - an enterprise priority reflected in our mission.*\n\n*UnitedHealth Group is an Equal Employment Opportunity employer under applicable law and qualified applicants will receive consideration for employment without regard to race, national origin, religion, age, color, sex, sexual orientation, gender identity, disability, or protected veteran status, or any other characteristic protected by local, state, or federal laws, rules, or regulations.*\n\n*UnitedHealth Group is a drug - free workplace. Candidates are required to pass a drug test before beginning employment.*\n\n#RPO #GREEN",
+      "salary": "\ud83d\udcb0 18.0\u201332.0 USD/hourly",
+      "match_score": 99,
+      "matched_terms": [
+        "customer service",
+        "scheduling",
+        "administrative",
+        "coordinator",
+        "documentation",
+        "remote",
+        "pay \u2265 $16/hr"
+      ],
+      "queued_at": null
+    },
+    "04204fc06a7d1f08e9ed": {
+      "id": "04204fc06a7d1f08e9ed",
+      "title": "Tribal Account Manager I",
+      "company": "University of Phoenix",
+      "location": "Phoenix, AZ, USA",
+      "category": "Scheduling and Appointments",
+      "site": "indeed",
+      "job_url": "https://www.indeed.com/viewjob?jk=1b471c8fd038da52",
+      "job_url_direct": "https://uop.avature.net/careers/JobDetail/SA039-Tribal-Account-Mgr-I/26124",
+      "description": "### **General Information**\n\nLocation:\n\nUS-AZ - Phoenix\n\nPosition Type:\n\nFull Time\n\nVirtual Eligible:\n\nYes\n\nJob Category:\n\nSales\n\nRef #:\n\n7672\n\n  \n\n### **Description and Requirements**\n\nAt the University of Phoenix, we are committed to the future of work by providing a fully remote, work-from-home environment. This strategy enables us to attract top talent nationwide. Are you looking for a rewarding and fulfilling position that offers challenging work and the opportunity to make a significant impact while collaborating with a team of fun, innovative individuals? Would you prefer to work with an organization that positively contributes to the world? If so, we would love to hear from you!\n\n  \n\nAre you searching for a rewarding, fulfilling position that offers challenging work and the ability to make a big impact while working side-by-side with a team of fun, innovative people? Ideally, would you like this position to be with an organization that makes a positive contribution to the world? If so\u2026we would love to hear from you!\n\n  \n  \n\n**About Us**\n\nUniversity of Phoenix is a leading higher education institution founded in 1976 by Dr. John Sperling. Our mission is to improve the lives of our students, their families and future generations through higher education. Our values (which hopefully you share) are: Brave. Honest. Focused.\n\n  \n\nOur University values and embraces all team members and their unique perspectives. We fundamentally believe in fostering an environment which deeply respects, celebrates, and actively encourages a diverse workforce. We are committed to hiring \u2013 and learning from \u2013 those who share our passion to help others achieve their educational aspirations.\n\n  \n\nWe offer excellent benefits, an effective recognition program, and outstanding learning and development tools, including tuition vouchers for employees and their qualified family members.\n\n**About the Position**\n\nA Workforce Solutions (WFS) Tribal Account Manager I (TAM I) collaborates with Account Executives to transition accounts post Tribal Strategic Alliance Agreement (TSAA) addendum and ensure consistent high quality client experience that maximizes the effectiveness of Tribal WFS activation and engagement strategies. A TAM develops and nurtures relationships with Tribal education offices, governments, enterprises, schools, colleges, and healthcare facilities who have active TSAA addendums, providing gap consultation and develops personalized strategic mitigation strategies while nurturing relationship management to drive increased entity success. In addition, a TAM represents the University within the Tribal and higher ed community to increase awareness of University of Phoenix and our educational programs and resources. A TAM I provides account management support and interacts with Tribal stakeholders to address and resolve questions and requests regarding products, resources, and services they utilize to educate and develop their workforce and Tribal members.\n\n**WHAT YOU\u2019LL DO:**\n\n1. Collaborate with UOPX senior department leadership, Tribal Account Managers, and Account Executives to launch newly executed TSAA\u2019s while building and fostering deep and meaningful relationships with various Tribal entities; triage and resolve incoming requests from clients. Drive client satisfaction through the development and execution of effective account plans and strategies defined by the client\u2019s needs, including outlining engagement, marketing, promotional, and event strategies.\n\n  \n\n1. Develop and deliver presentations to Tribal entity stakeholders and influencers as necessary. Maintain a detailed understanding of markets, segments, and segment organizations with a focus on identifying potential Tribal entities that align with the University\u2019s strategic objectives.\n\n  \n\n2. Provide leadership with report progress; update account plans in the appropriate tracking platform (i.e.: SRM), including preparation of materials for internal and external account reviews to achieve strategic success.\n\n  \n\n3. Stay apprised of current events within applicable markets and maintain current knowledge of all the certificates, professional development, and degree programs; ensure compliance with all applicable regulations (e.g., no solicitation and limitations on university program participation); ensure all members of account team are aware of applicable regulations and that they maintain compliance at all times.\n\n  \n\n4. Execute engagement strategies within the Tribal entity\u2019s entire business geographic footprint and develop strategic solutions to address those needs; define the communications cadence and format that best serves the entity\u2019s needs and develop a foundation for long-term account growth and success. Serve as a resource for Tribal Engagement Specialists to uncover opportunities for direct member and employee engagement.\n\n  \n\n5. Be available as necessary to attend approved internal and external Tribal and UOPx events that occur outside of standard business hours, including weeknights and weekends, and which may require out-of-local or out-of-state travel. Collaborate with leadership and corporate clients to organize and prepare for approved client events, including scheduling and providing guidance to other Tribal Operations Team members to ensure fulfillment of mutually agreed upon strategy.\n\n  \n\n6. Collaborate with internal Tribal stakeholders to provide high-quality client relationship management; work in partnership with university internal departments to provide product insight and determine opportunities for client-focused strategic offerings.\n\n  \n\n7. Perform other duties as assigned or apparent.\n\nNOTE: The Primary Accountabilities above are intended to describe the general content and requirements of the position and are not intended to be an exhaustive statement of duties. Incumbents may perform all or most of the Primary Accountabilities listed above. Specific goals or responsibilities will be documented in incumbents\u2019 performance objectives as outlined by the incumbents\u2019 immediate manager.\n\nSupervisory Responsibilities\n\nNone\n\n**MINIMUM EDUCATION AND RELATED WORK EXPERIENCE:**\n\n* Bachelor\u2019s degree\n\n* Three (3) years of related business development and/or sales experience working with Tribal education offices, governments, enterprises, schools, colleges, or healthcare facilities\n\n**ADDITIONAL QUALIFICATIONS:**\n\n* Master\u2019s Degree in relevant field (e.g., Business, Management, Marketing)\n\n* One (1) year of experience in the higher ed market or Tribal industry, particularly as it relates to adult learners\n\n* Demonstrated knowledge of Tribal culture and known educational learning barriers, and successful engagement experience with Tribal leadership, membership, employers, and employees\n\n* Customer service oriented and experience achieving high levels of employer/Tribal entity strategic engagement\n\n* Proficient in MS Office\n\n* Able to effectively manage and perform work remotely from a home-based office with limited local supervision and maintain consistent accountability for expected outcomes\n\n* Exceptional skills presenting to large audiences\n\n* Proven results in business development, specifically gap mitigation methodology; strong business acumen and the ability to recognize marketing and business development opportunities\n\n* Able to quickly assess information, anticipate issues and outcomes, and make effective decisions\n\n* Detail-oriented with strong organizational skills and excellent implementation of tasks/projects; strong commitment to quality and accuracy\n\n* Able to multi-task and meet daily/weekly deadlines\n\n*University of Phoenix is an equal opportunity employer.*\n\n*If you are an active-duty military member seeking employment when off-duty, compliance with Department of Defense Joint Ethics Regulation, 5500-7-R, is required prior to starting employment with University of Phoenix. You are advised to contact your base Judge Advocate General to seek such approval and answer any questions.*\n\n**Pay Range**\n\n  \n\nThe annual pay range for this position is $76,400 (minimum), $115,400 (midpoint), and $154,400 (maximum).\\*\n\n\\*Typical hiring range is between the minimum and midpoint of the above pay range. Actual starting base pay may vary based on factors such as education, experience, skills, location and budget. Compensation above the midpoint is generally associated with experienced, long-tenured employees who have demonstrated sustained performance and expertise in the role.\n\n  \n\nYour work is critical to helping adult learners achieve their dreams, and we\u2019re committed to rewarding you for your efforts. We offer a competitive, comprehensive total rewards package designed to help you achieve your health, financial, educational and work-life balance goals.\n\nFull-time employees are eligible for:\n\n* Medical, dental and vision plans; Flexible Spending Accounts; Health Savings Accounts; Life and Disability insurance; and our Wellness incentive program;\n* Competitive 401(k) employer match;\n* Substantial tuition discount for you and eligible dependents; and,\n* A generous time off package, including paid vacation, sick time and company holidays.\\*\n\n  \n  \n  \n\nApplication Deadline is 01/08/2027.\n\n*The University does not discriminate in its employment practices or in its educational programs or activities on the basis of sex/gender. Sexual harassment, sexual assault, dating and domestic violence, and stalking are forms of sex discrimination, which are prohibited under Title IX of the Education Amendments of 1972 and by University policy. Reports of misconduct, questions regarding Title IX, and concerns about noncompliance should be directed to the Title IX Coordinator:*\n\n  \n  \n\n*Kelly Hermann, Vice President, Accessibility & Student Affairs*\n\n*4035 S. Riverpoint Parkway*\n\n*Phoenix, AZ 85040*\n\n*TIXC@phoenix.edu*\n\n*602-387-9936 office /* *480-749-5515 mobile*\n\n  \n  \n\n*For a complete copy of the University\u2019s Equal Opportunity, Harassment and Nondiscrimination Policy and additional information on Title IX, please click the Title IX Information link at the bottom of the page.*",
+      "salary": "\ud83d\udcb0 76400.0\u2013154400.0 USD/yearly",
+      "match_score": 94,
+      "matched_terms": [
+        "customer service",
+        "business development",
+        "account management",
+        "associate",
+        "specialist",
+        "scheduling",
+        "coordinator"
+      ],
+      "queued_at": null
+    },
+    "4edc5b81601a096fe685": {
+      "id": "4edc5b81601a096fe685",
+      "title": "Wellness Administrative Assistant",
+      "company": "Monarch Communities",
+      "location": "Princeton, NJ, USA",
+      "category": "Administrative Support",
+      "site": "indeed",
+      "job_url": "https://www.indeed.com/viewjob?jk=e64d5c76263357d5",
+      "job_url_direct": "https://jobs.smartrecruiters.com/MonarchCommunities/744000168881339-wellness-administrative-assistant",
+      "description": "**Company Description**\n\n**Company Culture and Values:** At Monarch Communities, we value compassion, innovation, and community. Our team is committed to making a meaningful impact on the lives of our residents and fostering a collaborative and supportive work environment.\n\n **Job Description**\n\nSalary Range: $25.00 - $27.00 Hourly\n\n**Job Overview**\n\nAssists the Health and Wellness Director with the daily operations of the Wellness Department by providing administrative duties including but not limited to staffing scheduling (community specific), update service plans as needed (community specific), phone call assistance, scheduling appointments, ordering supplies, filing, and other duties as assigned.\n\n**Responsibilities and Duties**\n\n* Maintain the safety, comfort, dignity, and confidentiality of all residents, staff and families.\n* Coordinates interviews and orientation for new team members.\n* Ensures all assigned residents are clean, neatly dressed, groomed, safe, and fed during assigned shifts.\n* Documents and updates the EHR as directed and under the supervision of the Health and Wellness Director.\n* Appropriately utilizes and keeps electronic documentation \u201cdevices\u201d safe and secure within the community.\n* Participates in and attends all in-service training(s) as scheduled.\n* Ensures compliance with all Federal, State, and local regulations, as well as community policies and procedures.\n* Perform and oversee staffing scheduling (state specific) and staffing for the Wellness Department.\n* Assists with communication via telephone, facsimile and/or email with families, physicians, third party vendors and/or staff.\n* Schedules appointments for residents as directed from the nursing staff.\n* Other duties as assigned.\n\n  \n**Qualifications**  \n\n* High School Diploma or GED.\n* At least 1 year resident care experience required.\n* Certified Nursing Assistant or Certified Home Health Aid preferred.\n* Knowledge and experience in working with the elderly population, preferred dementia experience.\n* Able to speak, read and write in English.\n* Able to work weekends & holidays.\n\n  \n**Additional Information**\n\n**Physical Abilities**\n\n* While performing the duties of this job, the associate is often required to stand, walk, sit, use fine and gross motor skills, reach with hands and arms, balance, stoop, kneel, crouch, talk, hear, and smell.\n* An individual in this position will be required to lift or carry weight in up to 50 lbs. Intermittent physical activity includes lifting and supporting residents. The associate must use proper body mechanics.\n\n**Benefits Offered:**\n\n* Paid Time Off (PTO)\n* Flexible Schedule\n* On the job training\n* Employee Assistance Program (EAP)\n* Free Parking\n\n**Other Compensation Programs:**\n\n* Employee Referral Bonus\n* Resident Referral Bonus\n\n**Equal Opportunity Statement:**\n\nMonarch Communities and Brandywine Senior Living is an Equal Opportunity Employer.\n\nWe comply with all applicable federal, state, and local laws. We celebrate diversity and are committed to creating an inclusive environment for all employees.",
+      "salary": "\ud83d\udcb0 25.0\u201327.0 USD/hourly",
+      "match_score": 93,
+      "matched_terms": [
+        "associate",
+        "scheduling",
+        "appointment",
+        "administrative",
+        "staffing",
+        "documentation",
+        "operations"
+      ],
+      "queued_at": null
+    },
+    "d90e0ee8d35f72e20211": {
+      "id": "d90e0ee8d35f72e20211",
+      "title": "Project/Program Coordinator (Remote) - Infectious Disease",
+      "company": "Washington University in St. Louis",
+      "location": "Remote, USA",
+      "category": "Scheduling and Appointments",
+      "site": "indeed",
+      "job_url": "https://www.indeed.com/viewjob?jk=6e782178131b1e6b",
+      "job_url_direct": "https://wustl.wd1.myworkdayjobs.com/en-US/External/job/Remote/Project-Program-Coordinator--Remote----Infectious-Disease_JR99402",
+      "description": "**Location**\n============\n\nRemote, US\n\n**Scheduled Hours**\n===================\n\n40\n\n**Position Summary**\n====================\n\nProvides administrative/operational support for assigned project/program.\n\n**Job Description**\n===================\n\n**Primary Duties & Responsibilities:**\n\n* Provides administrative/operational oversight of assigned program/project.\n* Develops project/program goals, objectives and plans in collaboration with management.\n* Oversees implementation of project plan, monitor, track and evaluate progress.\n* Assists in development/management of department budget/finances.\n* May manage/oversee work of staff and/or student workers.\n* Conducts research, collect/analyze data, oversee data entry.\n* Performs other duties as assigned.\n\n**Working Conditions:**  \nJob Location/Working Conditions\n\n* Normal office environment\n* Ability to travel to various on- and off-campus locations\n\nPhysical Effort\n\n* Typically sitting at a desk or table\n* Repetitive wrist, hand or finger movement\n\nEquipment\n\n* Office equipment\n\nThe above statements are intended to describe the general nature and level of work performed by people assigned to this classification. They are not intended to be construed as an exhaustive list of all job duties performed by the personnel so classified. Management reserves the right to revise or amend duties at any time.\n\n**Required Qualifications**\n===========================\n\n**Education:**\n\nBachelor\u2019s degree or combination of education and/or experience may substitute for minimum education.  \n\n**Certifications** **/Professional Licenses** **:**\n\nNo specific certification/professional license is required for this position.  \n\n**Work Experience:**\n\nRelevant Experience (3 Years)  \n\n**Skills:**\n\nNot Applicable  \n\n**Driver's License:**\n\nA driver's license is not required for this position.\n\n**More About This Job**\n=======================\n\n**Preferred Qualifications**\n\n* Master\u2019s degree in relevant discipline.\n* Strong communication skills.\n* Accuracy and efficiency in managing work load.\n* Ability to work independently and move along institutional initiatives with little supervision.\n* Ability to work under pressure and with tight deadlines.\n* Ability to prioritize organize and communicate effectively.\n\n**Preferred Qualifications**\n============================\n\n**Education:**\n\nMaster's degree  \n\n**Certifications** **/Professional Licenses** **:**\n\nNo additional certification/professional licenses unless stated elsewhere in the job posting.  \n\n**Work Experience:**\n\nNo additional work experience unless stated elsewhere in the job posting.\n\n**Skills:**\n\nAcademic Advising, Academic Collaboration, Action-Oriented, Adaptability, Collaborative Spirit, Confidentiality, Critical Thinking, Deadline Management, Diversity Awareness, Effective Listening, Effective Written Communication, Experiential Education, High Accuracy, Microsoft Office, Oral Communications, Oral Presentation, Organizing, Outreach Development, Prioritization, Sound Judgment, Student Mentoring, Student Success, Work Efficiency, Working Independently, Workload Management\n\n**Grade**\n=========\n\nG10\n\n**Salary Range**\n================\n\n$49,700.00 - $82,100.00 / AnnuallyThe salary range reflects base salaries paid for positions in a given job grade across the University. Individual rates within the range will be determined by factors including one's qualifications and performance, equity with others in the department, market rates for positions within the same grade and department budget.\n\n**Questions**\n=============\n\nFor frequently asked questions about the application process, please refer to our External Applicant FAQ .\n\n**Accommodation**\n=================\n\nIf you are unable to use our online application system and would like an accommodation, please email CandidateQuestions@wustl.edu or call the dedicated accommodation inquiry number at 314-935-1149 and leave a voicemail with the nature of your request.\n\nAll qualified individuals must be able to perform the essential functions of the position satisfactorily and, if requested, reasonable accommodations will be made to enable employees with disabilities to perform the essential functions of their job, absent undue hardship.\n\n**Pre-Employment Screening**\n============================\n\nAll external candidates receiving an offer for employment will be required to submit to pre-employment screening for this position. The screenings will include criminal background check and, as applicable for the position, other background checks, drug screen, an employment and education or licensure/certification verification, physical examination, certain vaccinations and/or governmental registry checks. All offers are contingent upon successful completion of required screening.\n\n**Benefits Statement**\n======================\n\nPersonal\n\n* Up to 22 days of vacation, 10 recognized holidays, and sick time.\n* Competitive health insurance packages with priority appointments and lower copays/coinsurance.\n* Take advantage of our free Metro transit U-Pass for eligible employees.\n* WashU provides eligible employees with a defined contribution (403(b)) Retirement Savings Plan, which combines employee contributions and university contributions starting at 7%.\n\nWellness\n\n* Wellness challenges, annual health screenings, mental health resources, mindfulness programs and courses, employee assistance program (EAP), financial resources, access to dietitians, and more!\n\nFamily\n\n* We offer 4 weeks of caregiver leave to bond with your new child. Family care resources are also available for your continued childcare needs. Need adult care? We\u2019ve got you covered.\n* WashU covers the cost of tuition for you and your family, including dependent undergraduate-level college tuition up to 100% at WashU and 40% elsewhere after seven years with us.\n\nFor policies, detailed benefits, and eligibility, please visit: https://hr.wustl.edu/benefits/\n\n**EEO Statement**\n=================\n\nWashington University in St. Louis is committed to the principles and practices of equal employment opportunity. It is the University\u2019s policy to provide equal opportunity and access to persons in all job titles without regard to race, ethnicity or shared ancestry, color, national origin, citizenship (where prohibited by federal law), age, religion, sex, sexual orientation, gender identity or expression, disability, protected veteran status, or genetic information. As a federal contractor, the university maintains affirmative action programs to implement its equal employment opportunity policy for individuals with disabilities and protected veterans, in accordance with Section 503 of the Rehabilitation Act of 1973, as amended, and the Vietnam Era Veterans\u2019 Readjustment Assistance Act of 1974 (VEVRAA), as amended.",
+      "salary": "\ud83d\udcb0 49700.0\u201382100.0 USD/yearly",
+      "match_score": 93,
+      "matched_terms": [
+        "appointment",
+        "data entry",
+        "administrative",
+        "coordinator",
+        "remote",
+        "pay \u2265 $16/hr"
+      ],
+      "queued_at": null
+    },
+    "596cc57bcf51d956deed": {
+      "id": "596cc57bcf51d956deed",
+      "title": "Scheduling Coordinator",
+      "company": "Calm Water and Bath",
+      "location": "Cherry Hill, NJ, USA",
+      "category": "Scheduling and Appointments",
+      "site": "indeed",
+      "job_url": "https://www.indeed.com/viewjob?jk=a6b4be8326ad372c",
+      "job_url_direct": "https://www.applicantpro.com/openings/calmwaterandbath/jobs/4172297v391126-1085358",
+      "description": "Calm Water Bath in Cherry Hill, NJ, is seeking a dedicated **Scheduling Coordinator** to join our administrative team. In this in-office position, you will play a key role in supporting homeowners and facilitating the scheduling needs of our Design Consultants.\n\n**WHAT YOU GET: PAY & BENEFITS**\n\nThis **full- or part-time role** offers a competitive pay range of **$40,000 \u2013 $70,000 per year** and the opportunity to contribute to a reputable local company.\n\n**Perks:**\n\n* Paid time off (PTO)\n* Performance-based bonus structure\n* Real growth opportunities\n* Hands-on Mentor - Apprentice Program\n\n**YOUR ROLE**\n\nAs a full- or part-time Scheduling Coordinator, you will spend your day coordinating appointments for our Design Consultants, promptly responding to leads, and ensuring an efficient scheduling process. Your responsibilities will include answering inbound phone calls, making outbound calls to prospective and current clients, and managing the daily appointment calendar. Your efforts will directly contribute to providing timely and attentive service to homeowners.\n\n**WHAT WE NEED FROM YOU**\n\n* Commitment to serving homeowners at every interaction\n* Ability to work in-office in Cherry Hill, NJ\n* Quick response skills and focus on lead management\n* Experience in home improvement, call center, or scheduling department (preferred)\n\n**YOUR HOURS**\n\nThis administrative position is available as either **full-time or part-time** and is based exclusively in our Cherry Hill, NJ office. The Scheduling Coordinator will work during standard business hours to ensure consistent support for both clients and team members.\n\n**LEARN ABOUT US:**\n\nCalm Water & Bath is founded on the principle that meaningful work flourishes in an environment characterized by calm, clarity, and genuine support. Our team is committed to more than just remodeling; we strive to provide comfort and enhance daily experiences for our clients. We place a strong emphasis on mentorship, open communication, and a culture of continual improvement. At Calm Water & Bath, both personal and professional growth are valued. Joining our team means becoming part of an organization dedicated to purposeful work, trust, and mutual respect.\n\nWe invite you to begin our mobile-friendly application process and take the next step in your administrative career!",
+      "salary": "\ud83d\udcb0 40000.0\u201370000.0 USD/yearly",
+      "match_score": 92,
+      "matched_terms": [
+        "inbound",
+        "scheduling",
+        "appointment",
+        "administrative",
+        "coordinator",
+        "pay \u2265 $16/hr"
+      ],
+      "queued_at": null
+    },
+    "7c40a508fd11d3dda06a": {
+      "id": "7c40a508fd11d3dda06a",
+      "title": "Authorization Specialist",
+      "company": "The Centers for Advanced Orthopaedics LL",
+      "location": "Baltimore, MD, USA",
+      "category": "Scheduling and Appointments",
+      "site": "indeed",
+      "job_url": "https://www.indeed.com/viewjob?jk=cf18fba3ed935fab",
+      "job_url_direct": "https://recruiting.ultipro.com/MED1034MEVA/JobBoard/260839bb-3b83-4fad-ac23-1c7fc2cfc7c4/OpportunityDetail?opportunityId=e86a50e5-de5f-4baa-8b30-cb142549f3cb&postingId=953229a0-7dee-4d83-9530-fd7938aa3a07",
+      "description": "**Position Summary/Scope of Responsibility**\n\nThe Centers for Advanced Orthopaedics LLC (CAO) is one of the nation\u2019s largest Orthopaedics practices, owned and operated by physicians, with over 60 locations across Maryland, Northern Virginia, and the District of Columbia. With approximately 2,000 employees, working in 28 Divisions, CAO is a growing business with revenues of approximately $250 Million. CAO is committed to be the Orthopaedics provider of choice for our patients; partner of choice for payors and health systems; and employer of choice by attracting and retaining a talented workforce.\n\nThe Scheduler and Authorization Specialist is responsible for performing a variety of patient registration, scheduling, and insurance verification duties. Answers phone calls from patients with professionalism and efficiency to get them registered and scheduled. Responds to routine inquiries regarding online and in office scheduling. Drives requests, tracking, and obtaining of pre-authorization from insurers within time allotted for medical and therapy services being performed. Significant understanding of benefits and prior authorization as well as excellent multi-taking skills and attention to detail are paramount to complete the many aspects of this role.\n\n  \n\n**Duties include, but are not limited to:**\n\n* Contribute to the achievement of excellence in health care to fulfill the mission of the unit.\n\n* Exhibit strong and care-focused customer service skills in daily interaction with the public, patients, staff, and physicians in the performance of job duties.\n\n* Scheduling, changing, and updating patient appointments.\n\n* Interview patients for demographic information, evaluate eligibility, collect co-pays, deductibles, including but not limited to insurance verification.\n\n* Contact insurance carriers to verify patient\u2019s insurance eligibility, benefits, and requirements.\n\n* Request, track and obtain pre-authorization from insurance carriers within time allotted for medical and Therapy services.\n\n* Process insurance authorizations and update patient records.\n\n* Research referrals to deny or approve based on information obtained and appropriately identify diagnosis (CPT and ICD-10 coding).\n\n* Operate online insurance verification websites.\n\n* Communicate any insurance changes or trends among team.\n\n* Respond to patient inquiries, questions, and scheduling requests.\n\n* Participate in department's Performance Improvement activities.\n\n* Clearly document all communications and contacts with providers and personnel in standardized documentation requirements, including proper format.\n\n* Educate patients and coworkers on preauthorization process and assist with understanding coverage information.\n\n* Utilize computer software programs, as needed, to communicate and understand patient needs (i.e. scheduling, EMR, etc.)\n\n* Report all necessary information and/or unusual occurrences in accordance with established policies and procedures.\n\n* Participate in orientation programs.\n\n* Ensures consistent compliance with all regulatory and CAO guidelines, policies, and procedures.\n\n* Performs other duties as assigned.\n\n  \n\n**Required Education & Experience**\n\n* High School Diploma or equivalent.\n* 1 \u2013 2 years of medical office experience is preferred.\n* Proficient knowledge in medical terminology.\n* Above average spelling and typing skills needed.\n* Proficient computer software (Online insurance websites and DASH) and database skills.\n* Proficiency with Microsoft Office suite of products.\n* Experience collaborating across multiple functions.\n* Experience innovating in a fast-growing work environment and dealing with ambiguity.\n\n  \n\n**Competencies/Required Skills & Abilities**\n\n* Strong Interpersonal Skills - Ability to develop relationships and collaborate and influence in a decentralized organization.\n* Demonstrated ability to organize, prioritize, and manage multiple tasks in a dynamic environment with a proven track record of results.\n* Strong oral and written communication skills with excellent self-discipline and patience.\n* Able to work independently.\n* Excellent time management, organization, and administrative support skills.\n* Must be able to read, write, speak, understand, and communicate in the English language.\n\n  \n\n**Physical Demands**\n\n* Must be able to sit for long periods of time and lift up to 25 pounds.\n* Must be able to use appropriate body mechanics techniques when performing desk duties.\n* Requires frequent bending, reaching, repetitive hand movements, standing, walking, squatting, and sitting.\n* Adequate hearing to perform duties in person and over telephone.\n* Must be able to communicate clearly to patients in person and over the telephone.\n* Visual acuity adequate to perform job duties, including reading materials from printed sources and computer screens.\n\nEqual Opportunity Employer  \nThis employer is required to notify all applicants of their rights pursuant to federal employment laws. For further information, please review the Know Your Rights (https://www.eeoc.gov/poster) notice from the Department of Labor.",
+      "salary": "",
+      "match_score": 86,
+      "matched_terms": [
+        "customer service",
+        "specialist",
+        "scheduling",
+        "appointment",
+        "administrative",
+        "documentation"
+      ],
+      "queued_at": null
+    },
+    "85aec0627bea971ceaff": {
+      "id": "85aec0627bea971ceaff",
+      "title": "Construction Coordinator",
+      "company": "Array Marketing",
+      "location": "Remote, USA",
+      "category": "Scheduling and Appointments",
+      "site": "indeed",
+      "job_url": "https://www.indeed.com/viewjob?jk=8c201a9d1824a7c0",
+      "job_url_direct": "https://arraymarketing.bamboohr.com/careers/210?source=indeed&src=indeed&postedDate=2026-12-24",
+      "description": "**About Array Marketing**\n\nFor over 40 years, Array Marketing has been a global leader in retail displays and in-store merchandising solutions. With more than 1,800 employees worldwide, we partner with leading brands including Sephora, L\u2019Or\u00e9al, Coty, PUIG, Amazon, and many others to design, engineer, manufacture, and deliver bespoke retail environments that bring their brands to life.\n\nNo two projects are the same. Combining award-winning design, engineering expertise, skilled craftsmanship, and state-of-the-art manufacturing technologies, we create highly customized solutions that help the world\u2019s leading brands stand out where it matters most - in store.\n\nOur success is built on the way we work as One Team fostering open communication, collaboration, and a shared commitment to excellence. We strive to be Better Every Day by continuously learning, improving, and taking initiative. We also Have Fun, creating a positive, engaging workplace where people enjoy what they do and celebrate wins together.\n\nWe\u2019re looking for curious, open-minded problem-solvers who enjoy tackling complex challenges, thinking critically, and collaborating across disciplines. If you\u2019re ready to make an impact while helping shape the future of retail, we\u2019d love to hear from you.\n\n**Who we need**\n\nReporting to the Manager, Installation Retail Environment NA we are hiring a Construction Coordinator to support the expansion of our commercial construction capabilities as we take on increasingly complex projects. You will take responsibility for coordinating construction and installation activities from pre-construction planning through project completion. This position supports multiple projects simultaneously, ensuring site readiness, documentation, contractor coordination, scheduling, material requirements, and field activities are aligned with project scope, schedule, budget, quality, and safety expectations.\n\nWith projects ranging from ground-up commercial builds to retail environments, you will serve as a key point of communication between Project Management, Construction/Installation teams, vendors, subcontractors, clients, general contractors, and internal departments. The role requires strong organizational skills, construction knowledge, proactive problem-solving, and the ability to identify and escalate risks before they affect project\n\n*This is a newly created, remote opportunity based in the United States, with a preference for candidates located in the central United States. You must have the flexibility to travel to project sites, potentially on a weekly basis, and work outside standard business hours, including evenings and overnight, depending on project requirements.*\n\n**What\u2019s in it for you**\n\n*Ownership and autonomy***.** You will take the lead on the technical execution of complex commercial construction projects, from ground-up builds to site preparation and installation. You will have the autonomy to coordinate trades, make decisions, anticipate challenges, and resolve issues, ensuring projects are delivered on time and within budget.\n\n*Influence and impact.* You will join Array at a pivotal point as we expand our construction capabilities and take on increasingly complex projects. As a senior technical resource, you will have the opportunity to shape construction coordination practices, introduce process improvements, establish best practices, and share your knowledge with the broader team.\n\n*Breadth and professional growth.* You will gain exposure to a diverse portfolio of commercial construction and retail projects, collaborating with design, engineering, manufacturing, project management, and external construction partners. You will broaden your experience across the entire project lifecycle, from interpreting technical drawings and coordinating structural and mechanical trades to bringing innovative retail environments to life.\n\n**As our new Construction Coordinator, you will:**\n\n  \n\n* **Coordinate construction projects.** You will independently manage a portfolio of up to 10 commercial construction projects per month. You will oversee schedules, milestones, and trade dependencies from pre-construction planning through site readiness and, when required, installation and final handoff. You will proactively identify and resolve risks to project delivery.\n* **Lead technical planning and site readiness.** You will interpret construction drawings, specifications, and site surveys, complete material takeoffs, and develop scopes of work. You will coordinate structural, electrical, plumbing, and HVAC requirements, verify site conditions, and resolve discrepancies between drawings and field conditions. You will ensure permit requirements, site access, material readiness, and logistics are addressed before installation.\n* **Oversee contractors and field activities.** You will coordinate general contractors, subcontractors, vendors, and installation partners, communicating project requirements, schedules, and expectations. You will monitor field progress, address unforeseen site conditions, and coordinate the resolution of deficiencies and punch-list items through project closeout.\n* **Manage costs and scope changes.** You will coordinate subcontractor pricing, estimates, purchase orders, and change orders. You will track project costs, assess the impact of scope changes, and identify opportunities to minimize avoidable expenses and keep projects within budget.\n* **Oversee project documentation and reporting.** You will maintain accurate construction records, schedules, field reports, and project documentation. You will communicate project status, risks, decisions, and outstanding actions to stakeholders, ensuring completion reports, photographs, and required signoffs are received.\n* **Maintain quality, safety, and compliance.** You will monitor adherence to project-specific safety requirements, construction standards, and applicable regulations. You will verify contractor documentation, coordinate quality-control activities, and escalate significant risks or concerns.\n* **Collaborate across teams.** You will serve as the central point of communication between internal teams and external construction partners. You will work closely with Account Management, Design, Engineering, Manufacturing, Logistics, Project Management, and Installation teams to align priorities, communicate progress, and ensure a seamless transition from construction to installation.\n* **Drive continuous improvement.** You will serve as a senior technical resource for the coordination team, providing guidance on complex construction projects and field challenges and supporting the onboarding and training of new coordinators. You will identify recurring issues, recommend corrective actions, and help develop standardized processes, tools, and best practices to support the growth of our construction program.\n\n  \n\n**You have:**\n\n  \n\n* **The construction experience.** You have extensive years of experience in commercial construction, construction project management, or construction coordination, with a proven track record of successfully delivering projects on time and within budget. You have hands-on experience coordinating commercial construction projects, including ground-up builds or commercial buildouts, and managing multiple trades and contractors.\n* **Technical knowledge.** You can confidently read and interpret construction drawings, blueprints, specifications, and site documentation. You have experience completing material takeoffs, developing scopes of work, and coordinating structural, electrical, plumbing, and HVAC requirements. You are familiar with US commercial construction standards, permitting processes, safety requirements, and jurisdictional regulations.\n* **The project management and organizational skills.** You can independently manage multiple concurrent projects, balancing competing priorities, schedules, budgets, resources, and contractor commitments. You are highly organized, attentive to detail, and able to anticipate risks, assess the impact of scope changes, and proactively resolve issues to keep projects moving forward.\n* **Interpersonal and communication skills.** You can build strong working relationships with contractors, subcontractors, vendors, clients, and cross-functional teams. You communicate expectations clearly, navigate competing stakeholder priorities, and facilitate collaboration between internal and external partners.\n* **The initiative and accountability.** You are comfortable working independently, making informed decisions, and taking ownership of project outcomes. You can share your technical construction knowledge, guide team members through complex challenges, and identify opportunities to improve processes and execution.\n* **The computer skills.** You are comfortable using Microsoft Office, including Excel, Outlook, and Teams. Experience with construction management, project scheduling, or construction documentation software is an asset.\n* **The flexibility.** You are willing and able to travel to project sites, potentially on a weekly basis, and accommodate flexible working hours, including evenings and overnight, depending on project requirements.\n* **The additional assets.** Experience working directly for a retailer or managing retail construction, store environments, millwork, fixture installations, or multi-site rollout programs is an asset. Experience coordinating construction projects across the United States and Canada or holding a General Contractor license would also be beneficial.\n\n  \n\n**What you can expect from the interview process:**\n\n  \n\n* A virtual interview with a Talent Advisor to discuss your interest in joining Array and in the role. The conversation will be recorded using BrightHire, an AI-powered video interview tool. More details will be shared when you are invited to interview.\n* A virtual interview with the Hiring Manager to discuss your commercial construction experience, technical knowledge, and approach to coordinating multiple construction projects, managing trades, and resolving complex field challenges.\n* A final virtual interview with the Hiring Manager and a senior leader to further explore your project management capabilities, decision-making, and approach to cross-functional collaboration. This will also be an opportunity to ask questions about the role, the team, and Array's growing construction program.\n\n  \n\n**Apply now.**\n\n**Diversity and Equal Opportunity Employment**\n\nArray is an equal opportunity employer committed to diversity and inclusion. We are pleased to consider all qualified applicants for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, protected veteran\u2019s status, Aboriginal/Native American status or any other legally-protected factors. Disability-related accommodations during the application process are available upon request.\n\n#LI-Remote",
+      "salary": "",
+      "match_score": 84,
+      "matched_terms": [
+        "account management",
+        "scheduling",
+        "coordinator",
+        "documentation",
+        "remote"
+      ],
+      "queued_at": null
+    },
+    "70c212e1fefecb35ef16": {
+      "id": "70c212e1fefecb35ef16",
+      "title": "Nursing Coordinator - Skilled Nursing",
+      "company": "Pennswood Village",
+      "location": "Newtown, PA, USA",
+      "category": "Scheduling and Appointments",
+      "site": "indeed",
+      "job_url": "https://www.indeed.com/viewjob?jk=f26733e162cb9022",
+      "job_url_direct": "https://www.appone.com/applinkportal.asp?r_id=7235416&AdCode=Indeed2809",
+      "description": "**Nursing Coordinator ? Skilled Nursing**\n\n**Full-Time | Monday?Friday**\n\nPennswood Village, a beautiful senior living community in Newtown, PA, is seeking a **Full-Time Nursing Coordinator** to join our Skilled Nursing team.\n\nThis is an excellent opportunity for someone with health care experience who enjoys administrative work, coordinating services, and interacting with residents, families, and health care professionals.\n\n**The Position**\n\n* Coordinate resident medical appointments, diagnostic testing, and transportation\n* Assist with resident admissions and discharges\n* Assist with nursing staff scheduling\n* Coordinate medical supplies and inventory\n* Provide administrative support to the Director of Nursing and health care team\n\n**Qualifications**\n\n* High school diploma or equivalent\n* Previous experience in a health care setting\n* Knowledge of medical terminology\n* Strong communication, organizational, and computer skills\n* Ability to work independently and manage multiple priorities\n\n**Why Join Pennswood Village?**\n\nOur full-time employees enjoy a comprehensive benefits package, including:\n\n* **Affordable medical, prescription, dental, and vision insurance**\n* Benefits effective the first day of the month following your hire date\n* **25 days of all-inclusive paid time off (PTO) annually**\n* **Retirement plan with a 100% employer match on up to 6% of your salary**\n* Employer-paid life insurance and short-term disability insurance\n* Tuition reimbursement and educational assistance\n* Access to our fitness center and swimming pools\n* Discounted employee meals\n\n**Come Meet Us**\n\nWe think one of the best ways to understand what makes Pennswood Village different is to see it for yourself. Apply today to schedule an interview, tour our community, and meet our health care team.",
+      "salary": "",
+      "match_score": 81,
+      "matched_terms": [
+        "scheduling",
+        "appointment",
+        "administrative",
+        "coordinator"
+      ],
+      "queued_at": null
+    },
+    "27e5a5c323c58ba0c667": {
+      "id": "27e5a5c323c58ba0c667",
+      "title": "Case Manager / Scheduling Coordinator",
+      "company": "Freedom At Home Homecare",
+      "location": "Philadelphia, PA, USA",
+      "category": "Scheduling and Appointments",
+      "site": "indeed",
+      "job_url": "https://www.indeed.com/viewjob?jk=0d3386d7baff4e74",
+      "job_url_direct": "",
+      "description": "Freedom At Home Homecare, LLC is hiring two Case Managers / Scheduling Coordinators for our Philadelphia office. You'll take new referrals, match workers with cases, and manage ongoing consumer needs, with continuity of care as the priority. This role reports to the Agency Director.\n\nResponsibilities\n\n* Take incoming referrals promptly\n* Prepare and distribute accurate weekly schedules\n* Help resolve consumer complaints and concerns calmly\n* Exchange reports with On-Call each morning and follow up on answering service faxes\n* Report after-hours issues, emergencies, and other events affecting consumers\n* Open staff requests within 48 hours\n* Review staff paperwork for accuracy and file documents in line with HIPAA\n* Support referral growth, QA Committee work, orientation, and process improvements\n* Other duties as assigned\n\nQualifications\n\n* High school diploma or equivalent\n* **1 year of recent experience as a scheduling coordinator in a home services agency or related field (Preferred)**\n* **HHA Exchange Experience is a PLUS**!\n* Able to multitask, and enjoys working with and helping people\n* **Criminal background check required**\n* Able to carry up to 10 pounds upstairs, stoop, and bend\n* Able to hear and communicate effectively in English\n\nSchedule: Monday to Friday, 8am to 4pm, in office\n\nAddress: 6410A Rising Sun Avenue, Philadelphia, PA 19111\n\nPay: $35,000.00 - $45,000.00 per year\n\nBenefits:\n\n* 401(k)\n* Dental insurance\n* Health insurance\n* Life insurance\n* Paid time off\n* Vision insurance\n\nExperience:\n\n* Case management: 1 year (Required)\n\nWork Location: In person",
+      "salary": "\ud83d\udcb0 35000.0\u201345000.0 USD/yearly",
+      "match_score": 78,
+      "matched_terms": [
+        "scheduling",
+        "coordinator",
+        "QA",
+        "pay \u2265 $16/hr"
+      ],
+      "queued_at": null
+    },
+    "b9dca7fca4bbeee577ff": {
+      "id": "b9dca7fca4bbeee577ff",
+      "title": "Home Care Scheduling Coordinator",
+      "company": "Associated Home Care",
+      "location": "Malden, MA, USA",
+      "category": "Scheduling and Appointments",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4504827291",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 70,
+      "matched_terms": [
+        "associate",
+        "scheduling",
+        "coordinator"
+      ],
+      "queued_at": null
+    },
+    "1ab18333c774c9790943": {
+      "id": "1ab18333c774c9790943",
+      "title": "Customer Service Representative",
+      "company": "Advantmed India LLP",
+      "location": "Gandhinagar, Gujarat, India",
+      "category": "Scheduling and Appointments",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4493902709",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 70,
+      "matched_terms": [
+        "customer service",
+        "representative"
+      ],
+      "queued_at": null
+    },
+    "adce808d75e1991b4c72": {
+      "id": "adce808d75e1991b4c72",
+      "title": "urgently hiring CHHA's to start ASAP!!!",
+      "company": "Maya Home Care",
+      "location": "Clinton, NJ, USA",
+      "category": "Scheduling and Appointments",
+      "site": "indeed",
+      "job_url": "https://www.indeed.com/viewjob?jk=2a01f17e64083417",
+      "job_url_direct": "https://apply-jobs.apploi.com/job/1334897?utm_campaign=integration&utm_medium=job-board-feed&utm_source=indeed-apply-feed",
+      "description": "**About Us:** Maya Home Care is a boutique PCA/Companion agency dedicated to providing exceptional home care services throughout New Jersey. Our unique company culture prioritizes compassion, excellence, and personalized care, setting us apart from any other agency. We are looking to expand our team with dedicated HHA certified caregivers who are passionate about making a difference in the lives of our clients.\n\nJob Description: We are seeking HHA certified caregivers to join our growing team at Maya Home Care. As a caregiver, you will provide high-quality personal care and companionship to our clients, ensuring their comfort, safety, and well-being in their home. This is an exciting opportunity to work in a supportive and innovative environment where your contributions are valued. We give you patients around your area!\n\n**Key Responsibilities:**\n\n* Assist clients with daily living activities, including bathing, dressing, grooming, and meal preparation.\n\n* Provide companionship and engage clients in meaningful activities.\n\n* Perform light housekeeping tasks to maintain a clean and safe environment.\n\n* Monitor and report any changes in clients' health status to the care coordinator.\n\n* Follow individualized care plans and provide care with compassion and respect.\n\n* Ensure clients' comfort and safety at all times.\n\n* Maintain accurate and timely documentation of care provided.\n\n**Qualifications:**\n\n* HHA certification in the state of New Jersey.\n\n* Previous experience in home care or a related field is preferred.\n\n* Strong interpersonal and communication skills.\n\n* Compassionate, reliable, and dedicated to providing excellent care.\n\n* Ability to work independently and as part of a team.\n\n* Valid driver's license and reliable transportation are preferred.\n\n**What We Offer:**\n\n* Competitive compensation.\n\n* Aggressive Bonus structure\n\n* A supportive and positive work environment.\n\n* Opportunities for professional growth and development.\n\n* Flexible scheduling to accommodate your needs.\n\n* Comprehensive training and ongoing support.\n\n* A company culture that values and appreciates its employees.\n\n**How to Apply:**\n\nIf you are a compassionate and dedicated caregiver looking to join a unique and supportive home care agency, we would love to hear from you! Please submit your resume and a brief cover letter explaining why you are the ideal candidate for this position.\n\nMaya Home Care is an Equal Opportunity Employer. We celebrate diversity and are committed to creating an inclusive environment for all employees.\n\n  \n\nApply today and become a valued member of the Maya Home Care family!\n\n**Requirements**  \n**Pass background check**  \n**High school diploma/GED**\n\n  \n\n**Must be CHHA certified in the state of NJ**",
+      "salary": "\ud83d\udcb0 18.0\u201319.0 USD/hourly",
+      "match_score": 67,
+      "matched_terms": [
+        "scheduling",
+        "coordinator",
+        "documentation",
+        "pay \u2265 $16/hr"
+      ],
+      "queued_at": null
+    },
+    "d58c0ddb1111da4c0f92": {
+      "id": "d58c0ddb1111da4c0f92",
+      "title": "looking for chhas",
+      "company": "Maya Home Care",
+      "location": "Audubon, NJ, USA",
+      "category": "Scheduling and Appointments",
+      "site": "indeed",
+      "job_url": "https://www.indeed.com/viewjob?jk=9f2edd2d2b15982c",
+      "job_url_direct": "https://apply-jobs.apploi.com/job/1334955?utm_campaign=integration&utm_medium=job-board-feed&utm_source=indeed-apply-feed",
+      "description": "**About Us:** Maya Home Care is a boutique PCA/Companion agency dedicated to providing exceptional home care services throughout New Jersey. Our unique company culture prioritizes compassion, excellence, and personalized care, setting us apart from any other agency. We are looking to expand our team with dedicated HHA certified caregivers who are passionate about making a difference in the lives of our clients.\n\nJob Description: We are seeking HHA certified caregivers to join our growing team at Maya Home Care. As a caregiver, you will provide high-quality personal care and companionship to our clients, ensuring their comfort, safety, and well-being in their home. This is an exciting opportunity to work in a supportive and innovative environment where your contributions are valued. We give you patients around your area!\n\n**Key Responsibilities:**\n\n* Assist clients with daily living activities, including bathing, dressing, grooming, and meal preparation.\n\n* Provide companionship and engage clients in meaningful activities.\n\n* Perform light housekeeping tasks to maintain a clean and safe environment.\n\n* Monitor and report any changes in clients' health status to the care coordinator.\n\n* Follow individualized care plans and provide care with compassion and respect.\n\n* Ensure clients' comfort and safety at all times.\n\n* Maintain accurate and timely documentation of care provided.\n\n**Qualifications:**\n\n* HHA certification in the state of New Jersey.\n\n* Previous experience in home care or a related field is preferred.\n\n* Strong interpersonal and communication skills.\n\n* Compassionate, reliable, and dedicated to providing excellent care.\n\n* Ability to work independently and as part of a team.\n\n* Valid driver's license and reliable transportation are preferred.\n\n**What We Offer:**\n\n* Competitive compensation.\n\n* Aggressive Bonus structure\n\n* A supportive and positive work environment.\n\n* Opportunities for professional growth and development.\n\n* Flexible scheduling to accommodate your needs.\n\n* Comprehensive training and ongoing support.\n\n* A company culture that values and appreciates its employees.\n\n**How to Apply:**\n\nIf you are a compassionate and dedicated caregiver looking to join a unique and supportive home care agency, we would love to hear from you! Please submit your resume and a brief cover letter explaining why you are the ideal candidate for this position.\n\nMaya Home Care is an Equal Opportunity Employer. We celebrate diversity and are committed to creating an inclusive environment for all employees.\n\n  \n\nApply today and become a valued member of the Maya Home Care family!\n\n**Requirements**  \n**Pass background check**  \n**High school diploma/GED**\n\n  \n\n**Must be CHHA certified in the state of NJ**",
+      "salary": "\ud83d\udcb0 18.0\u201319.0 USD/hourly",
+      "match_score": 67,
+      "matched_terms": [
+        "scheduling",
+        "coordinator",
+        "documentation",
+        "pay \u2265 $16/hr"
+      ],
+      "queued_at": null
+    },
+    "a6e1c4a2b1a1a2e1afda": {
+      "id": "a6e1c4a2b1a1a2e1afda",
+      "title": "Sales Development Representative | Benefits & Insurance | February 2027",
+      "company": "CBIZ",
+      "location": "West Conshohocken, PA, USA",
+      "category": "Scheduling and Appointments",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4481144018",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 65,
+      "matched_terms": [
+        "sales development",
+        "representative"
+      ],
+      "queued_at": null
+    },
+    "ec0b493ad90518dcf4ca": {
+      "id": "ec0b493ad90518dcf4ca",
+      "title": "Administrative Assistant",
+      "company": "MMS Group",
+      "location": "Philadelphia, PA, USA",
+      "category": "Administrative Support",
+      "site": "indeed",
+      "job_url": "https://www.indeed.com/viewjob?jk=2c61075a0c588978",
+      "job_url_direct": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=19d3f9f3-11a8-4371-a33b-7446c54209fc&ccId=19000101_000001&jobId=954334&source=IN&lang=en_US",
+      "description": "Are you an experienced Administrative Assistant ready to join our fantastic team of professionals? MMS Group is on the hunt for someone like YOU! Our Administrative Assistants support the Property Manager with the overall management of our residential properties.\n\nMMS Group is seeking an **Administrative Assistant** for a **40****-unit**residential property located in **Philadelphia, PA**.\n\n**Key Responsibilities:**\n\n* Customer Service: Answer phones and greet tenants in a professional manner\n\n  Correspondence: Compose and type all correspondence and documents\n\n  Professional Communication: Maintain professional communication with residents, applicants and vendors\n\n  Complaint Logging: Log all owner and resident complaints and promptly dispatch maintenance personnel\n\n  Financial Reports: Assist with the preparation of monthly Financial Reports\n\n  File Management: Maintain files and paperwork\n\n  Task Management: Work independently, organize tasks, manage time, and prioritize projects\n\n  Additional Duties: Perform other duties as outlined in the job description.\n\n**Desired Skills:**\n\n* Independence: Able to work in a challenging environment with minimal direction.\n* Problem-solving: Solution-based thinking skills are highly valued.\n* Organizational Skills: Ability to work independently, organize tasks, manage time, and prioritize projects.\n* Communication: Excellent verbal and written communication skills\n* Language: bilingual skills a plus\n* Confidentiality: Ability to maintain confidentiality at all times\n\n**Requirements:**\n\n* Experience: Administrative assistant in a residential setting preferred\n* Education: High school education or equivalent\n* Computer Skills: Proficient in Microsoft Office (Word, Excel, Outlook).\n* Software Proficiency: Experience with RealPage OneSite or similar property management software a plus\n\n**About Us:**\n\nFor fifty years, MMS Group and its affiliates (Arco Management and TUC Management) have been dedicated to quality property management. Our growing portfolio exceeds 40,000 residential units and includes affordable housing cooperatives, subsidized rental properties, supportive housing, and conventional apartment buildings. Our clients include progressive building owners, governmental agencies, real estate entrepreneurs, financiers, not-for-profit organizations, and cooperative and condominium boards. While each community and client are unique, each share our singular commitment to excellence.\n\n**Why join our Team?**\n\nWe invite you to join our growing team of dedicated professionals in a high-tech environment. We offer competitive salaries, benefits, and opportunities for growth and advancement through continuous training and education programs. Contact us today to see how you can achieve your MMS Edge.\n\n**Perks and Benefits:**  \nMMS Group believes in a healthy work-life balance. Keeping our employees in mind, here is a list of a few benefits we offer:\n\n* Paid Holidays: 12 paid holidays per year.\n* Paid Time-Off: Up to 2 weeks PTO in the first year, increasing with tenure.\n* Healthcare Plans: Comprehensive Medical, Dental, and Vision plans are available after 60 days of employment.\n* Health Reimbursement Account: Up to $3K per calendar year.\n* Life Insurance: Company-paid life insurance.\n* Retirement Savings: Company-matched 401(k) retirement savings plan.\n* Certifications and Licensing: Company-paid certifications and licensing.\n* And much more!\n\nAre you the person we\u2019re looking for? Apply now. Visit us at www.mmsgroup.com for more details!\n\n**Equal Opportunity Employer**",
+      "salary": "",
+      "match_score": 64,
+      "matched_terms": [
+        "customer service",
+        "administrative"
+      ],
+      "queued_at": null
+    },
+    "47145f6a3b0db19be63c": {
+      "id": "47145f6a3b0db19be63c",
+      "title": "Scheduling Coordinator",
+      "company": "Tenet Healthcare",
+      "location": "Boynton Beach, FL, USA",
+      "category": "Scheduling and Appointments",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4490070039",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 63,
+      "matched_terms": [
+        "scheduling",
+        "coordinator"
+      ],
+      "queued_at": null
+    },
+    "8bb1aa6530ac0cc263d0": {
+      "id": "8bb1aa6530ac0cc263d0",
+      "title": "Service Coordinator / Scheduling Coordinator",
+      "company": "Community Fire Prevention",
+      "location": "Port Coquitlam, British Columbia, Canada",
+      "category": "Scheduling and Appointments",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4506186386",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 63,
+      "matched_terms": [
+        "scheduling",
+        "coordinator"
+      ],
+      "queued_at": null
+    },
+    "943d18031df821b746a6": {
+      "id": "943d18031df821b746a6",
+      "title": "Surgery Scheduling Coordinator",
+      "company": "United Surgical Partners International, Inc",
+      "location": "Dayton, OH, USA",
+      "category": "Scheduling and Appointments",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4489057459",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 63,
+      "matched_terms": [
+        "scheduling",
+        "coordinator"
       ],
       "queued_at": null
     }
