@@ -1,288 +1,8 @@
 {
   "offset": 843503515,
-  "search_cursor": 269,
+  "search_cursor": 289,
   "apply_queue": {},
   "alert_jobs": {
-    "999ce2f35a469a6d780b": {
-      "id": "999ce2f35a469a6d780b",
-      "title": "QA Analyst Lead",
-      "company": "Strategic Education, Inc.",
-      "location": "Remote, USA",
-      "category": "Junior QA",
-      "site": "indeed",
-      "job_url": "https://www.indeed.com/viewjob?jk=5e56f2eef6dcf8e2",
-      "job_url_direct": "https://strayer.wd1.myworkdayjobs.com/en-US/SEI/job/Remote/QA-Analyst-Lead_R31799",
-      "description": "At SEI, we develop technology solutions that connect employers, learners, and academic institutions. Our software engineering teams build and maintain reliable business solutions that support SEI\u2019s software systems.\n  \n  \nThe Lead Quality Assurance Analyst owns quality for a software engineering team and leads its QA team and quality strategy. Working closely with cross-functional teams, this individual coordinates testing efforts and helps ensure high-quality software delivery.\n  \n  \nAI agents are a standard part of our software delivery process, drafting plans, code, and tests under human direction and accountability. In this role, the Lead Quality Assurance Analyst directs and evaluates AI-assisted testing, strengthens automation and test coverage, and applies sound judgment to ensure the quality of results and drive continuous improvement.\n\n**Essential Duties & Responsibilities**\n=======================================\n\n* Partners with Product to prioritize quality-related work.\n* Continuously identify opportunities to improve test coverage and testing efficiency.\n* Analyzes requirements, solution designs, and implementation plans to shape test strategies and test plans, confirming they cover the affected areas, the new behavior, and the existing behavior that must not break.\n* Directs AI agents to develop, maintain, and execute automated tests, primarily focused on functional testing, with additional performance and load testing, while maintaining accountability for the quality of testing outcomes.\n* Builds automated tests into the CI/CD pipeline so every change runs them before it merges.\n* Reviews the test evidence for each change and approves it before release.\n* Manages test data and keeps automated test suites reliable, including smoke and regression suites.\n* Leads accessibility testing to confirm compliance with WCAG standards.\n* Evaluates defects, including detailing the steps to reproduce them, assigning severity, and assessing overall impact to users and other areas of the product.\n* Defines and reports quality metrics, such as escaped defects, automated coverage, and flaky-test rate, and uses them to set priorities.\n* Ensures every production defect is fixed with an automated test that keeps it from returning.\nProactively provides input to improvements and enhancements to quality strategy, processes, and procedures.  \n\n  \n\n**Job Skills**\n==============\n\n* Expert proficiency in quality assurance principles and best practices.\n* Knowledge of WCAG accessibility standards and testing tools.\n* Ability to critically evaluate AI-generated tests, catching inaccuracies, identify ineffective tests, and assess gaps in coverage.\nIntermediate to advanced proficiency in querying SQL databases to verify results.  \n\n  \n\n**Work Experience**\n===================\n\n* 7+ years of experience in software testing.\n* 2+ years leading QA teams or QA efforts in Agile/Scrum environments.\n* 1+ year of experience using AI agents or assistants in software delivery, including writing, reviewing, or maintaining automated tests.\n* Experience testing web applications and REST APIs.\n* Experience developing, maintaining, and executing automated tests, including tests integrated into automated software builds.\n* Experience estimating and tracking testing efforts across concurrent projects.\nExperience with multi-tenant SaaS platforms, payment systems, or integrations with third-party systems preferred.  \n\n  \n\n**Education**\n-------------\n\nBachelor\u2019s degree in Computer Science or a related field, or equivalent experience.  \n\n\n\n**Other:**\n\n* This position is performed remotely.\n* Ability to travel up to 10% of the time, as required.\n* Ability to lift up to 20 pounds.\n* Travel by air, car, or public transportation may be required.\n* Ability to work more than 40 hours per week when business needs require.\n* Ability to access and use information through a computer.\n* Ability to communicate effectively with individuals at all levels of the organization.\n* Ability to manage stressful situations effectively.\n* Ability to maintain focus and exercise sound judgment when performing job responsibilities.\n* Regular, reliable attendance and punctuality are essential functions of the position.\n* Essential and marginal job functions may be modified based on business needs.\n\n#LI-JD1\n\nSEI offers a comprehensive package of benefits to employees scheduled 30 hours or more per week. In addition to medical, dental, vision, life and disability plans, SEI employees may take advantage of well-being incentives, parental leave, paid time off, certain paid holidays, tax saving accounts (FSA, HSA), 401(k) retirement benefit, Employee Stock Purchase Plan, tuition assistance as well as entertainment and retail discounts. Non-exempt employees are eligible for overtime pay, if applicable.\n\nCareers - Our Benefits, Strategic Education, Inc\n\nSEI is an equal opportunity employer committed to fostering an inclusive and collaborative culture where individuals can grow their careers and contribute fully. We strive to attract talent with broad experiences, skills and perspectives. We welcome applications from all. While it is not typical for an individual to be hired at or near the top end of the pay range at SEI, we offer a competitive salary. The actual base pay offered to the successful candidate may vary depending on multiple factors including, but not limited to, job-related knowledge/skills, experience, business needs, geographical location, and internal pay equity. Our Talent Acquisition Team is ready to discuss your interest in joining SEI. The expected salary range for this position is below.\n\n$119,300.00 - $178,900.00 - Salary  \n\n*If you require reasonable accommodations to complete our application process, please contact our Human Resources Department at* *Careers@strategiced.com* .",
-      "salary": "\ud83d\udcb0 119300.0\u2013178900.0 USD/yearly",
-      "match_score": 79,
-      "matched_terms": [
-        "talent acquisition",
-        "remote",
-        "QA",
-        "pay \u2265 $16/hr"
-      ],
-      "queued_at": null
-    },
-    "4ac76d942d9683f823cc": {
-      "id": "4ac76d942d9683f823cc",
-      "title": "Manager - Quality",
-      "company": "Maximus",
-      "location": "Remote, USA",
-      "category": "Junior QA",
-      "site": "indeed",
-      "job_url": "https://www.indeed.com/viewjob?jk=01a9a182ab83c82b",
-      "job_url_direct": "https://maximus.avature.net/careers/Job-Description?folderId=45725&source=Indeed",
-      "description": "Description & Requirements\n  \nJoin Maximus in a key leadership role where you\u2019ll oversee Quality Assurance operations, drive continuous improvement, and strengthen program performance. This position offers the opportunity to collaborate with project leadership, enhance quality and training initiatives, and implement effective processes that support operational excellence and exceptional customer service.\n  \n  \nThis position is contingent upon contract award.\n  \n  \nWhile preference will be given to candidates in the Washington, DC metropolitan area, we welcome qualified candidates from other locations who are able to travel to Washington, DC as needed to support program and business needs.\n  \n  \n**Essential Duties and Responsibilities:**  \n\n* Oversee the day-to-day functions of the Quality Assurance (QA) department.\n* Manage an effective quality assurance program that monitors and resolves issues before they become problems.\n* Supervise the development and regular update of policies and procedures.\n* Evaluate the need for and ensure the provision of necessary training for project personnel, providing up-to-date information on relevant programs, community resources, and options for consumers.\n* Arrange staff training on a regular and ongoing basis. Ensure project training program meets all corporate requirements.\n* Provide project leadership with updates on all issues regarding quality, operations, training, and policy and procedures.\n* Provide leadership to all staff in the areas of quality improvement as it relates to process improvement, customer service and conflict resolution.\n* Prepare reports and briefings for project leadership and review monthly and quarterly project status reports provided to the Department.\n\nMinimum Requirements\n  \n\n* Bachelor's degree in relevant field of study and 5+ years of relevant professional experience required, or equivalent combination of education and experience.\n\nEEO Statement\n  \nMaximus is an equal opportunity employer. We evaluate qualified applicants without regard to race, color, religion, sex, age, national origin, disability, veteran status, genetic information and other legally protected characteristics.\n  \n  \nPay Transparency\n  \nMaximus compensation is based on various factors including but not limited to job location, a candidate's education, training, experience, expected quality and quantity of work, required travel (if any), external market and internal value analysis including seniority and merit systems, as well as internal pay alignment. Annual salary is just one component of Maximus's total compensation package. Other rewards may include short- and long-term incentives as well as program-specific awards. Additionally, Maximus provides a variety of benefits to employees, including health insurance coverage, life and disability insurance, a retirement savings plan, paid holidays and paid time off. Compensation ranges may differ based on contract value but will be commensurate with job duties and relevant work experience. An applicant's salary history will not be used in determining compensation. Maximus will comply with regulatory minimum wage rates and exempt salary thresholds in all instances.\n  \n  \nAccommodations\n  \nMaximus provides reasonable accommodations to individuals requiring assistance during any phase of the employment process due to a disability, medical condition, or physical or mental impairment. If you require assistance at any stage of the employment process\u2014including accessing job postings, completing assessments, or participating in interviews,\u2014please contact People Operations at applicantaccom@maximus.com.",
-      "salary": "\ud83d\udcb0 75000.0\u201395000.0 USD/yearly",
-      "match_score": 77,
-      "matched_terms": [
-        "customer service",
-        "remote",
-        "operations",
-        "QA",
-        "pay \u2265 $16/hr"
-      ],
-      "queued_at": null
-    },
-    "3fab0b9c7f6636147629": {
-      "id": "3fab0b9c7f6636147629",
-      "title": "Pharmacy Technician / Pharm Tech Apprenticeship",
-      "company": "Walgreens",
-      "location": "Philadelphia, PA, USA",
-      "category": "Americans in Phuket",
-      "site": "indeed",
-      "job_url": "https://www.indeed.com/viewjob?jk=e268bfaf1b055e3a",
-      "job_url_direct": "https://jobs.walgreens.com/en/job/philadelphia/pharmacy-technician-pharm-tech-apprenticeship/1242/104897066304",
-      "description": "Our pharmacy technician positions have undergone an exciting transformation, moving from a transaction-based environment to a much more patient-centric one. As a Walgreens Pharmacy Technician or Pharmacy Technician Apprentice, you'll be front and center \u2013 interacting with our customers and developing strong patient relationships. Pharmacy is the core of our business, and our pharmacy technicians enjoy all the tools and support \u2013 including the latest technology \u2013 to grow their careers and reach their goals.\n  \n  \nWalgreens is proud to invest & champion an \u201cearn while you learn\u201d Pharmacy Technician Training Program recognized by ASHP & Department of Labor. This apprenticeship program gives you an entry point to a career in health care by guiding you in taking steps towards becoming a Pharmacy Technician Certification Board (PTCB) Certified Pharmacy Technician and helping you maintain the high level of skill required in the pharmacy care industry. Arming you with a nationally recognized, portable credential that will help you advance your career.\n  \n  \nWhether you are new to working in pharmacies or are an experienced Pharmacy Technician Apply Now! Walgreens will train you to use your skills and talents to serve and care for our patients and customers. The courses, learning activities, and resources provided to you in our pharmacy technician training program are designed to give you foundational and advanced knowledge, skills, and on-the-job experiences you need to prepare to become a certified pharmacy technician.\n  \n\n* In accordance with state and federal regulations, assists the pharmacist, under direct supervision, in the practice of pharmacy. Assists the pharmacist in the performance of other Pharmacy Department duties in accordance with Company policies and procedures.\n* Responsible for using pharmacy systems to obtain patient and drug information and process prescriptions. If PTCB certified, assists with and coaches pharmacy technicians in the operation of pharmacy systems and cashiers in the operation of the pharmacy cash registers.\n* Models and delivers a distinctive and delightful customer experience.\n\n**Customer Experience**\n\n* Engages customers and patients by greeting them and offering assistance with products and services. Resolves customer issues and answers questions to ensure a positive customer experience.\n* Models and shares customer service best practices with all team members to deliver a distinctive and delightful customer experience, including interpersonal habits (e.g., greeting, eye contact, courtesy, etc.) and Walgreens service traits (e.g., offering help proactively, identifying needs, servicing until satisfied, etc.).\n* Develops strong relationships with most valuable customers.\n\n  \n**Operations**\n\n* Under the supervision by the pharmacist, assist in the practice of pharmacy, in accordance with state, federal, and company policy. Reviews and complies with the Walgreen Co. Pharmacy Code of Conduct.\n* Performs duties as assigned by Pharmacy Manager, Staff Pharmacist and Store Manager including utilizing pharmacy systems to enter patient and drug information, ensuring information is entered correctly, filling prescriptions by retrieving, counting and pouring pharmaceutical drugs, verifying medicine is correct, and checking for possible interactions. Assists pharmacists in scheduling and maintaining work flow.\n* Reports, immediately, prescription errors to pharmacist on duty and adheres to Company policies and procedures in relation to pharmacy errors and the Quality Improvement Program.\n* Strictly adheres to the Walgreen Co. policy regarding Good Faith Dispensing during all applicable prescription dispensing activities.\n* Responsible and accountable for registering all related sales on assigned cash register, collects and handles cash as required. Takes customer to OTC aisle when possible, to assist in locating products.\n* Handles telephone calls that do not require personal attention of the pharmacist, including those to physicians.\n* Processes (corrects and resubmits) manual claims for third party program prescription services in a timely and efficient manner, and performs other clerical duties, as assigned by the Pharmacy Manager.\n* Assists and supports Pharmacy Department on inventory management activities, such as, ordering, unpacking, checking and storing shipment of pharmaceuticals. Maintains knowledge of Company asset protection techniques, and files claims for warehouse overages (merchandise received, but not billed), shortages (merchandise billed, but not received), order errors or damaged goods involving Rx drugs.\n* May assist pharmacist in administering clinical services including the collection and proper labeling of blood/urine samples from patients and other clinical services as required; assists pharmacy staff in coordination of clinical services, Walgreens healthcare clinics and external providers.\n* Assists Pharmacy Manager and Staff Pharmacist in developing and maintaining good relationships with the local medical community, including physicians, nurses, and other health care providers, by medical provider detailing and outreach to health groups, retirement homes, nursing homes, and other forums for enhancing growth opportunities.\n* Assists with exterior and interior maintenance by ensuring the Pharmacy Department is stocked with adequate supplies, clean, neat and orderly in condition and appearance.\n* Complies with all company policies and procedures; maintains respectful relationships with coworkers.\n* Completes special assignments and other tasks as assigned.\n\n  \n**Training & Personal Development**\n\n* Earns and maintains PTCB certification through the designated PTCB training program and/or state required certification/registration. Otherwise, earns PTCB certification as condition of promotion to senior technician.\n* Attends training requested by Manager and acquires continuing education credits. Maintains knowledge and skill in healthcare and pharmacy, including latest news and developments.\n  \n\n  \n  \n**Basic Qualifications**\n  \n\n* Must be fluent in reading, writing, and speaking English. (Except in Puerto Rico)\n* Requires willingness to work flexible schedule, including evening and weekend hours.\n  \n\n  \n  \n**Preferred Qualifications**\n  \n\n* Prefer six months of experience in a retail environment.\n* Prefer to have prior work experience with Walgreens.\n* Prefer good math skills so they can fill prescriptions accurately, including counting, measuring and weighing medications.\n* Prefer good computer skills.\n* Prefer the knowledge of store inventory control.\n* Prefer PTCB certification.\n\nWe will consider employment of qualified applicants with arrest and conviction records.\n  \n  \nAn Equal Opportunity Employer, including disability/veterans.\n  \n  \nThe actual compensation that you will be offered will depend on a variety of factors including geography, skills and abilities, education, experience and other relevant factors. This role will remain open until filled. To review benefits, please click here jobs.walgreens.com/benefits. If you are applying on a job board or unable to click on the link, please copy and paste this URL into your browser jobs.walgreens.com/benefits  \n  \n  \n  \n**Salary Range:** $17 - $23.25 / Hourly\n\n  \n\n**Benefits**\n------------\n\n* ### **Health, dental and vision\\***\n* ### **Prescription coverage**\n* ### **Retirement Savings Plan (401(k))**\n* ### **Employee discount**\n* ### **Work & life resources**\n* ### **Career development programs**\n\n* with a 30-hour work week",
-      "salary": "\ud83d\udcb0 17.0\u201323.25 USD/hourly",
-      "match_score": 77,
-      "matched_terms": [
-        "customer service",
-        "scheduling",
-        "operations",
-        "pay \u2265 $16/hr"
-      ],
-      "queued_at": null
-    },
-    "f9e3bac0fe5db03a094c": {
-      "id": "f9e3bac0fe5db03a094c",
-      "title": "Human Resources Director | Head Office",
-      "company": "Boosta",
-      "location": "Remote, USA",
-      "category": "Americans in Phuket",
-      "site": "indeed",
-      "job_url": "https://www.indeed.com/viewjob?jk=b9d7aa8ecfa62998",
-      "job_url_direct": "https://job-boards.eu.greenhouse.io/boosta/jobs/5042660101",
-      "description": "Hi!\n\nWe are **Boosta, a holding tech company** that creates, develops, and invests in digital businesses with global potential. Today, we collaborate with over 800 specialists from different parts of the world, and millions of users use our products and services.\n\nWe are looking for an **HRD**: a systems builder who can turn HR into a structured, measurable function, with services adapted to the maturity of each Business Unit, so that Boosta and its BUs can scale and achieve business goals through people. Someone who thinks strategically and delivers practically.\n\n**What you will do:**\n\n* Operationalize and scale the People operating model (structure, roles, service model, processes and governance) so it works effectively across the holding as it grows.\n* Ensure efficient, high-quality People service delivery that meets evolving business needs.\n* Make People measurable: run and develop a metrics framework and dashboard that enable data-driven decisions.\n* Run talent management: attract and retain top talent; reduce dependency on critical people and knowledge keepers through succession planning and knowledge continuity; develop managers and leaders.\n* Partner with leaders across the holding to identify and address business-critical People challenges and drive strategic initiatives aligned with business priorities.\n* Own People risk management, ensuring alignment with the company\u2019s overall risk management framework.\n* Ensure the desired culture and Code of Conduct are embedded in key People processes and consistently reinforced.\n* Own HR systems: ensure alignment with business needs and company standards, effectiveness, adoption and continuous improvement.\n* Lead and develop the People team: build a strong, stable team with clear goals aligned to business objectives.\n\n**What we expect from you:**\n\n* 10+ years in HR, including 5+ years as Head of People / HRD / CPO / CHRO in rapid-scaling, high-performance environments.\n* Experience building or rebuilding the People function in a multi-business structure (holding, group of companies, tech group) with businesses at different maturity levels.\n* Experience implementing and scaling HR operating models.\n* Strong people analytics & data-driven decision frameworks.\n* Strong people leadership skills: able to develop experienced professionals, delegate effectively, and build autonomous, accountable teams.\n* Strong Change management skills.\n* Practical experience using automation and AI to improve HR processes and efficiency.\n* Proven ability to partner with senior business leaders, challenge perspectives constructively, and influence strategic decisions.\n* Strong business acumen: links People decisions to business results and cost.\n* English proficiency: Upper-Intermediate or higher, both spoken and written.\n\n**Nice to have:**\n\n* Experience leading large-scale organizational change.\n* Strong negotiation and conflict management skills.\n* Experience in service-based companies (outsourcing / outstaffing / professional services).\n* Experience building Employee Experience as a measurable system.\n* Operations background.\n\n**Personal qualities:**\n\n* Strategic thinker with a strong execution drive: keeps the helicopter view while ensuring results without micromanagement.\n* Strong ownership and accountability: takes responsibility for outcomes, acts proactively, and delivers on commitments.\n* Critical and solution-oriented thinker: challenges assumptions, identifies root causes, and focuses on practical solutions and measurable impact.\n* Strong prioritization skills: focuses on what matters most, sets boundaries, and aligns stakeholders around priorities.\n* Resilient and comfortable working in complex, fast-changing environments.\n* Strong communicator and cross-functional leader: communicates clearly and persuasively, able to align stakeholders, influence experienced professionals, and drive results without relying on formal authority.\n* Business-oriented and service-minded: understands business needs, creates value for internal customers.\n* Data-driven: makes decisions based on facts and analysis.\n* High standards and growth mindset: strives for excellence, welcomes feedback, and continuously improves.\n\n**Your journey with us:**\n\n* Step 1: Pre-screen with Recruiter.\n* Step 2: Interview with Hiring Manager.\n* Step 3: Competency Interview.\n* Step 4: Peer Interview.\n* Step 5: Final Interview.\n* Step 6: Reference check and Job Offer.\n\n**What we offer:**\n\n* 28 business days of paid off.\n* Flexible hours and the possibility to work remotely.\n* Medical insurance and mental health care.\n* Compensation for courses, trainings.\n* English classes and speaking clubs.\n* Internal library, educational events.\n* Outstanding corporate parties, teambuildings.",
-      "salary": "",
-      "match_score": 77,
-      "matched_terms": [
-        "specialist",
-        "recruiter",
-        "staffing",
-        "remote",
-        "operations"
-      ],
-      "queued_at": null
-    },
-    "5cb77365262dc8622e9d": {
-      "id": "5cb77365262dc8622e9d",
-      "title": "QA Test Manager with Healthcare Domain Experience - Remote",
-      "company": "RV Soft",
-      "location": "Remote, USA",
-      "category": "Junior QA",
-      "site": "indeed",
-      "job_url": "https://www.indeed.com/viewjob?jk=c92f570c48b9c261",
-      "job_url_direct": "",
-      "description": "**Job Summary**\n\nLead software quality assurance for healthcare technology, guiding test strategy across web and mobile applications, APIs, and data systems. You\u2019ll partner with product, engineering, and business teams to turn requirements into clear test plans, manage execution, and support reliable releases in remote, Agile or Waterfall environments.\n\n**Duties**\n\n* Own QA test planning, test case design, test execution, and release management across the software development life cycle (SDLC).\n* Coordinate functional, system, integration, user acceptance, mobile, performance, load, and A/B testing; oversee automation and defect tracking.\n* Guide root cause analysis, debugging, software troubleshooting, and quality reporting. Your impact: Clear, timely testing helps healthcare teams and users rely on accurate, dependable software.\n* Collaborate on requirements gathering, business analysis, DevOps, continuous integration and continuous delivery (CI/CD), and quality improvements.\n* Lead QA/QC activities and provide technical support while coordinating test coverage across teams and platforms.\n\n**Skills**\n\n* Essential: Quality assurance experience within information technology (IT), software testing, QA test planning and execution, test case design, automation, data analysis, and strong analysis skills.\n* Essential: Experience with Agile software development, Scrum, business requirements, defect tracking tools, version control, and continuous integration.\n* Preferred: TestNG, Selenium, JUnit, Cucumber, HP ALM, Jira, TFS, SVN, Git, GitHub, GitLab, Jenkins, Maven, Ant, LoadRunner, and Visual Studio.\n* Preferred: Java, JavaScript, Python, C#,.NET, C/C++, PHP, Node.js, HTML, CSS, JSP, Bash, SQL, MySQL, Microsoft SQL Server, Oracle, DB2, MongoDB, PL/SQL, and JDBC.\n* Preferred: RESTful APIs, SOAP, JSON, XML, web services, service-oriented architecture, MVC, Android, iOS, Windows, Linux, AWS, Azure, operating systems, and computer networking.\n\nPay: $40.00 - $43.00 per hour\n\nExpected hours: 40.0 per week\n\nApplication Question(s):\n\n* What is your work Authorization?\n\nExperience:\n\n* Test management tools: 10 years (Required)\n* Healthcare Domain: 8 years (Required)\n* QA Testing Healthcare: 10 years (Required)\n\nWork Location: Remote",
-      "salary": "\ud83d\udcb0 40.0\u201343.0 USD/hourly",
-      "match_score": 75,
-      "matched_terms": [
-        "troubleshooting",
-        "remote",
-        "QA",
-        "pay \u2265 $16/hr"
-      ],
-      "queued_at": null
-    },
-    "b9a9f36e21271f4a9d91": {
-      "id": "b9a9f36e21271f4a9d91",
-      "title": "Ops Supervisor - Hub",
-      "company": "FedEx",
-      "location": "Fairless Hills, PA, USA",
-      "category": "Americans in Phuket",
-      "site": "indeed",
-      "job_url": "https://www.indeed.com/viewjob?jk=50324dac414d6b3f",
-      "job_url_direct": "https://careers.fedex.com/ops-supervisor-hub/job/P25-399798-1?utm_domicile=unspecified&utm_persona=unspecified&utm_trackedsource=srm_indeed_org&utm_subco=FEC",
-      "description": "This is a frontline supervisor position that supports the FedEx Safety Above All Culture and manages specific day-to-day operations and an assigned staff. Responsible for ensuring safe and efficient package sortation through the management of Package Handlers. The Operations Supervisor may also manage administrative employees and functions and ensures administrative processes are compliant with FedEx policies and procedures and governmental regulations.\n\n**ESSENTIAL FUNCTIONS**\n\n* Serves as a champion for FedEx's Safety Above All Culture and supports all related initiatives\n* Management responsibilities include, but are not limited to: hiring, terminations, coaching, training, recognition and rewards, performance evaluation and management, discipline, addressing employee concerns and staff productivity\n* Plans, organizes, staffs, directs and controls specific day-to-day operations\n* Responsible for assigning and managing employees to ensure the safe and efficient sortation of packages through the facility, minimizing operational cost and maximizing operational quality, including the movement, tracking and administration of trailers (in conjunction with the linehaul department as applicable)\n* Analyzes operational performance through direct observation, interpretation of reports and collaboration with others. Determines opportunities for improvement of key metrics and executes action plans to achieve results\n* Leads daily employee and/or planning meetings to ensure workforce communication and understanding of operational updates and daily goals; Includes communication and public speaking to small and large audiences on a regular basis\n* Participates in the development of and responsible for administering company employee relations strategies, including maintaining the confidentiality of such material and matters\n* Participates in the development of and responsible for administering company safety strategies and programs\n* Investigates, resolves and/or escalates customer service issues, as appropriate\n* Responsible for training new employees regarding job duties and performance expectations and ensuring compliance with FXG policies, procedures and other training requirements, including but not limited to training related to quality assurance, SWAK, hazardous materials, Video Event Data Recorder (VEDR) coaching, and dock safety\n* Mentors and develops critical skill sets for new and/or less-experienced Operations Supervisors\n* Adapts quickly to change to meet dynamic business needs; Displays flexibility and appropriate sense of urgency, while leading and engaging employees in a positive and professional manner\n* Performs other duties as assigned\n\n**Minimum Education**\n\nHigh school diploma or GED required; Bachelor\u2019s degree preferred.\n\n**Minimum Experience**\n\n* Six (6) months experience required in the following areas: package handler at FedEx, fast-paced environment (retail, hospitality, fulfillment center, warehouse, dock, or stock room/stock functions), military experience with honorable discharge or supervisory experience.\n* In lieu of experience, certification program or Associate's Degree in related area or 2+ years of college courses towards a degree\n* Bachelor's Degree (preferred).\n\nKnowledge Skills and Abilities\n\n* Ability to inspire a shared vision and empower and motivate a team\n* Demonstrated ability to build professional rapport, effectively lead a team and positively influence diverse groups\n* Proven ability to apply sound business judgment to establish and accomplish goals\n* Verbal and written communication skills necessary to communicate with various audience levels and group sizes\n* Ability to effectively provide employees instruction on process and practice\n* Ability to read, interpret and draw conclusions from numerical data and written information\n* Software skills, including use of Microsoft Office software and web-based applications\n* Ability to maintain a working knowledge of relevant technology-based projects, including various devices and computer- based applications\n* Ability to mentor, coach and act as a knowledge resource to other employees.\n\n**Job Conditions**\n\n* May need to lift and carry up to 50 pounds\n* May work in hot or cold temperatures\n* May work in an environment with loud noise and fumes\nMinimal travel required  \n\n  \n\n**Preferred Qualifications:**\n\n**Pay Transparency:**\n\n**Pay:**\n\n**Additional Details:** Day-Twi. Start time 11am.\n\n**For details on our comprehensive benefits, click** **here****.**\n\nFederal Express Corporation is an Equal Opportunity Employer including, Vets/Disability.\n\nReasonable accommodations are available for qualified individuals with disabilities throughout the application process. Applicants who require reasonable accommodations in the application or hiring process should contact recruitmentsupport@fedex.com.\n\nApplicants have rights under Federal Employment Laws:\n\n* Know Your Rights\n* Pay Transparency\n* Family and Medical Leave Act (FMLA)\n* Employee Polygraph Protection Act\n\nE-Verify Program Participant: Federal Express Corporation participates in the Department of Homeland Security U.S. Citizenship and Immigration Services\u2019 E-Verify program (For U.S. applicants and employees only). Please click below to learn more about the E-Verify program:\n\n* E-Verify Notice (bilingual)\n* Right to Work Notice (English) / (Spanish)",
-      "salary": "",
-      "match_score": 74,
-      "matched_terms": [
-        "customer service",
-        "associate",
-        "administrative",
-        "operations"
-      ],
-      "queued_at": null
-    },
-    "0fdbe8b93e4e983841d7": {
-      "id": "0fdbe8b93e4e983841d7",
-      "title": "Phlebotomist I",
-      "company": "Children's Hospital of Philadelphia",
-      "location": "Philadelphia, PA, USA",
-      "category": "Americans in Phuket",
-      "site": "indeed",
-      "job_url": "https://www.indeed.com/viewjob?jk=8fbdd0b706ac282c",
-      "job_url_direct": "https://careers.chop.edu/us/en/job/CHOPUS1029696EXTERNALENUS/Phlebotomist-I?utm_source=indeed&utm_medium=phenom-feeds",
-      "description": "SHIFT:\n\nRotating (United States of America)\n\n**Seeking Breakthrough Makers**  \n  \nChildren\u2019s Hospital of Philadelphia (CHOP) offers countless ways to change lives. Our diverse community of more than 20,000 Breakthrough Makers will inspire you to pursue passions, develop expertise, and drive innovation.\n  \n  \nAt CHOP, your experience is valued; your voice is heard; and your contributions make a difference for patients and families. Join us as we build on our promise to advance pediatric care\u2014and your career.  \n  \n  \n  \n  \nCHOP does not discriminate on the basis of race, color, sex, national origin, religion, or any other legally protected categories in any employment, training, or vendor decisions or programs. CHOP recognizes the critical importance of a workforce rich in varied backgrounds and experiences and engages in ongoing efforts to achieve that through equally varied and non-discriminatory means.  \n  \n**A Brief Overview**  \nUnder the supervision of the Manager/Supervisor performs phlebotomy. The phlebotomist I must exhibit the ability to work independently in all inpatient units (if applicable) and outpatient/ambulatory settings, demonstrating the nuanced knowledge required to successfully serve patients in these settings.\n\n**Schedule**:\n\n* Monday, Tuesday, Thursday, and Friday: 9am-5:30pm\n* Wednesday: 12pm-8:30pm\n* 2 Saturdays a month: 9am-3pm\n\n**What you will do**\n\n* Performs venipuncture and capillary phlebotomy following established procedures, including:\n* Identifying patient correctly 100% of time\n* Rendering age appropriate care\n* Following all safety and infection control rules\n* Enters or releases all applicable information orders in the appropriate computer system, verifying that all tests are ordered accurately and completely using established procedures; makes inquiries when needed.\n    \n  Ensures that all orders are accounted for before finishing patient, including draws on the daily Pick up lists.\n* Must understand and demonstrate competency of the computer hardware and software unique to each area\n* Must understand and be capable of implementing the downtime procedure in both inpatient (if applicable) and outpatient/ambulatory settings\n* Must understand and demonstrate competency of laboratory equipment and maintenance procedures (such as centrifuge, printers, etc)\n* Uses problem-solving to address any and all problems that arise and follow through with appropriate action. Responds to work demands with very little or no errors and is able to perform the essential duties assigned independently\n* Interacts professionally and cordially with coworkers and colleagues.\n* Follows all inventory control policies and keeps the laboratory clean, well-stocked, and generally in good appearance.\n* Assists in receiving and rotating supplies, taking ownership of resolving all discrepancies.\n* Must be flexible in scheduling (including rotating on-call, weekends, and holidays) and cooperative in performing all assigned duties, which includes but not limited to additional pickup runs, performing OGTT, completing all paperwork and equipment maintenance.\n* Performs other duties as assigned or requested\n\n**Education Qualifications**\n\n* High School Diploma / GED Required\n* Technical Diploma Phlebotomy or Medical Assistant Training Program Preferred\n\n**Experience Qualifications**\n\n* At least one (1) year phlebotomy experience Preferred\n* Pediatric phlebotomy experience Preferred\n\n**Skills and Abilities**\n\n* Knowledge: English language, customer service, public safety and security (Required proficiency)\n* Technology skills: electronic mail, Microsoft Office applications, typing, internet software, Microsoft  \n  Windows  \n  (Required proficiency)\n* Other skills: active listening, reading comprehension, critical thinking, speaking, complex problem  \n  solving, monitoring, time management, writing, active learning, coordination, judgment and decision  \n  making, service orientation, social perceptiveness (Required proficiency)\n* Abilities: oral expression, near vision, manual dexterity, perceptual speed, information ordering,  \n  problem sensitivity, oral comprehension, finger dexterity, written comprehension, arm-hand  \n  steadiness, deductive reasoning, selective attention, speech clarity, speech recognition, visual color  \n  discrimination, writing expression, number facility  \n  (Required proficiency)\n\n**To carry out its mission, CHOP is committed to supporting the health of our patients, families, workforce, and global community. As a condition of employment, CHOP employees who work in patient care buildings or who have patient facing responsibilities must receive an annual influenza vaccine.** **Learn more.**  \n  \n**EEO / VEVRAA Federal Contractor** **|** **Tobacco Statement**\n\n**SALARY RANGE:**\n\n$21.05 - $26.35 Hourly\n\nSalary ranges are shown for full-time jobs. If you're working part-time, your pay will be adjusted accordingly.\n\n-\n\nAt CHOP, we are committed to fair and transparent pay practices. Factors such as skills and experience could result in an offer above the salary range noted in this job posting. Click here for more information regarding CHOP's Compensation and Benefits.",
-      "salary": "\ud83d\udcb0 21.05\u201326.35 USD/hourly",
-      "match_score": 74,
-      "matched_terms": [
-        "customer service",
-        "scheduling",
-        "pay \u2265 $16/hr"
-      ],
-      "queued_at": null
-    },
-    "9a704bda959b6de4cb9f": {
-      "id": "9a704bda959b6de4cb9f",
-      "title": "Software Tester",
-      "company": "Trinzic",
-      "location": "Lexington Park, MD, USA",
-      "category": "Junior QA",
-      "site": "indeed",
-      "job_url": "https://www.indeed.com/viewjob?jk=eb441057df8d4def",
-      "job_url_direct": "https://careers.trinzic.com/us/en/job/R3002395",
-      "description": "Category Engineering, Technology, & Science Job Type Full time Job Id R3002395 Posted Date 12/21/2026\n\nJob available in 2 locations\n\n* Lexington Park, Maryland\n* Houston, Texas\n\n  \n\nJOB DESCRIPTION\n\n**Title:**\n\nSoftware Tester  \n  \n\nAt KBR, we deliver science, technology and engineering solutions to governments and companies around the world. KBR employs approximately 37,000 people worldwide with customers in more than 85 countries and operations in over 28 countries. KBR is proud to work with its customers across the globe to provide technology, value-added services, and long-term operations and maintenance services to ensure consistent delivery with predictable results.\n\n  \n  \n\nTrinzic is the future independent company to be created through the planned spin-off of KBR's Mission Technology Solutions business, expected in January 2027. Our people work at the frontier of what is possible, delivering solutions in challenging environments and advancing some of the world's highest-priority national security and space missions.\n\n  \n  \n\nBacked by decades of mission success, deep expertise, and trusted partnerships, Trinzic will launch as a global organization with more than 18,000 employees supporting customers around the world. Join us at a defining moment and help shape the future of a company built to tackle complex challenges and make a meaningful impact.\n\n  \n  \n\n*Candidates who join KBR's Mission Technology Solutions business before the spin-off will transition to Trinzic when the separation is complete and will not need to reapply for employment.*\n\n  \n\n***Belong. Connect. Grow. with KBR!***\n\n  \n  \n\nKBR\u2019s Mission Technology Solutions is seeking a Software Testerto join the team software development services to the team\u2019s Navy and F-35 Joint Program Office (JPO) customers. This software tester will work alongside our team and customers in an Agile environment to build and support a suite of web-based document management and workflow systems.\n\n  \n\n**Key Responsibilities:**\n\n* Design, develop, and execute test plans and procedures to ensure the high availability and performance of an Agile software development project\n* Work with the technical leads to coordinate and prioritize tasks via backlogs for planning sprints and schedules\n* Work with the team to ensure builds and baselines accurately reflect versions of software related to test phases\n* Ensure all testing documentation is produced and configuration controlled\n* Evaluate Commercial Off-the-Shelf/Government Off-the-Shelf (COTS/GOTS) solutions for alternative methods of testing\n  \n\n**Compensation:**\n\n$85,000 - $105,000 USD annually\n\n  \n  \n\nThe offered rate will be based on the selected candidate\u2019s knowledge, skills, abilities and/or experience and in consideration of internal parity.\n\n  \n\n**Work Environment:**\n\n* Location:Remote\n* Travel Requirements: Minimal\n* Working Hours: Standard, 40 hours per week (Full-time)\n  \n\n**Basic Qualifications:**\n\n* Must be a US Citizen\n* Possess an active Security Clearance (Secret)\n* Associate of Arts (AA) or Associate of Science (AS) degree from an accredited college or university\n* 2+ years of software test execution in one or more of the following areas: system-level testing, system integration testing, user-acceptance testing, load testing, and automated test scripting/execution\n* Experience working in an Agile environment\n* Experience with Azure DevOps Server\n  \n\n  \n\n**Preferred Qualifications:**\n\n* Experience using Selenium or Playwright\n* Bachelor of Science (BS) in Computer Science with at least 5 years as a software tester\n* Test planning experience\n* Software experience with NAVAIR software projects\n* Working experience with NAVAIR Workflow Management System tools\n  \n\n**Ready to Make a Difference?**\n\nIf you\u2019re excited about making a significant impact and working on projects that matter, we encourage you to apply and join our team at KBR. Let's shape the future together.\n\n  \n  \n\n**KBR Benefits**\n\n  \n  \n\nKBR offers a selection of competitive lifestyle benefits which could include 401K plan with company match, medical, dental, vision, life insurance, AD&D, flexible spending account, disability, paid time off, or flexible work schedule. We support career advancement through professional training and development.\n\n  \n  \n  \n\nBelong, Connect and Grow at KBR\n  \n  \nAt KBR, we are passionate about our people and our Zero Harm culture. These inform all that we do and are at the heart of our commitment to, and ongoing journey toward being a People First company. That commitment is central to our team of team\u2019s philosophy and fosters an environment where everyone can Belong, Connect and Grow. We Deliver \u2013 Together.\n\n  \n  \n\nKBR is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, disability, sex, sexual orientation, gender identity or expression, age, national origin, veteran status, genetic information, union status and/or beliefs, or any other characteristic protected by federal, state, or local law.",
-      "salary": "\ud83d\udcb0 85000.0\u2013105000.0 USD/yearly",
-      "match_score": 73,
-      "matched_terms": [
-        "associate",
-        "documentation",
-        "remote",
-        "operations",
-        "pay \u2265 $16/hr"
-      ],
-      "queued_at": null
-    },
-    "71ef61b4f22598452b7a": {
-      "id": "71ef61b4f22598452b7a",
-      "title": "Certified Senior Pharmacy Technician",
-      "company": "Walgreens",
-      "location": "East Windsor, NJ, USA",
-      "category": "Americans in Phuket",
-      "site": "indeed",
-      "job_url": "https://www.indeed.com/viewjob?jk=5512c5363e90e590",
-      "job_url_direct": "https://jobs.walgreens.com/en/job/east-windsor-township/certified-senior-pharmacy-technician/1242/104910292416",
-      "description": "Customer Experience\n  \n  \nEngages customers and patients by greeting them and offering assistance with products and services. Resolves customer issues and answers questions to ensure a positive customer experience.\n  \nModels and shares customer service best practices with all team members to deliver a distinctive and delightful customer experience, including interpersonal habits (e.g., greeting, eye contact, courtesy, etc.) and Walgreens service traits (e.g., offering help proactively, identifying needs, servicing until satisfied, etc.).\n  \nDevelops strong relationships with most valuable customers.\n  \n  \nOperations\n  \n  \nUnder the supervision by the pharmacist, assist in the practice of pharmacy, in accordance with state, federal, and company policy. Reviews and complies with the Walgreen Co. Pharmacy Code of Conduct.\n  \nPerforms duties as assigned by Pharmacy Manager, Staff Pharmacist and Store Manager including utilizing pharmacy systems to enter patient and drug information, ensuring information is entered correctly, filling prescriptions by retrieving, counting and pouring pharmaceutical drugs, verifying medicine is correct, and checking for possible interactions. Assists pharmacists in scheduling and maintaining work flow.\n  \nReports, immediately, prescription errors to pharmacist on duty and adheres to Company policies and procedures in relation to pharmacy errors and the Quality Improvement Program.\n  \nStrictly adheres to the Walgreen Co. policy regarding Good Faith Dispensing during all applicable prescription dispensing activities.\n  \nResponsible and accountable for registering all related sales on assigned cash register, collects and handles cash as required. Takes customer to OTC aisle when possible to assist in locating products.\n  \nHandles telephone calls that do not require personal attention of the pharmacist, including those to physicians.\n  \nProcesses (corrects and resubmits) manual claims for third party program prescription services in a timely and efficient manner, and performs other clerical duties, as assigned by the Pharmacy Manager.\n  \nLeads Pharmacy Department inventory management activities, such as, ordering, unpacking, checking and storing shipment of pharmaceuticals. Maintains knowledge of Company asset protection techniques, and files claims for warehouse overages (merchandise received, but not billed), shortages (merchandise billed, but not received), order errors or damaged goods involving Rx drugs.\n  \nAssists and supports Pharmacy Manager and Staff Pharmacist in analyzing and seeking to improve pharmacy financial, customer service and inventory performance data; reviewing Rx KPIs with Store Manager and Healthcare Supervisor.\n  \nMay assist pharmacist in administering clinical services including the collection and proper labeling of blood/urine samples from patients and other clinical services as required; assists pharmacy staff in coordination of clinical services, Walgreens healthcare clinics and external providers.\n  \nAssists Pharmacy Manager and Staff Pharmacist in developing and maintaining good relationships with the local medical community, including physicians, nurses, and other health care providers, by medical provider detailing and outreach to health groups, retirement homes, nursing homes, and other forums for enhancing growth opportunities.\n  \nSupports execution of Pickup program.\n  \nAssists with exterior and interior maintenance by ensuring the Pharmacy Department is stocked with adequate supplies, clean, neat and orderly in condition and appearance\n  \nCoaches pharmacy technicians and cashiers in the correct use of processes and tools in order to drive efficiency within the pharmacy.\n  \nComplies with all company policies and procedures; maintains respectful relationships with coworkers.\n  \nCompletes special assignments and other tasks as assigned.\n  \n  \nTraining & Personal Development\n  \n  \nMaintains PTCB or ExCPT certification through the designated PTCB or ExCPT training program and/or state required certification/registration.\n  \nAttends training and completes PPLs requested by Manager and acquires continuing education credits. Maintains knowledge and skill in healthcare and pharmacy, including latest news and developments.\n  \n  \n**Basic Qualifications**\n  \n\n* PTCB or ExCPT certification (except in Puerto Rico).\n* One year of work experience as a pharmacy technician in a retail or hospital setting.\n* Must be fluent in reading, writing, and speaking English. (Except in Puerto Rico).\n* Requires willingness to work flexible schedule, including evening and weekend hours.\n\n* Willingness to obtain active immunization certification within 90 days of hire (except in Community Specialty Pharmacy, Health System Pharmacy locations, or in locations where this role is covered under a collective bargaining agreement)\n  \n\n  \n  \n**Preferred Qualifications**\n  \n\n* Prefer to have prior work experience with Walgreens.\n* Prefer basic math skills (counting, measuring and weighing medications).\n* Prefer basic level PC skills (for example: start up and shut down computer, use mouse to point and click, start and close programs, switch between programs, save files, print documents and/or access information online).\n* Prefer the knowledge of store inventory control\n\nWe will consider employment of qualified applicants with arrest and conviction records.\n  \n  \nThe actual compensation that you will be offered will depend on a variety of factors including geography, skills and abilities, education, experience and other relevant factors. This role will remain open until filled. To review benefits, please click here jobs.walgreens.com/benefits. If you are applying on a job board or unable to click on the link, please copy and paste this URL into your browser jobs.walgreens.com/benefits\n  \n**Salary Range:** $18 - $24.25 / Hourly\n\n  \n\n**Benefits**\n------------\n\n* ### **Health, dental and vision\\***\n* ### **Prescription coverage**\n* ### **Retirement Savings Plan (401(k))**\n* ### **Employee discount**\n* ### **Work & life resources**\n* ### **Career development programs**\n\n* with a 30-hour work week",
-      "salary": "\ud83d\udcb0 18.0\u201324.25 USD/hourly",
-      "match_score": 73,
-      "matched_terms": [
-        "customer service",
-        "scheduling",
-        "operations",
-        "pay \u2265 $16/hr"
-      ],
-      "queued_at": null
-    },
-    "edfcf2702e5c85ea698d": {
-      "id": "edfcf2702e5c85ea698d",
-      "title": "Territory Sales Manager - (Southern New Jersey + Eastern Pennsylvania + Delaware)",
-      "company": "Bedgear",
-      "location": "Remote, USA",
-      "category": "Americans in Phuket",
-      "site": "indeed",
-      "job_url": "https://www.indeed.com/viewjob?jk=78a51e6b64b72f70",
-      "job_url_direct": "https://bedgearhr.applicantstack.com/x/detail/a23jaxbezqqe/aaac",
-      "description": "Territory Sales Manager \u2013 (Southern New Jersey + Eastern Pennsylvania + Delaware)\n  \n**Reports to:** Director \u2013 Marketing & Sales\n  \n**Hours Available:** Full-time\n  \n**FLSA Class:** Exempt\n  \n**Physical Address:** Remote \u2013 (Southern NJ, Eastern PA, and DE)(Home Office Based)\n  \nThis role requires a motivated individual who is comfortable with frequent travel, spending 75% or more of their time on the road.\n  \n**Job Type:** Full-time\n  \n**Salary Range:** $70,000 - $85,000 + bonus + uncapped kicker opportunities (Actual compensation will be determined based on experience, location, and other factors permitted by law.)\n  \n  \nAbout the Opportunity\n  \nAt BEDGEAR\u00ae, we believe exceptional retail partnerships are built through education, collaboration, and a relentless focus on driving results for our customers and retail partners. We're looking for a Territory Sales Manager to oversee our Southern New Jersey, Eastern Pennsylvania, and Delaware territories, with a passion for building strong customer relationships, developing new business opportunities, and driving sales growth across the region.\n  \nThis role is ideal for someone who thrives in a fast-paced environment, enjoys developing retail partnerships, delivering impactful training, and identifying opportunities to grow market share while representing the BEDGEAR brand.\n  \nYou won't just manage an assigned territory\u2014you'll help strengthen retail partnerships, educate customers, identify new business opportunities, and increase brand awareness throughout Southern New Jersey, Eastern Pennsylvania, and Delaware.\n  \nWe're looking for someone who aligns deeply with our core values and brings the right mindset as much as the right experience.\n  \n  \nWhat You'll Do\n  \nAs our Sales \u2013 Territory Manager (Southern New Jersey, Eastern Pennsylvania, and Delaware), you'll grow sales, strengthen retail partnerships, deliver product education, and expand BEDGEAR's presence throughout the territory while partnering closely with retail partners, sales leadership, and key business stakeholders.\n  \n  \n\n* Research, network, and establish relationships with key stakeholders, including:\n* Business Owners, Presidents, and C-suite Executives\n* Regional Operations Managers\n* Learning & Development Teams\n* Merchandising and Buying Groups\n* Store Management and Retail Sales Associates\n* Maintain up-to-date knowledge of BEDGEAR products and competitive offerings.\n* Conduct sales and marketing presentations, training sessions, and seminars at retail partner locations and BEDGEAR corporate locations.\n* Provide one-on-one coaching and training for Retail Sales Associates to improve product knowledge and sales performance.\n* Serve as a liaison between BEDGEAR and retail partners to identify new business opportunities, support contract negotiations, close sales, and assist in marketing strategy development.\n* Develop and execute sales strategies to achieve assigned revenue targets.\n* Monitor competitive activity and provide recommendations to maintain a competitive advantage in the marketplace.\n* Represent BEDGEAR at trade shows, marketing events, and industry functions as needed.\n* Conduct store visits to ensure merchandising compliance, including:\n* Documenting and photographing POP displays and visual merchandising setups\n* Identifying and recommending merchandising improvements\n* Evaluating competitive floor space and providing insights to sales leadership\n* Identifying areas for additional marketing collateral placement\n* Updating SharePoint with reports following store visits\n* Maintain call reports and provide performance feedback from store visits.\n* Work remotely with a self-maintained home office when not traveling.\n\nPlease note that this job description is not intended to provide an exhaustive listing of tasks, activities, or responsibilities required of the employee in this role. Tasks, responsibilities, and duties may change without notice.\n  \n  \nWhat Makes Someone Successful Here\n  \nSuccess in this role is about more than technical knowledge\u2014it's about mindset, ownership, accountability, and how you show up for your team and the business.\n  \n  \nOur Core Values\n  \n  \n**We look for team members who are:**  \nHungry \u2013 Motivated, driven, and eager to grow.\n  \nHumble \u2013 Team-first and open to feedback.\n  \nCurious \u2013 Always learning and looking for better ways to work.\n  \nClever \u2013 Resourceful problem-solvers who think critically.\n  \nCommitted \u2013 Dependable and accountable to results.\n  \nHumanitarian \u2013 Respectful, supportive, and invested in helping others succeed.\n  \n  \nQualifications\n  \nRequired\n  \n  \n\n* Must be 18 years of age or older.\n* Must be legally authorized to work in the United States and have IDs needed to verify.\n* English literate and proficient (reading, writing, speaking, comprehension).\n* Successful completion of a criminal background check is required.\n* Must have a home office with a personal laptop for business use.\n* Must be willing to participate in a Bring Your Own Device (BYOD) cell phone program (stipend provided).\n* Must have a dependable personal vehicle with credible insurance coverage and a valid driver's license.\n* Must have a valid passport for travel outside of the territory as needed.\n* Must be able to travel at least 75% of the time.\n* Ability and willingness to work weekends and major retail holidays.\n\nPreferred\n  \n  \n\n* Bachelor's degree preferred but not required.\n* Minimum 2 years of experience in sales management, territory management, or retail account development is preferred.\n* Experience in bedding, home furnishings, or mattress categories is strongly preferred.\n\nWhy Join BEDGEAR\u00ae?\n  \nAt BEDGEAR\u00ae, you'll have the opportunity to contribute beyond a traditional sales role. You'll work alongside leaders across the business, help drive meaningful results, and play an active role in building a culture centered around engagement, accountability, innovation, and growth.\n  \nThis role offers the opportunity to own your territory, build lasting retail partnerships, educate customers on industry-leading products, and directly influence the continued growth of the BEDGEAR brand throughout Southern New Jersey, Eastern Pennsylvania, and Delaware.\n  \n  \nWe're building a team of people who want to grow personally and professionally while making a meaningful impact on the organization and each other.\n  \nBEDGEAR\u00ae is proud to be an Equal Opportunity Employer and participates in the E-Verify program.\n  \n  \nPhysical Demands\n  \n  \n**Appropriate work intensity level:**  \n\n* Sedentary\n* Light\n* Medium\n* Heavy\n* Very Heavy",
-      "salary": "\ud83d\udcb0 70000.0\u201385000.0 USD/yearly",
-      "match_score": 73,
-      "matched_terms": [
-        "associate",
-        "remote",
-        "operations",
-        "pay \u2265 $16/hr"
-      ],
-      "queued_at": null
-    },
-    "7e387f0e5195621a042f": {
-      "id": "7e387f0e5195621a042f",
-      "title": "IT Testing Engineer II (MMIS)",
-      "company": "Conduent",
-      "location": "Remote, USA",
-      "category": "Junior QA",
-      "site": "indeed",
-      "job_url": "https://www.indeed.com/viewjob?jk=00fdde5ce304c7a2",
-      "job_url_direct": "https://click.appcast.io/t/JasUJRJ5cAG-BjCKkYvn5ljZgQfuvehK7YJ8CZmacRw=",
-      "description": "Through our dedicated associates, Conduent delivers mission-critical services and solutions on behalf of Fortune 100 companies and over 500 governments - creating exceptional outcomes for our clients and the millions of people who count on them. You have an opportunity to personally thrive, make a difference and be part of a culture where individuality is noticed and valued every day.\n\n  \n  \n\n**IT Testing Engineer II (MMIS)**\n\n**About the Role**\n\nResponsible for claims testing for MMIS health care projects. Drive the test strategy and process, domain knowledge, perform analysis of business requirements, designs and develops test plans, ensures quality process, coordinates with customers on delivery and deployments. Works in team environment and provides testing guidance throughout the entire life cycle. Responsible to meet customer expectations, troubleshoot problems in the application and assisting customers in implementation decisions.\n\n**Responsibilities**\n\n  \n\n* Minimum 5+ years of Healthcare/MMIS experience with strong knowledge of **Medicaid and Medicare**.\n* Expertise in **Claims Processing & Adjudication** for **Part A, Part B, TPL, COB, and LTC**.\n* Strong understanding of **837P/837I EDI transactions** and end-to-end claims lifecycle.\n* Experience validating EDI transactions: **837, 835, 834, 270/271, and 276/277**.\n* Knowledge of claim flow: **Member, Provider, Claim Intake (Paper/EDI), Adjudication, Payment, Finance-Receipts, Accounts receivables and Reporting**.\n* Experience with claims platforms like **CMdS, GHS, Amisys, QNXT, and Facets**. (Preferably one or two with Medicaid)\n* Strong knowledge of **reference codes, benefit plans, provider/member data, and claim configuration**.\n* Hands-on experience with **SQL, backend validation, RCA, and data analysis**.\n* Experience with **API/Interface testing** using **Postman, SOAP UI**, and extract validation.\n* Strong testing skills including **E2E, Integration, Regression, and UAT Testing**.\n* Proficient in **ADO, JIRA**, test planning, RTM creation, and test reporting.\n* Ability to collaborate with **Business, Development, Architecture, SMEs, and Client teams**.\n* Excellent written and verbal communication skills with proven stakeholder management experience.\n* Ability to review requirements, create test scenarios, test data, and drive successful delivery.\n\n**Requirements**\n\n  \n\n* Strong healthcare domain experience with deep knowledge of **Medicaid and Medicare** programs.\n* Expertise in claims adjudication and processing including:\n  + Part A and Part B Claims\n  + Third Party Liability (TPL)\n  + Coordination of Benefits (COB)\n  + Long-Term Care (LTC)\n* Experience validating EDI transactions: **837, 835, 834, 270/271, and 276/277**.\n* Experience with claims platforms like **CMdS, MMIS (MITA), GHS, Amisys, QNXT, and Facets**. (Preferably one or two with Medicaid)\n* Knowledge of claims reference codes, benefits, provider and member data, and system configuration.\n* Ability to perform SQL queries and analyze backend data for validation and troubleshooting.\n\n**Flexible Working**\n\nAt Conduent, we want you to be yourself. We recognize that everyone is different and that how people want to work and deliver at their best is different for everyone too.  \nIn this role, you can expect the following working conditions:\n\nTethered work: Enjoy the convenience of working from home while living within an easy travel distance to the Conduent location where the work is being performed (distance varies based on location and job).\n\n**Working For You**\n\nPerks and rewards designed for you:\n\n  \n\n* Health and Welfare Benefits: Our health and welfare benefits can be tailored to fit you and your family's needs and start on the first day of employment.\n* Retirement Savings: We will support you as you save for your future.\n\nCareer Growth Opportunities: We help you thrive, so together, we can grow. We provide opportunities to advance your career with a vast portfolio of businesses and a global footprint.\n\n  \n\n* Paid time off: We provide attractive paid time off packages designed for you to enjoy your life away from work.\n* Great Work Environment: We are proud of our award-winning culture and the recognition we\u2019ve received for our diversity efforts.\n\n**Join Us**\n\nAt Conduent, we are one team, one mission. We understand that our success is directly related to the success of our associates. We strive to create a culture where you can:  \n  \nBring your authentic self to work  \nGrow and thrive, both personally and professionally  \nMake a difference with our clients, in our communities, and with the millions of people we support  \n  \nWhen you join Conduent, you are engaged in creating the future - both our company\u2019s and your own. With more than 60,000 associates across 24 countries, we will provide you the opportunity to grow with a team of people who will challenge and inspire you to be the best!\n\nPay Transparency Laws in some locations require disclosure of compensation and/or benefits-related information. For this position, actual salaries will vary and may be above or below the range based on various factors including but not limited to location, experience, and performance. In addition to base pay, this position, based on business need, may be eligible for a bonus or incentive. In addition, Conduent provides a variety of benefits to employees including health insurance coverage, voluntary dental and vision programs, life and disability insurance, a retirement savings plan, paid holidays, and paid time off (PTO) or vacation and/or sick time. The estimated salary range for this role is $69,300 - $90,000.\n\nConduent is an Equal Opportunity Employer and considers applicants for all positions without regard to race, color, creed, religion, ancestry, national origin, age, gender identity, gender expression, sex/gender, marital status, sexual orientation, physical or mental disability, medical condition, use of a guide dog or service animal, military/veteran status, citizenship status, basis of genetic information, or any other group protected by law.\n\nFor US applicants: People with disabilities who need a reasonable accommodation to apply for or compete for employment with Conduent may request such accommodation(s) by submitting their request through this form that must be downloaded: click here to access or download the form. Complete the form and then email it as an attachment to FTADAAA@conduent.com. You may also click here to access Conduent's ADAAA Accommodation Policy.",
-      "salary": "\ud83d\udcb0 69300.0\u201390000.0 USD/yearly",
-      "match_score": 71,
-      "matched_terms": [
-        "associate",
-        "troubleshooting",
-        "remote",
-        "pay \u2265 $16/hr"
-      ],
-      "queued_at": null
-    },
-    "d3c13d4cd9e41605c01b": {
-      "id": "d3c13d4cd9e41605c01b",
-      "title": "QA Engineer - HealthEdge (Enrollment)",
-      "company": "RELQ TECHNOLOGIES",
-      "location": "Chicago, IL, USA",
-      "category": "Junior QA",
-      "site": "indeed",
-      "job_url": "https://www.indeed.com/viewjob?jk=f6d0848e0c35d046",
-      "job_url_direct": "https://candidateportal.ceipal.com/job-details/5ok_RlVuMTQeTZBEcESZs-XNfOURI-Ua08JFUTWQuTc#.job_boards.Indeed",
-      "description": "Job Title: QA Engineer HealthEdge (Enrollment)\n\n**Location:** Remote United States  \n**Employment Type:** Contract  \n**Duration:** 6+ Months (Potential Extension)  \n**Work Arrangement:** 100% Remote\n\nJob Summary\n\nWe are seeking an experienced QA Engineer with hands-on experience in **HealthEdge / HealthRules Payer**, specifically in the Enrollment domain. The ideal candidate will have a strong understanding of healthcare payer systems, member enrollment, eligibility management, and healthcare insurance workflows.\n\nThe candidate will be responsible for testing enrollment-related functionalities, validating member data, ensuring accurate eligibility processing, and supporting the quality delivery of healthcare payer applications.\n\nKey Responsibilities\n\n* Perform functional, integration, regression, and end-to-end testing of HealthEdge applications.\n* Test enrollment-related functionalities within HealthEdge HealthRules Payer.\n* Validate member enrollment, disenrollment, and eligibility workflows.\n* Test member demographics, coverage details, plan selections, and benefit configurations.\n* Validate enrollment transactions, including new enrollments, renewals, terminations, and changes in member information.\n* Develop and execute detailed test plans, test cases, and test scenarios.\n* Validate data accuracy across enrollment systems and downstream applications.\n* Perform backend database validation using SQL queries.\n* Test integrations between enrollment systems and other healthcare payer applications.\n* Identify, document, track, and resolve defects using Jira or similar tools.\n* Collaborate with business analysts, developers, product owners, and business stakeholders.\n* Participate in requirement reviews, test planning, defect triage, and release validation.\n\nRequired Skills & Qualifications\n\n* Hands-on experience with **HealthEdge / HealthRules Payer**.\n* Strong experience in healthcare payer systems and enrollment workflows.\n* Understanding of member enrollment, eligibility, and benefits administration.\n* Experience with manual functional, integration, and regression testing.\n* Knowledge of healthcare insurance processes and payer operations.\n* Strong SQL skills for backend and database validation.\n* Experience creating test cases, test scenarios, and test execution reports.\n* Familiarity with Jira or similar defect-tracking tools.\n* Strong analytical, troubleshooting, and communication skills.\n\nPreferred Qualifications\n\n* Experience with HealthEdge HealthRules Payer implementation or upgrade projects.\n* Knowledge of healthcare EDI transactions, particularly 834 (Benefit Enrollment and Maintenance).\n* Understanding of HIPAA regulations and healthcare data privacy.\n* Experience with API testing using Postman or similar tools.\n* Knowledge of member eligibility, enrollment reconciliation, and coverage maintenance.\n* Experience working with healthcare insurance companies and payer organizations.\n* Exposure to test automation frameworks is a plus.",
-      "salary": "",
-      "match_score": 70,
-      "matched_terms": [
-        "troubleshooting",
-        "remote",
-        "operations",
-        "QA"
-      ],
-      "queued_at": null
-    },
-    "572e42609cab39fcb89d": {
-      "id": "572e42609cab39fcb89d",
-      "title": "Senior Testing Engineer - contingent on contract award",
-      "company": "mo",
-      "location": "Remote, USA",
-      "category": "Junior QA",
-      "site": "indeed",
-      "job_url": "https://www.indeed.com/viewjob?jk=d30b3330acd54007",
-      "job_url_direct": "https://jobs.lever.co/MOstudio/a35fce86-d5ff-414c-8483-f16db6d731e3?lever-source=Indeed",
-      "description": "### **Intro**\n\nAt MO, we challenge the status quo and help government leaders shape the future. We engineer scalable, human-centered solutions that help agencies deliver their mission faster and better. Our teams blend product, design, AI, data, and modern software practices to modernize legacy systems, build new digital platforms, and deliver mission-ready products that drive sustainable change.\n\nWe live by our values\u2014Integrity, Excellence, Courage and Curiosity. They guide how we build, collaborate, and lead. From cloud infrastructure and data engineering to AI integration and service design, we connect technology and experience to deliver outcomes that scale.\n\nWe\u2019re building a company where technologists, designers, and builders can serve the mission, grow their craft, and help shape the future of digital government. At MO, your work doesn\u2019t just make a difference, it advances the mission and helps build a more capable, trusted, and human government.\n\nWe believe AI is fundamentally changing how we build solutions and drive outcomes for our clients. We thoughtfully leverage AI tools to accelerate discovery, improve decision-making, reduce manual work, and produce higher-quality deliverables. We value curiosity, experimentation, and a willingness to continuously evolve how we work as AI capabilities advance.\n\n### **Overview**\n\nWe are looking for a Senior Testing Engineer to support MO\u2019s federal government customers, initially within our Department of Veterans Affairs (VA) business. In this role, you will work with cross-functional teams to ensure digital products and services meet high standards for quality, accessibility, usability, and policy compliance. You will own testing and quality assurance across complex projects, proactively identify risks and opportunities for improvement, and help teams deliver better outcomes for customers and end users.\n\nAt the Senior level, you will operate with minimal guidance, bringing strong technical expertise, sound judgment, and a proactive approach to both delivery and client relationships. You will also contribute beyond your assigned work by improving team practices, participating in company and growth initiatives, and identifying opportunities to use AI and automation to improve quality, efficiency, and scalability.\n\nIf you have experience as a Senior Testing/QA Engineer, we\u2019d love to hear from you.\n\n**This role is remote and anticipates approximately 5% travel.**\n\n  \n\n### **What You'll Do**\n\nTesting & Delivery\n\n* Own testing and quality assurance for assigned projects, developing and executing comprehensive test strategies that ensure quality, accessibility, functionality, and policy compliance\n* Design and execute functional, workflow-driven, performance, and accessibility testing across mobile products and services\n* Develop and maintain automated tests and testing workflows that improve coverage, reliability, and delivery effectiveness\n* Work with product managers, developers, designers, and stakeholders to understand requirements and acceptance criteria, identify risks, and translate them into effective testing approaches\n* Conduct testing using assistive technologies and automated tools to validate compliance with government accessibility standards\n* Verify fixes and validate functionality throughout the product lifecycle across development and production environments\n* Proactively identify quality risks, gaps, and opportunities to improve testing approaches, processes, and technical workflows\n* Integrate AI and automation into daily testing workflows to reduce manual effort, improve coverage and quality, and increase delivery effectiveness\n\nClient Impact & Collaboration\n\n* Build strong relationships with client stakeholders and serve as a trusted advisor on quality, testing, accessibility, and risk\n* Communicate testing approaches, findings, risks, and recommendations clearly to technical and non-technical audiences\n* Develop a strong understanding of client needs, objectives, constraints, and priorities and align testing strategies accordingly\n* Educate customers and delivery teams on mobile quality and accessibility best practices, including assistive technologies and testing methods\n* Identify responsible AI-enabled approaches that can improve customer value, quality, or efficiency without compromising trust or rigor\n* Partner with leadership, stakeholders, and accessibility experts to strengthen accessibility practices and advocate for inclusive, high-quality experiences\n\nTeam & Practice Impact\n\n* Establish and reinforce QA best practices, including structured test planning, defect triage, documentation, accessibility compliance, and technical workflows\n* Share testing knowledge, tools, approaches, and effective AI practices with teammates to strengthen team capability and consistency\n* Identify and help address delivery or team challenges, proactively surfacing risks and contributing to constructive solutions\n* Contribute to the evolution of MO\u2019s testing and quality practices by identifying opportunities to improve methods, tools, processes, and ways of working\n* Model supportive, inclusive, constructive, curious, and accountable behaviors across teams\n\nCompany & Growth Impact\n\n* Contribute meaningfully to company initiatives, communities of practice, and other efforts that improve how MO delivers work\n* Contribute testing and quality expertise to proposals, engagement planning, solution development, and other growth activities as appropriate\n* Identify opportunities to use testing expertise, AI, automation, or emerging technologies to create scalable capabilities, improve efficiency, or strengthen MO\u2019s offerings\n* Share insights from client work and the broader industry to help MO identify new opportunities, improve our approaches, and strengthen our value proposition\n\n### **What You'll Bring**\n\n* **5+ years of experience in software testing or quality assurance**, with significant experience testing mobile applications\n* **Experience working with the federal government**, with prior VA experience preferred\n* **Proven delivery:** track record of independently owning testing and quality assurance for complex projects and delivering high-quality results with minimal guidance\n* **Technical expertise:** strong understanding of software testing methodologies, automated testing, mobile application development, and iterative delivery practices\n* **Mobile testing:** experience with cross-platform and cross-browser testing across iOS and Android\n* **Accessibility expertise:** strong understanding of mobile accessibility standards, guidelines, and testing approaches, including use of assistive technologies such as screen readers, keyboard navigation, and speech recognition\n* **Systems thinking:** experience testing complex, rules-heavy systems while considering technical implementation, accessibility, compliance, business processes, and operational realities\n* **Client leadership:** ability to build trust with clients, communicate technical information clearly, understand stakeholder needs, and provide thoughtful recommendations\n* **Problem-solving:** ability to navigate ambiguity, identify risks proactively, make sound decisions, and adapt testing approaches as requirements and priorities evolve\n* **Consulting mindset:** ability to work collaboratively with clients and cross-functional teams while maintaining ownership of quality and testing outcomes\n* **AI & automation:** demonstrated ability to use AI and automation to improve testing workflows, reduce manual effort, increase quality, or improve delivery effectiveness\n* **Commitment to excellence:** consistently high standards for quality, accessibility, documentation, and follow-through\n* **Growth mindset:** willingness to contribute beyond assigned project work through company initiatives, knowledge sharing, practice development, and growth activities\n\n  \n\n### **Nice to Have**\n\n* Experience testing complex applications in regulated or highly controlled environments\n* Experience with React Native\n* Experience developing automated mobile testing frameworks or CI/CD testing workflows\n* Experience contributing to accessibility strategy or remediation\n* Experience using AI-enabled testing tools or developing AI-assisted testing approaches\n\n### **Perks**\n\n* A dynamic, high-trust environment with a diverse, mission-driven team\n* Competitive compensation commensurate with experience\n* Meaningful opportunities for career growth and learning\n* Comprehensive health coverage (medical, dental, and vision)\n* 401(k) with company match\n* Company-sponsored short- and long-term disability, plus life insurance\n* Company-sponsored parental leave\n\n### **Compensation**\n\n**Compensation for this role is an annualized salary range of $102,000 to $144,000 plus benefits and growth potential.**\n\nPlacement within this range will be based on the competency level of the candidate. To ensure equity and consistency across our compensation system, MO applies a structured salary framework. Offers are made within the posted range based on demonstrated competency and experience. This range is non-negotiable to maintain internal and external pay equity.\n\nNote: To ensure compliance with all state, county, and local employment and tax regulations, applicants must currently reside in one of the following states to be considered for employment with MO. Employment eligibility is also subject to applicable state labor laws and remote work registration requirements. This list will be updated periodically as our team expands hiring eligibility to additional states.\n\n**AZ; CA; CO; CT; DC; FL; GA; IL; KS; MA; MD; ME; NC; NJ; NV; NY; OR; PA; TX; VA; WA.**\n\nCandidates in the Washington, DC region are preferred.\n\n**The contract this position supports requires US Citizenship.**\n\nThis position will remain open through January 5, 2027.\n\n  \n\nIn support of the Colorado Equal Pay Transparency Act, and others like it across the country, MO's job descriptions feature the starting range we reasonably expect to pay to candidates who would join our team with little to no need for training on the responsibilities we've outlined above. Actual compensation is influenced by a wide range of factors including but not limited to skill set, level of experience, and responsibility.\n\nWe build with purpose, deliver with precision, and measure success by the impact we create \u2014 for our clients, our teams, and the mission. All MO leaders are expected to lead with humility, embody our core values in their leadership, and to hold their team accountable to the same. MO leaders are expected to ensure we are always growing by tackling hard problems, being strategic, and learning from others.\n\nIf you\u2019re excited to work with us but not sure you check every box, apply anyway! You may be just right for this role or another one.\n\nMO is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, or veteran status. We are committed to building a diverse team and fostering an inclusive, equitable environment where everyone can thrive.\n\nAll employment offers are contingent upon successful completion of any required background, reference, or security clearance checks consistent with applicable law and client contract requirements. Your job offer is contingent upon satisfactory completion of such background and/or reference check as applicable. Additionally, this position may require a government background investigation to be completed and adjudicated dependent on your role and project. This offer will be withdrawn if any of the above conditions are not satisfied.\n\nWe may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.",
-      "salary": "\ud83d\udcb0 102000.0\u2013144000.0 USD/yearly",
-      "match_score": 70,
-      "matched_terms": [
-        "documentation",
-        "remote",
-        "QA",
-        "pay \u2265 $16/hr"
-      ],
-      "queued_at": null
-    },
-    "426e08fd36adbb57aad0": {
-      "id": "426e08fd36adbb57aad0",
-      "title": "Senior Customer Service Representative",
-      "company": "Bank of America",
-      "location": "Chester, England, UK",
-      "category": "Americans in Phuket",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4505122004",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 70,
-      "matched_terms": [
-        "customer service",
-        "representative"
-      ],
-      "queued_at": null
-    },
     "7bab3e0f28d78a89271f": {
       "id": "7bab3e0f28d78a89271f",
       "title": "Danish Customer Service Representative | Greece | Remote",
@@ -5291,6 +5011,258 @@
       "matched_terms": [
         "customer support",
         "specialist"
+      ],
+      "queued_at": null
+    },
+    "ee0e9577c03fb7310cd1": {
+      "id": "ee0e9577c03fb7310cd1",
+      "title": "Customer Service Representative (Remote)",
+      "company": "Morgan Mai International",
+      "location": "Al Rayyan, Al Rayyan, Qatar",
+      "category": "Americans in Phuket",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505274362",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 82,
+      "matched_terms": [
+        "customer service",
+        "representative",
+        "remote",
+        "QA"
+      ],
+      "queued_at": null
+    },
+    "5a001ccfe37b67bc1191": {
+      "id": "5a001ccfe37b67bc1191",
+      "title": "Junior QA Engineer (Remote)",
+      "company": "RecruiterForge",
+      "location": "USA",
+      "category": "Junior QA",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505254071",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 72,
+      "matched_terms": [
+        "recruiter",
+        "remote",
+        "QA"
+      ],
+      "queued_at": null
+    },
+    "31932438c923cf8304cc": {
+      "id": "31932438c923cf8304cc",
+      "title": "Customer Service Representative - Trenton Mercer Airport",
+      "company": "National Car Rental",
+      "location": "Trenton, NJ, USA",
+      "category": "Americans in Phuket",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4481158900",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 70,
+      "matched_terms": [
+        "customer service",
+        "representative"
+      ],
+      "queued_at": null
+    },
+    "e6f2b201f887e73a9df9": {
+      "id": "e6f2b201f887e73a9df9",
+      "title": "English customer service representative",
+      "company": "Sutherland",
+      "location": "Cairo, Cairo, Egypt",
+      "category": "Americans in Phuket",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4506369583",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 70,
+      "matched_terms": [
+        "customer service",
+        "representative"
+      ],
+      "queued_at": null
+    },
+    "5f6249c1981e6b6254a7": {
+      "id": "5f6249c1981e6b6254a7",
+      "title": "Customer Service Representative - Louisville Airport",
+      "company": "National Car Rental",
+      "location": "Louisville, KY, USA",
+      "category": "Americans in Phuket",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4497332014",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 70,
+      "matched_terms": [
+        "customer service",
+        "representative"
+      ],
+      "queued_at": null
+    },
+    "b342f7c7f88b85e678a9": {
+      "id": "b342f7c7f88b85e678a9",
+      "title": "Customer Service Associate (B2 English - Grads)",
+      "company": "Sutherland",
+      "location": "Cairo, Cairo, Egypt",
+      "category": "Americans in Phuket",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505977242",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 69,
+      "matched_terms": [
+        "customer service",
+        "associate"
+      ],
+      "queued_at": null
+    },
+    "2cf9f708e36a181d1741": {
+      "id": "2cf9f708e36a181d1741",
+      "title": "EMEA Customer Care Representative",
+      "company": "Cabot Corporation",
+      "location": "Riga, Riga, Latvia",
+      "category": "Americans in Phuket",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4498511982",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 68,
+      "matched_terms": [
+        "customer care",
+        "representative"
+      ],
+      "queued_at": null
+    },
+    "6dda10f22d70c1e85714": {
+      "id": "6dda10f22d70c1e85714",
+      "title": "Customer Care Associate (F/M/D)",
+      "company": "TE Connectivity",
+      "location": "Oslo, Oslo, Norway",
+      "category": "Americans in Phuket",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4498536052",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 67,
+      "matched_terms": [
+        "customer care",
+        "associate"
+      ],
+      "queued_at": null
+    },
+    "7ab43a1bee963b4b9cda": {
+      "id": "7ab43a1bee963b4b9cda",
+      "title": "PEPI: Senior Associate, Operations & Manufacturing (OPEN TO ALL U.S. LOCATIONS)",
+      "company": "Alvarez & Marsal",
+      "location": "Philadelphia, PA, USA",
+      "category": "Americans in Phuket",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4491010612",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 64,
+      "matched_terms": [
+        "associate",
+        "operations"
+      ],
+      "queued_at": null
+    },
+    "9f62343c7bd1ce85a160": {
+      "id": "9f62343c7bd1ce85a160",
+      "title": "PEPI: Associate, Operations & Manufacturing (OPEN TO ALL U.S. LOCATIONS)",
+      "company": "Alvarez & Marsal",
+      "location": "Philadelphia, PA, USA",
+      "category": "Americans in Phuket",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4491001972",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 64,
+      "matched_terms": [
+        "associate",
+        "operations"
+      ],
+      "queued_at": null
+    },
+    "6c4be2d7eeda723e5654": {
+      "id": "6c4be2d7eeda723e5654",
+      "title": "Corporate Senior Associate - $260K-$420K - Philadelphia, Remote",
+      "company": "We Are Legal Revolution",
+      "location": "Philadelphia, PA, USA",
+      "category": "Americans in Phuket",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4504264022",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 62,
+      "matched_terms": [
+        "associate",
+        "remote"
+      ],
+      "queued_at": null
+    },
+    "f2467208371bb9faf8c4": {
+      "id": "f2467208371bb9faf8c4",
+      "title": "'Customer Service Executive",
+      "company": "Aramex",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "category": "Americans in Phuket",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4504298429",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 62,
+      "matched_terms": [
+        "customer service"
+      ],
+      "queued_at": null
+    },
+    "e3da42310a8bbdbc2d8d": {
+      "id": "e3da42310a8bbdbc2d8d",
+      "title": "Swedish - Customer Service in support of Booking.com",
+      "company": "TTEC",
+      "location": "Athens, Attiki, Greece",
+      "category": "Americans in Phuket",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4490358737",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 62,
+      "matched_terms": [
+        "customer service"
+      ],
+      "queued_at": null
+    },
+    "7d8a6bfd5328bce98eab": {
+      "id": "7d8a6bfd5328bce98eab",
+      "title": "Airline customer Service Agent | B2 English Speaker",
+      "company": "Alorica",
+      "location": "Qesm El Sheikh Zaid, Al Jizah, Egypt",
+      "category": "Americans in Phuket",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4506348937",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 62,
+      "matched_terms": [
+        "customer service"
       ],
       "queued_at": null
     }
