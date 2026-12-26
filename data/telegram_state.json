@@ -1,243 +1,8 @@
 {
   "offset": 843503515,
-  "search_cursor": 289,
+  "search_cursor": 6,
   "apply_queue": {},
   "alert_jobs": {
-    "7bab3e0f28d78a89271f": {
-      "id": "7bab3e0f28d78a89271f",
-      "title": "Danish Customer Service Representative | Greece | Remote",
-      "company": "Global Crest Solution",
-      "location": "Athens, Attiki, Greece",
-      "category": "Web3 Support",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4504484198",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 79,
-      "matched_terms": [
-        "customer service",
-        "representative",
-        "remote"
-      ],
-      "queued_at": null
-    },
-    "8ee68e18083a50faa2bd": {
-      "id": "8ee68e18083a50faa2bd",
-      "title": "FT Customer Service Representative",
-      "company": "National Fitness Partners",
-      "location": "Philadelphia, PA, USA",
-      "category": "Web3 Support",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4505125784",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 74,
-      "matched_terms": [
-        "customer service",
-        "representative"
-      ],
-      "queued_at": null
-    },
-    "8632d6c7a58e7951c683": {
-      "id": "8632d6c7a58e7951c683",
-      "title": "Danish Customer Support Advisor | Remote \u2013 Greece",
-      "company": "Global Crest Solution",
-      "location": "Athens, Attiki, Greece",
-      "category": "Web3 Support",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4504467873",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 71,
-      "matched_terms": [
-        "customer support",
-        "remote"
-      ],
-      "queued_at": null
-    },
-    "e35226a7945648140b69": {
-      "id": "e35226a7945648140b69",
-      "title": "Customer Service Representative",
-      "company": "Spectrum Quartz",
-      "location": "Cranbury, NJ, USA",
-      "category": "Web3 Support",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4504460790",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 70,
-      "matched_terms": [
-        "customer service",
-        "representative"
-      ],
-      "queued_at": null
-    },
-    "40342b1cb93844fa8c68": {
-      "id": "40342b1cb93844fa8c68",
-      "title": "Customer Service Representative - 415295",
-      "company": "Atrium",
-      "location": "Cranbury, NJ, USA",
-      "category": "Web3 Support",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4505408822",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 70,
-      "matched_terms": [
-        "customer service",
-        "representative"
-      ],
-      "queued_at": null
-    },
-    "25de44aced14b562029d": {
-      "id": "25de44aced14b562029d",
-      "title": "FT Overnight Customer Service Representative",
-      "company": "National Fitness Partners",
-      "location": "Middletown, DE, USA",
-      "category": "Web3 Support",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4505131382",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 70,
-      "matched_terms": [
-        "customer service",
-        "representative"
-      ],
-      "queued_at": null
-    },
-    "1b23765b07f58d8625d2": {
-      "id": "1b23765b07f58d8625d2",
-      "title": "Customer Support Representative",
-      "company": "WorldVia",
-      "location": "New Jersey, USA",
-      "category": "Web3 Support",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4504886108",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 70,
-      "matched_terms": [
-        "customer support",
-        "representative"
-      ],
-      "queued_at": null
-    },
-    "f359ae3ad6de45be9567": {
-      "id": "f359ae3ad6de45be9567",
-      "title": "Customer Service Representative",
-      "company": "Emapta Global",
-      "location": "Bogota, D.C., Capital District, Colombia",
-      "category": "Web3 Support",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4504071976",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 70,
-      "matched_terms": [
-        "customer service",
-        "representative"
-      ],
-      "queued_at": null
-    },
-    "7792e522290da0c9becb": {
-      "id": "7792e522290da0c9becb",
-      "title": "Customer Service Associate I -Chat",
-      "company": "Rocket India",
-      "location": "Bengaluru, Karnataka, India",
-      "category": "Web3 Support",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4504832086",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 69,
-      "matched_terms": [
-        "customer service",
-        "associate"
-      ],
-      "queued_at": null
-    },
-    "01d84112e7649a5d9e9c": {
-      "id": "01d84112e7649a5d9e9c",
-      "title": "Customer Service Specialist",
-      "company": "Toobit",
-      "location": "APAC",
-      "category": "Web3 Support",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4504409655",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 68,
-      "matched_terms": [
-        "customer service",
-        "specialist"
-      ],
-      "queued_at": null
-    },
-    "a6e6978f06478726ec34": {
-      "id": "a6e6978f06478726ec34",
-      "title": "Customer Support Specialist",
-      "company": "ARQ",
-      "location": "Mexico City, Mexico",
-      "category": "Web3 Support",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4505413220",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 68,
-      "matched_terms": [
-        "customer support",
-        "specialist"
-      ],
-      "queued_at": null
-    },
-    "bbf948cdfdffc0f90f25": {
-      "id": "bbf948cdfdffc0f90f25",
-      "title": "Customer Service Specialist",
-      "company": "Toobit",
-      "location": "Philippines",
-      "category": "Web3 Support",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4504099900",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 68,
-      "matched_terms": [
-        "customer service",
-        "specialist"
-      ],
-      "queued_at": null
-    },
-    "e4a1eb2f13b7e48b56c0": {
-      "id": "e4a1eb2f13b7e48b56c0",
-      "title": "Customer Service Specialist",
-      "company": "PingPong Payments",
-      "location": "City Of London, England, UK",
-      "category": "Web3 Support",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4504465215",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 68,
-      "matched_terms": [
-        "customer service",
-        "specialist"
-      ],
-      "queued_at": null
-    },
     "3f483408108fc64774c1": {
       "id": "3f483408108fc64774c1",
       "title": "Customer Support Specialist with German and English",
@@ -5257,6 +5022,241 @@
       "category": "Americans in Phuket",
       "site": "linkedin",
       "job_url": "https://www.linkedin.com/jobs/view/4506348937",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 62,
+      "matched_terms": [
+        "customer service"
+      ],
+      "queued_at": null
+    },
+    "92813d0a68ef9d5b6351": {
+      "id": "92813d0a68ef9d5b6351",
+      "title": "Customer Service Representative (Remote)",
+      "company": "Morgan Mai International",
+      "location": "Ireland",
+      "category": "Web3 Support",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505500251",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 79,
+      "matched_terms": [
+        "customer service",
+        "representative",
+        "remote"
+      ],
+      "queued_at": null
+    },
+    "0007311ab3dff50449ee": {
+      "id": "0007311ab3dff50449ee",
+      "title": "Customer Service Representative (Remote)",
+      "company": "Pixowl",
+      "location": "Riffa, Southern Governorate, Bahrain",
+      "category": "Web3 Support",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505294443",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 79,
+      "matched_terms": [
+        "customer service",
+        "representative",
+        "remote"
+      ],
+      "queued_at": null
+    },
+    "62ede699d73698e4604d": {
+      "id": "62ede699d73698e4604d",
+      "title": "Czech Customer Service \u2013 Remote Portugal",
+      "company": "Quantivos",
+      "location": "Lisbon, Lisbon, Portugal",
+      "category": "Web3 Support",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505263066",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 71,
+      "matched_terms": [
+        "customer service",
+        "remote"
+      ],
+      "queued_at": null
+    },
+    "a3665f60399b0ce6e7a9": {
+      "id": "a3665f60399b0ce6e7a9",
+      "title": "Customer Service Representative \u2013 Financial Services",
+      "company": "Virtustant",
+      "location": "Ecuador",
+      "category": "Web3 Support",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4504257927",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 70,
+      "matched_terms": [
+        "customer service",
+        "representative"
+      ],
+      "queued_at": null
+    },
+    "f3b790afab14f6e3e842": {
+      "id": "f3b790afab14f6e3e842",
+      "title": "Customer Support Representative",
+      "company": "TELUS Digital",
+      "location": "Las Vegas, NV, USA",
+      "category": "Web3 Support",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4490567508",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 70,
+      "matched_terms": [
+        "customer support",
+        "representative"
+      ],
+      "queued_at": null
+    },
+    "77341bccd3574ab42367": {
+      "id": "77341bccd3574ab42367",
+      "title": "Customer Support Senior Associate (Danish Speaking)",
+      "company": "Pleo",
+      "location": "Madrid, Community of Madrid, Spain",
+      "category": "Web3 Support",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4490754944",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 69,
+      "matched_terms": [
+        "customer support",
+        "associate"
+      ],
+      "queued_at": null
+    },
+    "3729f95bb16ad722140b": {
+      "id": "3729f95bb16ad722140b",
+      "title": "Customer Service Specialist",
+      "company": "Longbridge",
+      "location": "Dallas, TX, USA",
+      "category": "Web3 Support",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4482835077",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 68,
+      "matched_terms": [
+        "customer service",
+        "specialist"
+      ],
+      "queued_at": null
+    },
+    "1e00b2fa2218c370a880": {
+      "id": "1e00b2fa2218c370a880",
+      "title": "Customer Service Specialist (Escalation General Support)",
+      "company": "TNG Digital",
+      "location": "WP. Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+      "category": "Web3 Support",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4506600591",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 68,
+      "matched_terms": [
+        "customer service",
+        "specialist"
+      ],
+      "queued_at": null
+    },
+    "7fc031dfa5ff3c982566": {
+      "id": "7fc031dfa5ff3c982566",
+      "title": "Customer Support Specialist",
+      "company": "Agora",
+      "location": "Johannesburg, Gauteng, South Africa",
+      "category": "Web3 Support",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4494417629",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 68,
+      "matched_terms": [
+        "customer support",
+        "specialist"
+      ],
+      "queued_at": null
+    },
+    "f125208e123dd579f21d": {
+      "id": "f125208e123dd579f21d",
+      "title": "Customer Support Specialist",
+      "company": "Mercury",
+      "location": "New York, NY, USA",
+      "category": "Web3 Support",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4488576337",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 68,
+      "matched_terms": [
+        "customer support",
+        "specialist"
+      ],
+      "queued_at": null
+    },
+    "86966e4443988f94660e": {
+      "id": "86966e4443988f94660e",
+      "title": "Customer Support Specialist",
+      "company": "Haystack",
+      "location": "USA",
+      "category": "Web3 Support",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505296297",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 68,
+      "matched_terms": [
+        "customer support",
+        "specialist"
+      ],
+      "queued_at": null
+    },
+    "cf1f9a78075ce111c6c6": {
+      "id": "cf1f9a78075ce111c6c6",
+      "title": "Customer Support Specialist (English speaking)",
+      "company": "Wise",
+      "location": "Budapest, Budapest, Hungary",
+      "category": "Web3 Support",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4497534893",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 68,
+      "matched_terms": [
+        "customer support",
+        "specialist"
+      ],
+      "queued_at": null
+    },
+    "968fe59031afa954af1d": {
+      "id": "968fe59031afa954af1d",
+      "title": "Customer Service & Safety Agent (EN/HEB/FR)",
+      "company": "Bond",
+      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+      "category": "Web3 Support",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4504701440",
       "job_url_direct": "",
       "description": "",
       "salary": "",
