@@ -1,335 +1,8 @@
 {
   "offset": 843503515,
-  "search_cursor": 286,
+  "search_cursor": 3,
   "apply_queue": {},
   "alert_jobs": {
-    "3f17b1f2b1f56453b5c3": {
-      "id": "3f17b1f2b1f56453b5c3",
-      "title": "Customer Service Representative",
-      "company": "CommScope",
-      "location": "Pineville, NC, USA",
-      "category": "Ecommerce Support",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4495713649",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 70,
-      "matched_terms": [
-        "customer service",
-        "representative"
-      ],
-      "queued_at": null
-    },
-    "e6340cead25c70910cab": {
-      "id": "e6340cead25c70910cab",
-      "title": "Customer Service Representative II",
-      "company": "Thermo Fisher Scientific",
-      "location": "Bengaluru East, Karnataka, India",
-      "category": "Ecommerce Support",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4504268603",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 70,
-      "matched_terms": [
-        "customer service",
-        "representative"
-      ],
-      "queued_at": null
-    },
-    "7caa21b1b91553e66d36": {
-      "id": "7caa21b1b91553e66d36",
-      "title": "Customer Service Associate I",
-      "company": "Family Dollar",
-      "location": "Camden, NJ, USA",
-      "category": "Ecommerce Support",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4377955936",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 69,
-      "matched_terms": [
-        "customer service",
-        "associate"
-      ],
-      "queued_at": null
-    },
-    "fbc66bc1bc241b7f7e68": {
-      "id": "fbc66bc1bc241b7f7e68",
-      "title": "Customer Service Associate I",
-      "company": "Family Dollar",
-      "location": "Newark, DE, USA",
-      "category": "Ecommerce Support",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4377956497",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 69,
-      "matched_terms": [
-        "customer service",
-        "associate"
-      ],
-      "queued_at": null
-    },
-    "5401bd23dfdc8da2a87f": {
-      "id": "5401bd23dfdc8da2a87f",
-      "title": "Technical Customer Support Associate (Spanish), Ring",
-      "company": "Ring",
-      "location": "London, England, UK",
-      "category": "Ecommerce Support",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4506349585",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 69,
-      "matched_terms": [
-        "customer support",
-        "associate"
-      ],
-      "queued_at": null
-    },
-    "d3a7809791c0127d75bb": {
-      "id": "d3a7809791c0127d75bb",
-      "title": "Customer Support Associate",
-      "company": "Upcar.ai",
-      "location": "Hyderabad, Telangana, India",
-      "category": "Ecommerce Support",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4504229664",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 69,
-      "matched_terms": [
-        "customer support",
-        "associate"
-      ],
-      "queued_at": null
-    },
-    "fc11817ae28538e7f46a": {
-      "id": "fc11817ae28538e7f46a",
-      "title": "Customer Service Specialist",
-      "company": "Sherwin-Williams",
-      "location": "Burlington, NJ, USA",
-      "category": "Ecommerce Support",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4490393194",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 68,
-      "matched_terms": [
-        "customer service",
-        "specialist"
-      ],
-      "queued_at": null
-    },
-    "2af7e6e5fdd295e06c90": {
-      "id": "2af7e6e5fdd295e06c90",
-      "title": "Customer Service Specialist",
-      "company": "PERGOLUX",
-      "location": "Berlin, Berlin, Germany",
-      "category": "Ecommerce Support",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4444371489",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 68,
-      "matched_terms": [
-        "customer service",
-        "specialist"
-      ],
-      "queued_at": null
-    },
-    "00675dfa00daccfee3b8": {
-      "id": "00675dfa00daccfee3b8",
-      "title": "Customer Support Specialist",
-      "company": "Xylem",
-      "location": "Pointe-Claire, Quebec, Canada",
-      "category": "Ecommerce Support",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4498234119",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 68,
-      "matched_terms": [
-        "customer support",
-        "specialist"
-      ],
-      "queued_at": null
-    },
-    "9b7f793f9b624785b4a4": {
-      "id": "9b7f793f9b624785b4a4",
-      "title": "Sales Supp. Specialist-Customer Support",
-      "company": "ABB",
-      "location": "Xiamen, Fujian, China",
-      "category": "Ecommerce Support",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4506320987",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 68,
-      "matched_terms": [
-        "customer support",
-        "specialist"
-      ],
-      "queued_at": null
-    },
-    "ee0e9577c03fb7310cd1": {
-      "id": "ee0e9577c03fb7310cd1",
-      "title": "Customer Service Representative (Remote)",
-      "company": "Morgan Mai International",
-      "location": "Al Rayyan, Al Rayyan, Qatar",
-      "category": "Americans in Phuket",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4505274362",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 82,
-      "matched_terms": [
-        "customer service",
-        "representative",
-        "remote",
-        "QA"
-      ],
-      "queued_at": null
-    },
-    "5a001ccfe37b67bc1191": {
-      "id": "5a001ccfe37b67bc1191",
-      "title": "Junior QA Engineer (Remote)",
-      "company": "RecruiterForge",
-      "location": "USA",
-      "category": "Junior QA",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4505254071",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 72,
-      "matched_terms": [
-        "recruiter",
-        "remote",
-        "QA"
-      ],
-      "queued_at": null
-    },
-    "31932438c923cf8304cc": {
-      "id": "31932438c923cf8304cc",
-      "title": "Customer Service Representative - Trenton Mercer Airport",
-      "company": "National Car Rental",
-      "location": "Trenton, NJ, USA",
-      "category": "Americans in Phuket",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4481158900",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 70,
-      "matched_terms": [
-        "customer service",
-        "representative"
-      ],
-      "queued_at": null
-    },
-    "e6f2b201f887e73a9df9": {
-      "id": "e6f2b201f887e73a9df9",
-      "title": "English customer service representative",
-      "company": "Sutherland",
-      "location": "Cairo, Cairo, Egypt",
-      "category": "Americans in Phuket",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4506369583",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 70,
-      "matched_terms": [
-        "customer service",
-        "representative"
-      ],
-      "queued_at": null
-    },
-    "5f6249c1981e6b6254a7": {
-      "id": "5f6249c1981e6b6254a7",
-      "title": "Customer Service Representative - Louisville Airport",
-      "company": "National Car Rental",
-      "location": "Louisville, KY, USA",
-      "category": "Americans in Phuket",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4497332014",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 70,
-      "matched_terms": [
-        "customer service",
-        "representative"
-      ],
-      "queued_at": null
-    },
-    "b342f7c7f88b85e678a9": {
-      "id": "b342f7c7f88b85e678a9",
-      "title": "Customer Service Associate (B2 English - Grads)",
-      "company": "Sutherland",
-      "location": "Cairo, Cairo, Egypt",
-      "category": "Americans in Phuket",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4505977242",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 69,
-      "matched_terms": [
-        "customer service",
-        "associate"
-      ],
-      "queued_at": null
-    },
-    "2cf9f708e36a181d1741": {
-      "id": "2cf9f708e36a181d1741",
-      "title": "EMEA Customer Care Representative",
-      "company": "Cabot Corporation",
-      "location": "Riga, Riga, Latvia",
-      "category": "Americans in Phuket",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4498511982",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 68,
-      "matched_terms": [
-        "customer care",
-        "representative"
-      ],
-      "queued_at": null
-    },
-    "6dda10f22d70c1e85714": {
-      "id": "6dda10f22d70c1e85714",
-      "title": "Customer Care Associate (F/M/D)",
-      "company": "TE Connectivity",
-      "location": "Oslo, Oslo, Norway",
-      "category": "Americans in Phuket",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4498536052",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 67,
-      "matched_terms": [
-        "customer care",
-        "associate"
-      ],
-      "queued_at": null
-    },
     "7ab43a1bee963b4b9cda": {
       "id": "7ab43a1bee963b4b9cda",
       "title": "PEPI: Senior Associate, Operations & Manufacturing (OPEN TO ALL U.S. LOCATIONS)",
@@ -5183,6 +4856,346 @@
         "associate",
         "QA",
         "pay \u2265 $16/hr"
+      ],
+      "queued_at": null
+    },
+    "aaeb4c1f3b790bfe4774": {
+      "id": "aaeb4c1f3b790bfe4774",
+      "title": "Patient Access Schedule, Agent Partially Remote, M-F 8:00AM - 4:30PM",
+      "company": "UMass Memorial Health",
+      "location": "Worcester, MA, USA",
+      "category": "Americans in Phuket",
+      "site": "indeed",
+      "job_url": "https://www.indeed.com/viewjob?jk=4ff8c90615768672",
+      "job_url_direct": "https://ummh.wd1.myworkdayjobs.com/en-US/Careers/job/Worcester-MA-Worcester-Business-Center/Patient-Access-Schedule--Agent-Partially-Remote--M-F-8-00AM---4-30PM_R26112792-1",
+      "description": "**Are you a current UMass Memorial Health caregiver?** **Apply now through Workday.**\n=====================================================================================\n\n**Exemption Status:**\n\nNon-Exempt\n\n**Hiring Range:**\n\n$20.94 - $29.27\n\n**(based on a full time schedule of 40 hours per week).**\n\n**Please note that the final offer will vary based on scheduled hours. Compensation for part-time or reduced schedules will be prorated based on scheduled weekly hours, experience, skills, qualifications, and internal equity considerations.**\n\n**Schedule Details:**\n\nMonday through Friday\n\n**Scheduled Hours:**\n\n8:00am - 4:30pm\n\n**Shift:**\n\n1 - Day Shift, 8 Hours (United States of America)\n\n**Hours:**\n\n40\n\n**Cost Center:**\n\n99940 - 5492 Patient Access Center\n\n**Union:**\n\nSHARE (State Healthcare and Research Employees)\n\nThis position may have a signing bonus available a member of the Recruitment Team will confirm eligibility during the interview process.\n\n**Everyone Is a Caregiver**\n===========================\n\nAt UMass Memorial Health, everyone is a caregiver \u2013 regardless of their title or responsibilities. Exceptional patient care, academic excellence and leading-edge research make UMass Memorial the premier health system of Central Massachusetts, and a place where we can help you build the career you deserve. We are more than 20,000 employees, working together as one health system in a relentless pursuit of healing for our patients, community and each other. And everyone, in their own unique way, plays an important part, every day.\n\nThe role of the Patient Access Scheduling Agent is the front door for patients to secure access to the right care, at the right time, with the right provider. The Patient Access Scheduling agent performs a variety of complex scheduling activities that ensures patients get access to the care they need by providing exceptional patient service.\n\nI. Major Responsibilities:\n  \n1. Handles incoming phone calls from patients, families and referring providers to schedule patient appointments. Scheduling scope includes multiple providers across multiple clinics/departments, practices across multiple campuses.\n  \n2. Makes outbound phone calls to patients to schedule appointments with specialists and subspecialists.\n  \n3. As part of the appointment scheduling process, secure the information needed to facilitate the financial aspects of medical care such as patient demographics (name, date of birth, etc.), insurance information, and account guarantor. Processes updates and corrections to patient insurance and demographic information. Collects patient liabilities prior to or on the date of service, as appropriate.\n  \n4. Based upon appointment visit type, secure medical records from outside health care organizations to ensure the provider has the necessary medical information to provide care.\n  \n5. Schedules in office procedures (such as biopsies, etc.), which often requires scheduling the appointment and scheduling the room where the procedure will take place.\n  \n6. Applies relevant functional knowledge of multiple treatment areas, the priority and sequence of associated procedures, tests and primary care services.\n  \n7. Prioritizes visits and services in a manner that will foster more efficient utilization of physician\u2019s clinical staff, and patient\u2019s time, as well as equipment and facilities.\n\nStandard Staffing Level Responsibilities:\n  \n1. Complies with established departmental policies, procedures and objectives.\n  \n2. Attends variety of meetings, conferences, seminars as required or directed.\n  \n3. Demonstrates use of Quality Improvement in daily operations.\n  \n4. Complies with all health and safety regulations and requirements.\n  \n5. Respects diverse views and approaches, demonstrates Standards of Respect, and contributes to creating and maintaining an environment of professionalism, tolerance, civility and acceptance toward all employees, patients and visitors.\n  \n6. Maintains, regular, reliable, and predictable attendance.\n  \n7. Performs other similar and related duties as required or directed.\n  \nAll responsibilities are essential job functions.\n\nII. Position Qualifications:\n\nLicense/Certification/Education:\n  \nRequired:\n  \n1. High school diploma.\n\nPreferred:\n  \n1. Associate\u2019s degree in business or healthcare-related field.\n\nExperience/Skills:\n  \nRequired:\n  \n1. English speaking, reading and writing skills.\n  \n2. Strong intrapersonal and communication skills.\n\nPreferred:\n  \n1. Previous scheduling and/or phone customer services experience.\n  \n2. Previous experience in a health care organization.\n  \n3. Bilingual speaking, reading, and writing skills.\n\nUnless certification, licensure or registration is required, an equivalent combination of education and experience which provides proficiency in the areas of responsibility listed in this description may be substituted for the above requirements.\n\nDepartment-specific competencies and their measurements will be developed and maintained in the individual departments. The competencies will be maintained and attached to the departmental job description. Responsible managers will review competencies with position incumbents.\n\nIII. Physical Demands and Environmental Conditions:\n\nWork is considered sedentary. Position requires work indoors in a normal office environment.\n\nMonday - Friday 8:00am-4:30pm\n\nAll qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability or protected veteran status.\n\nWe\u2019re striving to make respect a part of everything we do at UMass Memorial Health \u2013 for our patients, our community and each other. Our six Standards of Respect are: Acknowledge, Listen, Communicate, Be Responsive, Be a Team Player and Be Kind. If you share these Standards of Respect, we hope you will join our team and help us make respect our standard for everyone, every day.\n\nAs an equal opportunity and affirmative action employer, UMass Memorial Health recognizes the power of a diverse community and encourages applications from individuals with varied experiences, perspectives and backgrounds. All qualified applicants will receive consideration for employment without regard to race, color, religion, gender, sexual orientation, national origin, age, disability, gender identity and expression, protected veteran status or other status protected by law.\n\nIf you are unable to submit an application because of incompatible assistive technology or a disability, please contact us at talentacquisition@umassmemorial.org. We will make every effort to respond to your request for disability assistance as soon as possible.",
+      "salary": "\ud83d\udcb0 20.94\u201329.27 USD/hourly",
+      "match_score": 99,
+      "matched_terms": [
+        "customer service",
+        "associate",
+        "specialist",
+        "scheduling",
+        "appointment",
+        "patient access",
+        "staffing"
+      ],
+      "queued_at": null
+    },
+    "63b3e82ce1d5434fe4de": {
+      "id": "63b3e82ce1d5434fe4de",
+      "title": "Junior Customer Service Representative (Remote)",
+      "company": "Skypark Solutions",
+      "location": "Utrecht, Utrecht, Netherlands",
+      "category": "Americans in Phuket",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4507343506",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 79,
+      "matched_terms": [
+        "customer service",
+        "representative",
+        "remote"
+      ],
+      "queued_at": null
+    },
+    "38afce3497ad47d71925": {
+      "id": "38afce3497ad47d71925",
+      "title": "Remote Customer Service Representative Entry-Level with Growth Development",
+      "company": "Globe Life American Income Division: Fisher Organization",
+      "location": "New Jersey, USA",
+      "category": "Web3 Support",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4507379825",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 79,
+      "matched_terms": [
+        "customer service",
+        "representative",
+        "remote"
+      ],
+      "queued_at": null
+    },
+    "7c1061cbc553aea4bf80": {
+      "id": "7c1061cbc553aea4bf80",
+      "title": "Insurance Authorization Specialist - (Telecommute - Must Reside in TX)",
+      "company": "Houston Methodist",
+      "location": "Houston, TX, USA",
+      "category": "Americans in Phuket",
+      "site": "indeed",
+      "job_url": "https://www.indeed.com/viewjob?jk=11b23e6b1b4a4898",
+      "job_url_direct": "https://click.appcast.io/t/oXEHE1G3NFjku0zJt7ig4pnFtYmWmYXvJjv-E4WT8Bw=",
+      "description": "At Houston Methodist, the Insurance Authorization Specialist position is responsible for obtaining and managing insurance authorizations for medical services and simple procedures and treatments. Other duties may include obtaining insurance verification. This position will utilize effective communication skills in all interactions with patient's, co-workers, insurance companies, physicians, and other clinical and administrative partners.\n\n**FLSA STATUS**  \nNon-exempt  \n  \n**QUALIFICATIONS**  \n  \n**EDUCATION**\n\n* High School diploma or equivalent education (examples include: GED, verification of homeschool equivalency, partial or full completion of post-secondary education, etc.)\n\n  \n**EXPERIENCE**\n\n* One year of healthcare experience which must have included work related to insurance verification, insurance authorization, or professional accounts receivable activities.\n\n  \n**LICENSES AND CERTIFICATIONS**  \n**Required**\n\n\n\n  \n**SKILLS AND ABILITIES**\n\n* Demonstrates the skills and competencies necessary to safely perform the assigned job, determined through on-going skills, competency assessments, and performance evaluations\n* Sufficient proficiency in speaking, reading, and writing the English language necessary to perform the essential functions of this job, especially with regard to activities impacting patient or employee safety or security\n* Ability to effectively communicate with patients, physicians, family members and co-workers in a manner consistent with a customer service focus and application of positive language principles\n* Knowledge of Medicare, Medicaid, and managed care reimbursement methodologies\n* Ability to manage multiple tasks in a fast-paced environment\n* Mid-level medical terminology and knowledge of insurance requirements for physician visits and procedures\n* Ability to flex hours and work/day assignments to meet needs related to unanticipated patient volumes\nWorking knowledge of CPT and ICD-10 coding conventions preferred  \n\n  \n  \n**ESSENTIAL FUNCTIONS**  \n  \n**PEOPLE ESSENTIAL FUNCTIONS**\n\n* Promotes a positive work environment and contributes to a dynamic, team focused work unit that actively helps one another achieve optimal department results.\n* Serves as a liaison between the patient\u2019s, facilities, physician\u2019s, and department to ensure timely and accurate authorization of all services/visits.\n* Collaborate with internal and external stakeholders to overcome challenges in the authorization process.\n* Provide clear and timely updates on authorization status to relevant parties as needed.\n\n  \n**SERVICE ESSENTIAL FUNCTIONS**\n\n* Initiate and manage the authorization process for medical services and simple procedures and treatments.\n* Maintain accurate and up to date records of all authorization requests and approvals.\n* Document communication with insurance providers, healthcare professionals and internal stakeholders.\n* Collaborate with healthcare providers to gather necessary documentation for insurance authorization requests.\n* Responds promptly to requests and keeps open channels of communication with physician\u2019s, patient\u2019s and operational partners regarding authorization status and resolution.\n\n  \n**QUALITY/SAFETY ESSENTIAL FUNCTIONS**\n\n* Completes high quality work while adhering to productivity standards. Ensures documentation standards are followed and account notations are made in the appropriate system(s) timely and accurately.\n* Maintains knowledge about insurance regulations, policies, and procedures to ensure compliance with industry standards.\n\n  \n**FINANCE ESSENTIAL FUNCTIONS**\n\n* Ensures proper insurance authorization is obtained timely and accurately prior to the patient\u2019s scheduled appointment so there is no disruption to patient care/access and/or insurance payments are not denied.\n* Organizes time effectively, minimizing incidental overtime, and sets priorities. Utilizes time between heavy workloads efficiently and helps other team members.\n\n  \n**GROWTH/INNOVATION ESSENTIAL FUNCTIONS**\n\n* Displays initiative to improve job functions. Demonstrates adaptability and flexibility during changing demands.\nOffers suggestions to streamline processes for efficient patient flow.  \n\n  \n  \n**SUPPLEMENTAL REQUIREMENTS**  \n\n**WORK ATTIRE*** + Uniform: No\n  + Scrubs: No\n  + Business professional: Yes\n  + Other (department approved): Yes\n  \n**ON-CALL\\***  \n* + *Note that employees may be required to be on-call during emergencies (ie. Disaster, Severe Weather Events, etc) regardless of selection below.*\n* + On Call\\* Yes\n  \n**TRAVEL\\*\\***  \n*\\*\\*Travel specifications may vary by department\\*\\*** + May require travel within the Houston Metropolitan area Yes\n  + May require travel outside Houston Metropolitan area No\n\n**QUALIFICATIONS**  \n  \n**EDUCATION**\n\n* High School diploma or equivalent education (examples include: GED, verification of homeschool equivalency, partial or full completion of post-secondary education, etc.)\n\n  \n**EXPERIENCE**\n\n* One year of healthcare experience which must have included work related to insurance verification, insurance authorization, or professional accounts receivable activities.\n\n  \n**LICENSES AND CERTIFICATIONS**  \n**Required**  \n\n  \n\n**Company Profile:**\n\nHouston Methodist Specialty Physician Group is an integral part of Houston Methodist\u2019s overall strategy to become one of the nation\u2019s leading academic medical centers. Established as a nonprofit corporation certified by the Texas State Board of Medical Examiners, the Specialty Physician Group enables physicians to maintain autonomy with respect to clinical practice while growing their practice within an academic environment.\n\nHouston Methodist is an Equal Opportunity Employer.",
+      "salary": "",
+      "match_score": 78,
+      "matched_terms": [
+        "customer service",
+        "specialist",
+        "appointment",
+        "administrative",
+        "documentation"
+      ],
+      "queued_at": null
+    },
+    "8c80060ec6e1b1b385e4": {
+      "id": "8c80060ec6e1b1b385e4",
+      "title": "Customer Support Associate (Full-time, Remote)",
+      "company": "Wolt",
+      "location": "Ko\u0161ice, Kosice, Slovakia",
+      "category": "Americans in Phuket",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4506509828",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 78,
+      "matched_terms": [
+        "customer support",
+        "associate",
+        "remote"
+      ],
+      "queued_at": null
+    },
+    "73c23f22ac98a80f4f63": {
+      "id": "73c23f22ac98a80f4f63",
+      "title": "Americas Customer Support Specialist(Full Remote)",
+      "company": "Omnichat",
+      "location": "Malaysia",
+      "category": "Web3 Support",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4506521054",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 77,
+      "matched_terms": [
+        "customer support",
+        "specialist",
+        "remote"
+      ],
+      "queued_at": null
+    },
+    "fb2804477b94f6fd0dda": {
+      "id": "fb2804477b94f6fd0dda",
+      "title": "Senior Security Engineer, Insider Trust",
+      "company": "Robinhood",
+      "location": "New York, NY, USA",
+      "category": "Web3 Support",
+      "site": "indeed",
+      "job_url": "https://www.indeed.com/viewjob?jk=3069d646a270ee74",
+      "job_url_direct": "https://grnh.se/31gpbgso1us",
+      "description": "**Join us in building the future of finance.**\n----------------------------------------------\n\nOur mission is to democratize finance for all. An estimated $124 trillion of assets will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you're ready to be at the epicenter of this historic cultural and financial shift, keep reading.\n\nWe are building an elite team, applying frontier technologies to the world's biggest financial problems. We're looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn't a place for complacency, it's where ambitious people do the best work of their careers. We're a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards.\n\n  \n\n**About the Team**\n------------------\n\nThe Insider Threat team protects Robinhood and our customers from risks that originate inside the perimeter, whether malicious or negligent. Our team combines investigators, who run sensitive, cross-functional insider risk investigations and dig deep into logs and data to establish the facts, with engineers who build the detections, automations and AI agents that power them. We work across Security, People, Legal, Compliance and Enterprise Technology to detect, investigate and mitigate insider risk. We are building an AI-native insider risk program. Agents take on triage, enrichment and evidence gathering. Behavioral detections surface real risk.\n\n  \n\n**About the Role**\n------------------\n\nAs a Senior Security Engineer (IC5) on the Insider Threat team, you will drive our Insider Threat strategy and build robust detection engineering frameworks. In this high-impact role, you will build the detections and automation behind sensitive Insider Threat cases, eliminate operational noise, and help shape the broader AI-agentic ecosystem for Insider Threat. You will work closely with cross-functional partners in Detection and Response, Proactive Security, Security Engineering, Infrastructure, and Legal to protect Robinhood's ecosystem.\n\n**This role is remote.**\n\n  \n\n**What you'll do**\n------------------\n\n* **Write and Tune Detections**: Develop behavioral and anomaly-based detections for data exfiltration, privileged misuse and unusual access, including indicators tied to emerging threats such as external recruitment of employees. Measure precision, tune out noise and retire what doesn't work.\n* **Build AI Agents and Automation**: Design, build and operate agentic workflows that triage alerts, enrich cases and gather evidence. Define the guardrails, evaluation and human-review checkpoints that keep them accurate and trustworthy.\n* **Engineer Integrations**: Connect SIEM, DLP, endpoint, HR and identity, ticketing and collaboration systems into reliable pipelines that give investigators a complete picture from one place.\n* **Support Investigations**: Partner with investigators on complex and sensitive cases with technical analysis, log and data forensics, and tooling that shortens time to answer.\n* **Operate Responsibly and Raise the Bar**: Handle sensitive employee data with strict discretion and least-privilege access. Document systems, mentor teammates and champion responsible use of AI across the program.\n* **On-Call Support**: Participate in an on-call rotation (1 week per rotation) to maintain real-time operational readiness.\n\n**What you bring**\n------------------\n\n* **5+ years of experience** in security engineering, detection engineering, insider risk or security operations.\n* **Detection Engineering Depth**: A track record of writing, testing and operating detections in a SIEM or log analytics platform. UEBA or behavioral analytics experience is strongly preferred.\n* **Strong Software Skills**: Proficiency in Python (or a comparable language) and in building production-quality automations, APIs and data pipelines.\n* **AI Experience**: Hands-on experience building agentic or LLM-based workflows, including prompt design, tool use, evaluation and safe deployment.\n* **Integration Expertise**: Experience integrating security tooling such as SIEM, DLP, EDR, and identity and ticketing platforms.\n* **Data Fluency**: Comfort analyzing large, messy datasets to separate signal from noise and to measure detection quality.\n* **Sound Judgment**: Maturity and discretion with confidential investigations. You can communicate technical findings clearly to non-technical partners such as Legal and HR.\n* **Agility**: Ability to thrive in a fast-paced, high-growth environment.\n\n**Bonus Points**\n----------------\n\n* Understanding of how nation-state actors and criminal groups recruit or plant insiders at technology and financial companies, and the signals that can reveal it.\n* Familiarity with DeFi/crypto, blockchain, and related technologies.\nAdvanced technical experience securing cloud environments, with a focus on Kubernetes.  \n\n**What we offer**\n-----------------\n\n* Challenging, high-impact work to grow your career.\n* Performance-driven compensation with multipliers for outsized impact, bonus programs, equity ownership, and 401(k) matching.\n* Best-in-class benefits to fuel your work, including 100% paid health insurance for employees with 90% coverage for dependents.\n* Lifestyle wallet \u2014 a highly flexible benefits spending account for wellness, learning, and more.\n* Employer-paid life & disability insurance, fertility benefits, and mental health benefits.\n* Time off to recharge including company holidays, paid time off, sick time, parental leave, and more!\n* Exceptional office experience with catered meals, events, and comfortable workspaces.\n\nClick here to learn more about our Total Rewards, which vary by region and entity.\n\nIf our mission energizes you and you're ready to build the future of finance, we look forward to seeing your application.\n\n**AI Usage Disclosure:** Robinhood uses artificial intelligence (AI) tools to support parts of our recruiting process. These tools enhance the efficiency and consistency of our hiring process; however, all hiring decisions are made by our hiring teams.\n\n**Application Limit:** Candidates may submit no more than 3 applications in any 90 days. Within that time, they may apply to each role only once.\n\nRobinhood provides equal opportunity for all applicants, offers reasonable accommodations upon request, and complies with applicable equal employment and privacy laws. Inclusion is built into how we hire and work\u2014welcoming different backgrounds, perspectives, and experiences so everyone can do their best. Please review the Privacy Policy for your country of application.",
+      "salary": "\ud83d\udcb0 187000.0\u2013220000.0 USD/yearly",
+      "match_score": 75,
+      "matched_terms": [
+        "recruiting",
+        "remote",
+        "operations",
+        "crypto",
+        "pay \u2265 $16/hr"
+      ],
+      "queued_at": null
+    },
+    "9b61c49b9a31ba50c538": {
+      "id": "9b61c49b9a31ba50c538",
+      "title": "Customer Service Representative",
+      "company": "Gwynedd Manufacturing Inc.",
+      "location": "North Wales, PA, USA",
+      "category": "Web3 Support",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4507069541",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 74,
+      "matched_terms": [
+        "customer service",
+        "representative"
+      ],
+      "queued_at": null
+    },
+    "d792b673f88be2844184": {
+      "id": "d792b673f88be2844184",
+      "title": "Client Support Specialist \u2013 Travel Services - Remote",
+      "company": "Dream Career Network",
+      "location": "New Jersey, USA",
+      "category": "Web3 Support",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4507327620",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 73,
+      "matched_terms": [
+        "specialist",
+        "client support",
+        "remote"
+      ],
+      "queued_at": null
+    },
+    "36bee3b8381e21966afe": {
+      "id": "36bee3b8381e21966afe",
+      "title": "Customer Service Representative (English and French Speaker)",
+      "company": "Emapta Global",
+      "location": "Santo Domingo, Distrito Nacional, Dominican Republic",
+      "category": "Americans in Phuket",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4507332261",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 70,
+      "matched_terms": [
+        "customer service",
+        "representative"
+      ],
+      "queued_at": null
+    },
+    "582b1d55c5a5e72e97f7": {
+      "id": "582b1d55c5a5e72e97f7",
+      "title": "Lead Customer Service Representative",
+      "company": "CRG",
+      "location": "Swedesboro, NJ, USA",
+      "category": "Web3 Support",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4498635545",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 70,
+      "matched_terms": [
+        "customer service",
+        "representative"
+      ],
+      "queued_at": null
+    },
+    "c99b218516b292b9d785": {
+      "id": "c99b218516b292b9d785",
+      "title": "Customer Service Representative",
+      "company": "Thread & Logic",
+      "location": "Frankfurt, Hesse, Germany",
+      "category": "Web3 Support",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4506296321",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 70,
+      "matched_terms": [
+        "customer service",
+        "representative"
+      ],
+      "queued_at": null
+    },
+    "c59f253d8f4332a386d7": {
+      "id": "c59f253d8f4332a386d7",
+      "title": "Customer Service Representative ( French & English)",
+      "company": "Binance",
+      "location": "Istanbul, T\u00fcrkiye",
+      "category": "Web3 Support",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4506523588",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 70,
+      "matched_terms": [
+        "customer service",
+        "representative"
+      ],
+      "queued_at": null
+    },
+    "f6d56ebb9898ce1ea9c4": {
+      "id": "f6d56ebb9898ce1ea9c4",
+      "title": "Customer Service Specialist - Mandarin & English (Kuala Lumpur, Malaysia)",
+      "company": "Agoda",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+      "category": "Americans in Phuket",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4506297098",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 68,
+      "matched_terms": [
+        "customer service",
+        "specialist"
+      ],
+      "queued_at": null
+    },
+    "96e6b6ed78d77a97f164": {
+      "id": "96e6b6ed78d77a97f164",
+      "title": "Specialist - VIP Customer Service",
+      "company": "Hard Rock Digital",
+      "location": "Hollywood, FL, USA",
+      "category": "Web3 Support",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4506535114",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 68,
+      "matched_terms": [
+        "customer service",
+        "specialist"
+      ],
+      "queued_at": null
+    },
+    "c43002f4eab5839800cd": {
+      "id": "c43002f4eab5839800cd",
+      "title": "Specialist - Customer Service",
+      "company": "Hard Rock Digital",
+      "location": "Las Vegas, NV, USA",
+      "category": "Web3 Support",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4506517713",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 68,
+      "matched_terms": [
+        "customer service",
+        "specialist"
+      ],
+      "queued_at": null
+    },
+    "51bf3434b129b48fd6a3": {
+      "id": "51bf3434b129b48fd6a3",
+      "title": "Customer Service Specialist",
+      "company": "OX Human Resources Consultancies",
+      "location": "Federal Territory of Kuala Lumpur, Malaysia",
+      "category": "Web3 Support",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4505340436",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 68,
+      "matched_terms": [
+        "customer service",
+        "specialist"
+      ],
+      "queued_at": null
+    },
+    "e9ed222e0b3055f8501a": {
+      "id": "e9ed222e0b3055f8501a",
+      "title": "Customer Support Specialist - LATAM",
+      "company": "Mize",
+      "location": "9 de Julio, Buenos Aires Province, Argentina",
+      "category": "Web3 Support",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4506504844",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 68,
+      "matched_terms": [
+        "customer support",
+        "specialist"
       ],
       "queued_at": null
     }
