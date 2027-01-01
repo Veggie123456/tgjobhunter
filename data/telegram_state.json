@@ -1,371 +1,8 @@
 {
   "offset": 843503515,
-  "search_cursor": 103,
+  "search_cursor": 123,
   "apply_queue": {},
   "alert_jobs": {
-    "7193016e3911123e89ed": {
-      "id": "7193016e3911123e89ed",
-      "title": "Recruiting and Administrative Coordinator",
-      "company": "Remote Hunter",
-      "location": "USA",
-      "category": "Workforce and Recruiting",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4505526331",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 80,
-      "matched_terms": [
-        "administrative",
-        "coordinator",
-        "recruiting",
-        "remote"
-      ],
-      "queued_at": null
-    },
-    "43847c1cf25dd5bf9b2f": {
-      "id": "43847c1cf25dd5bf9b2f",
-      "title": "Access Operations Specialist",
-      "company": "Thomas Jefferson University & Jefferson Health",
-      "location": "Allentown, PA, USA",
-      "category": "Reservations and Travel",
-      "site": "indeed",
-      "job_url": "https://www.indeed.com/viewjob?jk=fc33ee29d4cac31c",
-      "job_url_direct": "https://jeffersonhealth.wd5.myworkdayjobs.com/en-US/ThomasJeffersonExternal/job/Allentown-PA/Access-Operations-Specialist_REQ-0044632-2",
-      "description": "**Number of Positions In Requisition**\n\n1&#xa;&#xa;\n\n**Job Details**\n\nLeads and engages multidisciplinary teams, including leadership, physicians, and their support staff, to implement access-related best practices, clinician templates, scheduling and associated clerical workflows. Maintains close liaison to the Patient Engagement Center. Supports the maintenance of patient self-scheduling, working closely with practice leadership. Collaborates with technology and EMR operations colleagues to design decision trees, advanced clerical workflows, and other nuanced countermeasures. Participates in the development and design of access dashboards, clinician templates(s), redesign of sub-optimal workflows and the development of standard work. Uses creativity and problem-solving skills to discover and design solutions for a broad array of issues, from configurations improving efficiency and patient access to optimizations across the care continuum.\n\n**Job Description**\n\n  \n**Summary**  \nLeads and engages multidisciplinary teams, including leadership, physicians, and their support staff, to implement access-related best practices, clinician templates, scheduling and associated clerical workflows. Maintains close liaison to the Patient Engagement Center. Supports the maintenance of patient self-scheduling, working closely with practice leadership. Collaborates with technology and EMR operations colleagues to design decision trees, advanced clerical workflows, and other nuanced countermeasures. Participates in the development and design of access dashboards, clinician templates(s), redesign of sub-optimal workflows and the development of standard work. Uses creativity and problem-solving skills to discover and design solutions for a broad array of issues, from configurations improving efficiency and patient access to optimizations across the care continuum.\n  \n  \n**Job Duties**\n\n* Leads the execution of clinician template optimization. Acts as a SME on the functionality, maintenance, and support of EPIC templates.\n* Provides access best practice education.\n* Analyzes and tracks clinician template changes and utilization impact.\n* Manages patient self-scheduling operations and strategy.\n* Leads in delivery of communication plan and education of all stakeholders.\n* Creates and maintains documentation on template best practice workflows.\n* Analyzes workflows and offers suggestions/solutions. Understands integration with other applications and can offer feedback.\n* Participates in network access performance improvement programs.\n* Initiates and leads process using change management and process improvement strategies.\n* Coaches and educates multiple stakeholders on access and template best practices.\n\n  \n**Minimum Qualifications**\n\n* Bachelor\u2019s Degree\n* 5 years healthcare, registration, technology\n* Demonstrates astute critical thinking skills.\n* Proficient in EMR (EPIC) registrations, scheduling.\n* Epic Cadence Certification Required.\n\n  \n**Preferred Qualifications**\n\n* Master\u2019s Degree\n\n  \n**Additional Qualifications**  \n**Physical Demands**  \nLift and carry 25 lbs. frequent sitting/standing, frequent keyboard use, \\*patient care providers may be required to perform activities specific to their role including kneeling, bending, squatting and performing CPR.\n  \n  \nJob Description Disclaimer: This position description provides the major duties/responsibilities, requirements and working conditions for the position. It is intended to be an accurate reflection of the current position, however management reserves the right to revise or change as necessary to meet organizational needs. Other responsibilities may be assigned when circumstances require.\n\n**Work Shift**\n\nWorkday Day (United States of America)\n\n**Worker Sub Type**\n\nRegular\n\n**Employee Entity**\n\nLehigh Valley Physician Group - Lehigh\n\n**Primary Location Address**\n\n707 Hamilton Street, Allentown, Pennsylvania, United States of America\n\nNationally ranked, Jefferson, which is principally located in the greater Philadelphia region, Lehigh Valley and Northeastern Pennsylvania and southern New Jersey, is reimagining health care and higher education to create unparalleled value. Jefferson is more than 65,000 people strong, dedicated to providing the highest-quality, compassionate clinical care for patients; making our communities healthier and stronger; preparing tomorrow's professional leaders for 21st-century careers; and creating new knowledge through basic/programmatic, clinical and applied research. Thomas Jefferson University , home of Sidney Kimmel Medical College, Jefferson College of Nursing, and the Kanbar College of Design, Engineering and Commerce, dates back to 1824 and today comprises 10 colleges and three schools offering 200+ undergraduate and graduate programs to more than 8,300 students. Jefferson Health , nationally ranked as one of the top 15 not-for-profit health care systems in the country and the largest provider in the Philadelphia and Lehigh Valley areas, serves patients through millions of encounters each year at 32 hospitals campuses and more than 700 outpatient and urgent care locations throughout the region. Jefferson Health Plans is a not-for-profit managed health care organization providing a broad range of health coverage options in Pennsylvania and New Jersey for more than 35 years.\n\nJefferson is committed to providing equal educational and employment opportunities for all persons without regard to age, race, color, religion, creed, sexual orientation, gender, gender identity, marital status, pregnancy, national origin, ancestry, citizenship, military status, veteran status, handicap or disability or any other protected group or status.\n\n**Benefits**\n\nJefferson offers a comprehensive package of benefits for full-time and part-time colleagues, including medical (including prescription), supplemental insurance, dental, vision, life and AD&D insurance, short- and long-term disability, flexible spending accounts, retirement plans, tuition assistance, as well as voluntary benefits, which provide colleagues with access to group rates on insurance and discounts. Colleagues have access to tuition discounts at Thomas Jefferson University after one year of full time service or two years of part time service. All colleagues, including those who work less than part-time (including per diem colleagues, adjunct faculty, and Jeff Temps ), have access to medical (including prescription) insurance.",
-      "salary": "",
-      "match_score": 78,
-      "matched_terms": [
-        "associate",
-        "specialist",
-        "scheduling",
-        "patient access",
-        "documentation",
-        "operations"
-      ],
-      "queued_at": null
-    },
-    "63e7f4b89bd81b179b47": {
-      "id": "63e7f4b89bd81b179b47",
-      "title": "Graduate Medical Education Program Coordinator",
-      "company": "Thomas Jefferson University & Jefferson Health",
-      "location": "Allentown, PA, USA",
-      "category": "Reservations and Travel",
-      "site": "indeed",
-      "job_url": "https://www.indeed.com/viewjob?jk=0c909bd2ad3a852a",
-      "job_url_direct": "https://jeffersonhealth.wd5.myworkdayjobs.com/en-US/ThomasJeffersonExternal/job/Allentown-PA/Graduate-Medical-Education-Program-Coordinator_REQ-0044915",
-      "description": "**Number of Positions In Requisition**\n\n1&#xa;&#xa;\n\n**Job Details**\n\nCoordinates the day-to-day operations of medical residency and/or fellowship programs which include block scheduling, organizing recruitment, orchestrating the interview and the matching process, and maintaining accreditation.\n\n**Job Description**\n\n  \n**Summary**  \nCoordinates the day-to-day operations of medical residency and/or fellowship programs which include block scheduling, organizing recruitment, orchestrating the interview and the matching process, and maintaining accreditation.\n  \n  \n**Job Duties**\n\n* Counsels and advises medical residents/fellows in paperwork and medical education training issues.\n* Interprets program certification guidelines and identifies gaps in program operations for improvements.\n* Oversees the organization and execution of Graduate Medical Education (GME) program recruitment, interview, match, and orientation process.\n* Tracks, reports, and ensures compliance with procedures regarding duty hours, evaluations, licensing, moonlighting, annual contracts, and the initial and re-credentialing of trainees.\n* Manages the GME personnel database and ensures all data is up to date, including current and alumni house staff.\n* Manages the marketing function of the GME program(s), including the development and updates to web-site content, social media platforms, newsletters, and other recruitment program materials.\n* Evaluates house staff morale, keeps program administration abreast of changes, and responds to concerns.\n* Assesses overall training, identifies new ways to enhance trainee experience, and provides input and recommendations.\n* Produces and distributes annual rotation schedules and manages monthly changes for the GME programs.\n* Participates in the remediation process when there is non-compliance, and assists with determining trainees' ability to continue medical training.\n* Responsible for understanding and maintaining program finances and budgets.\n\n  \n**Minimum Qualifications**\n\n* High School Diploma/GED with 1 year experience in healthcare or educational setting or\n* Associate\u2019s Degree related field.\n* 1 year related experience.\n* Knowledge of program management methodologies and protocols.\n* Proficient in Microsoft Word, Microsoft Excel, and the internet.\n* Strong writing and editing skills.\n* Skill in collecting and analyzing complex data.\n\n  \n**Preferred Qualifications**\n\n* Bachelor\u2019s Degree related field.\n\n  \n**Physical Demands**  \nLift and carry 25 lbs. frequent sitting/standing, frequent keyboard use, \\*patient care providers may be required to perform activities specific to their role including kneeling, bending, squatting and performing CPR.\n  \n  \nJob Description Disclaimer: This position description provides the major duties/responsibilities, requirements and working conditions for the position. It is intended to be an accurate reflection of the current position, however management reserves the right to revise or change as necessary to meet organizational needs. Other responsibilities may be assigned when circumstances require.\n\n**Work Shift**\n\nWorkday Day (United States of America)\n\n**Worker Sub Type**\n\nRegular\n\n**Employee Entity**\n\nLehigh Valley Hospital\n\n**Primary Location Address**\n\n1200 S Cedar Crest Blvd, Allentown, Pennsylvania, United States of America\n\nNationally ranked, Jefferson, which is principally located in the greater Philadelphia region, Lehigh Valley and Northeastern Pennsylvania and southern New Jersey, is reimagining health care and higher education to create unparalleled value. Jefferson is more than 65,000 people strong, dedicated to providing the highest-quality, compassionate clinical care for patients; making our communities healthier and stronger; preparing tomorrow's professional leaders for 21st-century careers; and creating new knowledge through basic/programmatic, clinical and applied research. Thomas Jefferson University , home of Sidney Kimmel Medical College, Jefferson College of Nursing, and the Kanbar College of Design, Engineering and Commerce, dates back to 1824 and today comprises 10 colleges and three schools offering 200+ undergraduate and graduate programs to more than 8,300 students. Jefferson Health , nationally ranked as one of the top 15 not-for-profit health care systems in the country and the largest provider in the Philadelphia and Lehigh Valley areas, serves patients through millions of encounters each year at 32 hospitals campuses and more than 700 outpatient and urgent care locations throughout the region. Jefferson Health Plans is a not-for-profit managed health care organization providing a broad range of health coverage options in Pennsylvania and New Jersey for more than 35 years.\n\nJefferson is committed to providing equal educational and employment opportunities for all persons without regard to age, race, color, religion, creed, sexual orientation, gender, gender identity, marital status, pregnancy, national origin, ancestry, citizenship, military status, veteran status, handicap or disability or any other protected group or status.\n\n**Benefits**\n\nJefferson offers a comprehensive package of benefits for full-time and part-time colleagues, including medical (including prescription), supplemental insurance, dental, vision, life and AD&D insurance, short- and long-term disability, flexible spending accounts, retirement plans, tuition assistance, as well as voluntary benefits, which provide colleagues with access to group rates on insurance and discounts. Colleagues have access to tuition discounts at Thomas Jefferson University after one year of full time service or two years of part time service. All colleagues, including those who work less than part-time (including per diem colleagues, adjunct faculty, and Jeff Temps ), have access to medical (including prescription) insurance.",
-      "salary": "",
-      "match_score": 77,
-      "matched_terms": [
-        "associate",
-        "scheduling",
-        "coordinator",
-        "operations"
-      ],
-      "queued_at": null
-    },
-    "b07d728c03cc1361aeb1": {
-      "id": "b07d728c03cc1361aeb1",
-      "title": "Bilingual Operations Coordinator",
-      "company": "Kellermeyer Bergensons Services",
-      "location": "Philadelphia, PA, USA",
-      "category": "Reservations and Travel",
-      "site": "indeed",
-      "job_url": "https://www.indeed.com/viewjob?jk=13c5e24569ea5156",
-      "job_url_direct": "https://olivia.paradox.ai/co/KellermeyerBergensonsServices6/Job?job_id=P1-2486561-1&language_code=es&posting_type=1&source=indeed",
-      "description": "**Coordinador de Operaciones Biling\u00fce / Especialista en Apoyo de Operaciones**\n\nKellermeyer Bergensons Services (KBS) ofrece una vacante inmediata de tiempo completo y permanente para unirse a nuestro equipo de operaciones como **Especialista en Soporte de Operaciones.** Si te gusta trabajar en un entorno din\u00e1mico y contribuir a la seguridad laboral, este es el puesto ideal para ti.\n\nKellermeyer Bergensons Services (KBS) es el mayor proveedor privado de servicios de instalaciones en Norteam\u00e9rica, con m\u00e1s de **180 millones de metros cuadrados de espacio al d\u00eda** . Ayudamos a l\u00edderes de la industria en una amplia gama de sectores clave, como **el comercio minorista, la industria y la log\u00edstica, la salud, la educaci\u00f3n, la manufactura y m\u00e1s,** a mantener espacios limpios, eficientes y acogedores que favorezcan sus operaciones. A medida que continuamos creciendo, buscamos miembros de equipo dedicados, confiables y dispuestos a contribuir a una cultura basada en el respeto, la oportunidad y el orgullo por el servicio.\n\nHorario de trabajo: lunes a viernes\n\nTurnos disponibles:\n\nFlexible hours - full time\n\n19 per hr\n\nSalario inicial: $15 per hour\n\nComo **especialista en soporte de operaciones** , los siguientes deberes y responsabilidades ser\u00e1n parte de esta oportunidad, pero no se limitan a ellos:\n\n* Colaborar con el gerente del sitio para garantizar que se cumplan los niveles de personal y comunicar las necesidades de contrataci\u00f3n al equipo de adquisici\u00f3n de talentos de KBS.\n* Coordinar los esfuerzos de reclutamiento para el sitio designado para incluir la comunicaci\u00f3n con el equipo de TA de KBS\n* Ayudar al gerente del sitio con la incorporaci\u00f3n de nuevos empleados.\n* Ayudar a programar y facilitar las orientaciones.\n* Ayudar a facilitar programas de reconocimiento de empleados.\n* Actuar como punto de contacto para preguntas/inquietudes/problemas para facilitar la resoluci\u00f3n con los recursos adecuados dentro de KBS\n* Mantenimiento de los archivos de capacitaci\u00f3n y de los empleados supervisores\n* Ayudar al gerente del sitio a mantener el cumplimiento de todas las pol\u00edticas y procedimientos de la empresa.\n\n**Requisitos para nuestro Especialista en Soporte de Operaciones:**\n\n* **Debe ser biling\u00fce en espa\u00f1ol/ingl\u00e9s.**\n* Capacidad para leer e interpretar documentos tales como reglas de seguridad, instrucciones de operaci\u00f3n y mantenimiento, manuales de procedimientos y hojas/documentos de manejo seguro de productos qu\u00edmicos (generalmente en ingl\u00e9s; puede tenerlos en espa\u00f1ol cuando el estado lo requiera)\n* Fuertes habilidades organizativas y de comunicaci\u00f3n.\n* Navegaci\u00f3n e introducci\u00f3n de datos en una aplicaci\u00f3n basada en tableta\n* Capacidad para realizar m\u00faltiples tareas\n* Capacidad para priorizar adecuadamente\n* Capacidad para completar informes de rutina\n* KBS utiliza el software de control horario m\u00f3vil KBSPresence para registrar con precisi\u00f3n las horas de trabajo de los empleados, gestionar la asistencia, completar la capacitaci\u00f3n requerida y distribuir informaci\u00f3n laboral importante. Todos los empleados no exentos deben descargar y usar la aplicaci\u00f3n KBSPresence en sus dispositivos m\u00f3viles personales para registrar la entrada y salida de sus turnos y descansos. De acuerdo con la legislaci\u00f3n local aplicable, se ofrece un reembolso por el uso de tel\u00e9fonos celulares para apoyar el uso de dispositivos personales en tareas laborales.\n\n**\u00bfQu\u00e9 hay en esto para usted?**\n\nComo empleado de KBS a tiempo completo (m\u00e1s de 30 horas por semana), usted califica para recibir beneficios que incluyen cobertura m\u00e9dica, de medicamentos recetados, dental, de la vista y m\u00e1s.\n\n* Seguro m\u00e9dico limitado asequible (Coterie) que incluye acceso virtual a m\u00e9dicos certificados por la junta estadounidense que pueden consultar, diagnosticar y recetar medicamentos a trav\u00e9s de audio o video interactivo.\n* Seguro de vida\n* Seguro m\u00e9dico complementario (por ejemplo, accidentes)\n* Plan 401k con aportaci\u00f3n equivalente\n* Tiempo libre remunerado y no remunerado\n* Pago R\u00e1pido: beneficio voluntario ofrecido a empleados de KBS, tanto a tiempo completo como a tiempo parcial, que reciben su pago por hora mediante dep\u00f3sito directo. El Pago R\u00e1pido permite a los empleados acceder a una parte de su salario antes del pr\u00f3ximo d\u00eda de pago programado.\n* Seguro para mascotas\n* Programa de descuentos PerkSpot: descuentos en viajes, gimnasios, tel\u00e9fonos celulares, restaurantes, autom\u00f3viles, ropa y productos electr\u00f3nicos.\n* El Pago Progresivo est\u00e1 disponible en algunas ubicaciones, aunque no se ofrece en todas. Los empleados recibir\u00e1n un aumento de $0.50 despu\u00e9s de los primeros 90 d\u00edas y otro de $0.30 despu\u00e9s de completar 180 d\u00edas. Consulte hoy mismo si est\u00e1 disponible para usted.\n\nKBS considera a todos los solicitantes de empleo sin importar su raza, color, religi\u00f3n, g\u00e9nero, orientaci\u00f3n sexual, origen nacional, edad, discapacidad, identidad y expresi\u00f3n de g\u00e9nero, estado civil o militar, ni su pertenencia a cualquier grupo o clase protegido por la legislaci\u00f3n federal, estatal o local aplicable. KBS tambi\u00e9n ofrece adaptaciones razonables a personas con discapacidad que cumplan los requisitos, de conformidad con la Ley de Estadounidenses con Discapacidades (ADA) y las leyes estatales y locales aplicables.\n\n##### ***We participate in the E-Verify program administered by the U.S. Department of Homeland Security***",
-      "salary": "\ud83d\udcb0 15.0\u201318.08 USD/hourly",
-      "match_score": 76,
-      "matched_terms": [
-        "specialist",
-        "coordinator",
-        "operations",
-        "pay \u2265 $16/hr"
-      ],
-      "queued_at": null
-    },
-    "02ce4ac66fd07d9d507e": {
-      "id": "02ce4ac66fd07d9d507e",
-      "title": "Activation Center Recruiting Process Operations Specialist - Senior Associate 1 - EY GDS",
-      "company": "EY",
-      "location": "Buenos Aires, Buenos Aires Province, Argentina",
-      "category": "Workforce and Recruiting",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4488951405",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 76,
-      "matched_terms": [
-        "associate",
-        "specialist",
-        "recruiting",
-        "operations"
-      ],
-      "queued_at": null
-    },
-    "b9961671379169dfcd67": {
-      "id": "b9961671379169dfcd67",
-      "title": "Caregiver Recruiter & Staffing Coordinator \u2013 Marietta, GA (Full-Time)",
-      "company": "Sharp Home Care",
-      "location": "Marietta, GA, USA",
-      "category": "Workforce and Recruiting",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4506663294",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 72,
-      "matched_terms": [
-        "coordinator",
-        "recruiter",
-        "staffing"
-      ],
-      "queued_at": null
-    },
-    "27205287be384c4fb967": {
-      "id": "27205287be384c4fb967",
-      "title": "Recruiting Operations Coordinator",
-      "company": "Navokaar",
-      "location": "USA",
-      "category": "Workforce and Recruiting",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4506652278",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 68,
-      "matched_terms": [
-        "coordinator",
-        "recruiting",
-        "operations"
-      ],
-      "queued_at": null
-    },
-    "2db424575ac10a75a4b1": {
-      "id": "2db424575ac10a75a4b1",
-      "title": "Recruiting Operations Coordinator",
-      "company": "Torentify",
-      "location": "USA",
-      "category": "Workforce and Recruiting",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4506655017",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 68,
-      "matched_terms": [
-        "coordinator",
-        "recruiting",
-        "operations"
-      ],
-      "queued_at": null
-    },
-    "0ec97773ee1b03059278": {
-      "id": "0ec97773ee1b03059278",
-      "title": "Recruiting and Onboarding Specialist",
-      "company": "Remote Hunter",
-      "location": "USA",
-      "category": "Workforce and Recruiting",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4505533090",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 67,
-      "matched_terms": [
-        "specialist",
-        "recruiting",
-        "remote"
-      ],
-      "queued_at": null
-    },
-    "10aa64e7cf1d5f85cafc": {
-      "id": "10aa64e7cf1d5f85cafc",
-      "title": "Operations Coordinator - MOOV - Remote - Nationwide",
-      "company": "Remote Hunter",
-      "location": "USA",
-      "category": "Workforce and Recruiting",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4505529275",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 67,
-      "matched_terms": [
-        "coordinator",
-        "remote",
-        "operations"
-      ],
-      "queued_at": null
-    },
-    "595654f35dfea50c8687": {
-      "id": "595654f35dfea50c8687",
-      "title": "Staffing Coordinator",
-      "company": "Jefferson Health",
-      "location": "Allentown, PA, USA",
-      "category": "Workforce and Recruiting",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4505518538",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 66,
-      "matched_terms": [
-        "coordinator",
-        "staffing"
-      ],
-      "queued_at": null
-    },
-    "42eb58806bd6491c3809": {
-      "id": "42eb58806bd6491c3809",
-      "title": "Eyewear Customer Service/Sales Advisor Part Time",
-      "company": "MyEyeDr.",
-      "location": "Downingtown, PA, USA",
-      "category": "Reservations and Travel",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4465116767",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 66,
-      "matched_terms": [
-        "customer service"
-      ],
-      "queued_at": null
-    },
-    "e6e48eb1ab2c3ef7f7d8": {
-      "id": "e6e48eb1ab2c3ef7f7d8",
-      "title": "Recruiting Coordinator",
-      "company": "Bain & Company",
-      "location": "Los Angeles, CA, USA",
-      "category": "Workforce and Recruiting",
-      "site": "linkedin",
-      "job_url": "https://www.linkedin.com/jobs/view/4497348857",
-      "job_url_direct": "",
-      "description": "",
-      "salary": "",
-      "match_score": 65,
-      "matched_terms": [
-        "coordinator",
-        "recruiting"
-      ],
-      "queued_at": null
-    },
-    "1b064fdb8a3856044369": {
-      "id": "1b064fdb8a3856044369",
-      "title": "Part-Time AI Program & Member Services Coordinator",
-      "company": "The International Mindfulness Teacher's Association",
-      "location": "Remote, USA",
-      "category": "Reservations and Travel",
-      "site": "indeed",
-      "job_url": "https://www.indeed.com/viewjob?jk=9be2d8b2ac0d0ae9",
-      "job_url_direct": "",
-      "description": "**Position Summary**\n\nIMTA is seeking a proactive, AI-Native, detail-oriented Part-time Program Coordinator to serve as the organization's primary point of contact and customer support. This individual will manage day-to-day program operations, provide excellent and timely customer service, and oversee diverse AI automated systems and workflows.\n\n**Key Responsibilities**\n\n**Membership & Credentialing**\n\n* Serve as IMTA's primary customer contact.\n* Supervise and monitor the work of a team of AI agents executing normal business operations, and troubleshoot when necessary.\n* Review new and renewal applications and process them for review by the Credentialing Committee.\n* Generate certificates and credentials.\n* Invoice members, manage payments and issue refunds.\n\n**Marketing and Engagement**\n\n* Ensure consistent social media presence for IMTA using AI\n* Support website upkeep and functionality, including publishing blog posts and member resources.\n* Coordinate and support the admin and technology for webinars and other virtual community events.\n\n**Qualifications**\n\n* Strong attention to detail and fluency in AI.\n* Experience in customer service, community engagement or association management.\n* Familiarity with membership, credentialing, or accreditation processes (preferred).\n* Strong written communication skills, with comfort producing public-facing content (email, social media, blog/website).\n* Ability to work independently while meeting deadlines and providing excellent customer service.\n* Demonstrated discretion in handling confidential and sensitive personal data.\n* A personal meditation practice and knowledge of mindfulness is preferred, but not required.\n\n**Preferred Criteria:**  \nProficiency with any or all of the following:\n\n* Familiarity with AI agents and automation\n* Google Workspace\n* Mailchimp\n* Association Management System (AMS)\n* LinkedIn\n* Facebook\n* Microsoft Office\n\nPay: $40.00 per hour\n\nExpected hours: 15.0 per week\n\nWork Location: Remote",
-      "salary": "\ud83d\udcb0 40.0\u201340.0 USD/hourly",
-      "match_score": 99,
-      "matched_terms": [
-        "customer service",
-        "customer support",
-        "coordinator",
-        "remote",
-        "operations",
-        "pay \u2265 $16/hr"
-      ],
-      "queued_at": null
-    },
-    "77899619ee9494c7905c": {
-      "id": "77899619ee9494c7905c",
-      "title": "GSA Program Vehicle Specialist",
-      "company": "RB GLOBAL",
-      "location": "Elkton, MD, USA",
-      "category": "Digital and Content Operations",
-      "site": "indeed",
-      "job_url": "https://www.indeed.com/viewjob?jk=da4ba1d35a0729e8",
-      "job_url_direct": "https://fa-exew-saasfaprod1.fa.ocs.oraclecloud.com:443/hcmUI/CandidateExperience/en/job/12785",
-      "description": "The Government Services Administration (GSA) Vehicle Program Specialist is responsible for managing all operational activities related to the GSA vehicle program at assigned branch locations. This position ensures that GSA vehicles are received, inspected, and prepared for sell in accordance with GSA and company compliance standards. This role requires broad operational knowledge, strong customer service skills, and the ability to work independently with limited supervision. The position acts as the primary point of contact for GSA representatives, coordinating vehicle logistics, scheduling maintenance and inspections, and ensuring timely, accurate processing of all GSA-related inventory and documentation.\n\n**About the team - Yard Operations**\n\nWe conduct hundreds of live auctions each year around the world. It takes a hardworking team of energetic people in a wide variety of full-time and part-time roles to conduct a successful multi-million dollar auction \u2013 from equipment inspectors, yard managers and operators to administrative staff and customer service representatives.\n\n* GSA Vehicle Logistics: Manage daily operations for all incoming and outgoing GSA vehicles. Perform detailed vehicle inspections following GSA standards and ensure documentation accuracy. Oversee marshalling of new vehicles and trade-ins, ensuring all units meet readiness throughout the sale process.\n* Maintenance and Diagnostics Oversight: Evaluate vehicle condition and coordinate required services, including oil changes, diagnostic checks, and body work. Drive or arrange transport of vehicles to external service providers and verify completion of repairs. Conduct safe road tests at various speeds to confirm operational readiness.\n* Customer and Government Partner Relations: Serve as the branch\u2019s primary contact for GSA representatives, providing timely updates and professional communication via email, phone, and in person. Respond to inquiries, resolve issues, and ensure all customer interactions reflect RB\u2019s commitment to service and integrity.\n* Compliance and Documentation: Complete and maintain all GSA records, inspection reports, and transactional documentation in compliance with contractual and regulatory standards. Safeguard all government and company information with strict adherence to confidentiality policies. Ensure all procedures align with IAA, DOT, and GSA operational and safety requirements.\n* Operational Excellence and Safety: Promote and follow all company safety policies, ensuring proper use of PPE and adherence to yard safety protocols. Remain alert to hazards associated with vehicle operation, heavy equipment, and yard activity. Maintain cleanliness and organization within the workspace, ensuring a professional presentation for visiting partners and employees.\n* BOA Support: As needed, perform general branch support activities including: Vehicle check-in and documentation for non-GSA inventory; Data entry and record management for auction preparation; Assisting customers, towers, or partners visiting the branch; Moving, detailing, and organizing vehicles within the yard; Supporting office and administrative tasks; Collaborate with branch leadership to ensure all operational needs are met.\n\n* Strong mechanical aptitude and ability to identify and coordinate repair or diagnostic needs\n* Excellent organizational and time management skills with attention to detail\n* Professional written and verbal communication skills, with proven customer service experience\n* Proficiency in MS Office and familiarity with digital inspection and recordkeeping tools\n* Ability to work independently with limited supervision, exercising sound judgement in daily decision-making\n* Ability to work indoors and outdoors in all weather conditions\n* Strong understanding of vehicle title processes and auction operations\n* Experience supporting government contracts, GSA programs, or fleet marshalling operations\n\nIAA Holdings, LLC (IAA)\n\nIAA Holdings, LLC (IAA), a Ritchie Bros. Auctioneers company (NYSE: RBA) and (TSX: RBA), is a trusted global marketplace for insights, services, and transaction solutions for commercial assets and vehicles. Leveraging leading-edge technology and focusing on innovation, IAA\u2019s unique platform facilitates the marketing and sale of total-loss, damaged and low-value vehicles. IAA serves a global buyer base \u2013 located throughout over 170 countries \u2013 and a full spectrum of sellers, including insurers, dealerships, fleet lease and rental car companies, and charitable organizations. Buyers have access to multiple digital bidding and buying channels, innovative vehicle merchandising, and efficient evaluation services, enhancing the overall purchasing experience. IAA offers sellers a comprehensive suite of services aimed at maximizing vehicle value, reducing administrative costs, shortening selling cycle time and delivering the highest economic returns.\n\n  \n\nRB Global full-time employees are offered medical, dental, vision, and basic life insurances. Employees are able to enroll in our company\u2019s 401k plan and RB Global will match 100% for the first 4% contributed. Employees will also receive 15 days of PTO each year.",
-      "salary": "\ud83d\udcb0 21.19\u201326.48 USD/hourly",
-      "match_score": 99,
-      "matched_terms": [
-        "customer service",
-        "representative",
-        "associate",
-        "specialist",
-        "scheduling",
-        "data entry",
-        "administrative"
-      ],
-      "queued_at": null
-    },
-    "5da88705875357faa015": {
-      "id": "5da88705875357faa015",
-      "title": "Administrative and Operations Coordinator (AOC)",
-      "company": "Women in Ophthalmology (WIO)",
-      "location": "Remote, USA",
-      "category": "Reservations and Travel",
-      "site": "indeed",
-      "job_url": "https://www.indeed.com/viewjob?jk=8ef2c6e12eb0458b",
-      "job_url_direct": "",
-      "description": "Administrative and Operations Coordinator (AOC)  \nWomen in Ophthalmology (WIO)  \nFull-Time W2 Employee | Fully Remote (United States)  \nCompensation: $70,000\u2013$80,000 per year  \nBenefits: 401(k) with employer match\n\nPosition Overview  \nWomen in Ophthalmology (WIO) is seeking a detail-oriented, proactive Administrative and Operations Coordinator (AOC) to provide operational, administrative, and logistical support to the Executive Director, Board leadership, and WIO committees. Working under the direct guidance and oversight of the Executive Director, this role assists in executing day-to-day organizational workflows, maintaining administrative consistency, coordinating event logistics, and supporting member and sponsor operational needs.\n\nKey Responsibilities\n\n1. Operations & Organizational Support  \n- Assist the Executive Director with tracking organizational priorities, deadlines, and operational deliverables.  \n- Coordinate routine workflows between leadership, committee chairs, vendors, and external partners.  \n- Maintain central administrative systems, operational checklists, document archives, and standard templates to ensure organizational continuity.  \n- Provide logistical tracking and administrative follow-up on active projects and workstreams as directed.  \n- Review AffiniPay reports weekly to verify deposits and work with the Executive Director to cross-reference amounts outside of membership revenue.  \n- Daily Operational Checklist: Review, update, and complete the operational checklist assigned by the Executive Director each business day. Maintain accurate completion records and proactively communicate outstanding items, anticipated delays, or issues requiring assistance.  \n- Weekly Operations Report: Submit a written report to the Executive Director by 12:00 PM Central Time every Friday, documenting completed tasks, ongoing projects, outstanding items, and upcoming priorities to support the Executive Director's weekly Board update.\n\n2. Board & Governance Support  \n- Prepare agendas, slide decks, and board materials, and assist with meeting logistics under the direction of the Executive Director and committee members.  \n- Record, organize, and archive meeting minutes, governance documents, and action-item tracking lists.  \n- Support communication flow between Board leadership, Executive Committee, and committee chairs.  \n- Schedule, coordinate, and provide technical support for virtual committee meetings.  \n- Assist with governance timelines, elections, and policy-document updates.  \n- Meeting & Calendar Coordination: Maintain accurate organizational calendars and meeting invitations, verifying dates, times, time zones, and participant details.  \n- Maintain the master committee roster, including chairs, members, terms, and contact information.\n\n3. Summer Symposium & Event Logistics Support  \n- Provide operational and logistical support for the annual WIO Summer Symposium and other WIO events as directed by the Executive Director.  \n- Provide support on specific assigned tasks for the contracted event planner.  \n- Assist with web-ready agenda updates, speaker confirmations, and session detail updates.  \n- Serve as primary operational coordinator for skills labs, including organizing logistics with program leads and industry partners and coordinating on-site setup, execution, and breakdown under Executive Director oversight.\n\n4. Sponsorship & Exhibitor Support Operations  \n- Distribute standard Letters of Request (LORs) and invoicing support documents, and prepare documents for Executive Director signature.  \n- Support proper documentation and administrative separation between educational grants, commercial support, and social event sponsorships.\n\n5. Membership Operations & Database Support  \n- Process membership renewals, administrative inquiries, and database updates in YourMembership.  \n- Generate basic membership rosters, category reports, and renewal status updates for leadership review.  \n- Assist with membership communications and onboarding workflows.  \n- Provide administrative support for scholarship applications, award submissions, and mentorship program tracking.  \n- Coordinate WIO webinars, including the Clinical Trials Training (CTT) series: speaker scheduling, registration, Zoom setup, and recordings.  \n- Maintain the Speakers Bureau, including speaker profiles and registration updates.  \n- Order awards and award checks, and process award recipients' travel reimbursements as approved by the Executive Director.\n\n6. Communications & Platform Support  \n- Format and schedule approved e-blasts and member communications.  \n- Assist with social media post scheduling and website updates under approved branding guidelines.  \n- Conduct weekly website reviews for accuracy, outdated information, and updates needed after events, leadership changes, and other milestones.  \n- Coordinate with external technology platforms, designers, and printers as directed by the Executive Director.  \n- Maintain the communications calendar and send reminders for key organizational deadlines at least one week in advance.\n\n7. Additional Duties & Assigned Projects  \n- Perform other administrative, operational, and organizational duties as assigned by the Executive Director to support WIO's evolving needs and priorities.\n\nQualifications & Expectations  \n- Strong organizational, time-management, and administrative skills.  \n- Experience in association management, event-planning support, or operational coordination.  \n- Proficiency with Google Workspace, association management software (such as YourMembership), and email/communications platforms.  \n- Excellent written and verbal communication skills with a professional demeanor.  \n- Professional communication and member service across members, Board leadership, committee chairs, industry partners, and vendors.  \n- Accountability and follow-through: complete work within agreed deadlines, promptly flag delays, and communicate progress proactively.  \n- Ability to work collaboratively under the Executive Director's direct supervision.\n\nWork Details  \n- Compensation: $70,000\u2013$80,000 per year (Full-Time W2 Employee)  \n- Benefits: 401(k) with employer match  \n- Location: Fully remote within the United States  \n- Schedule: Monday through Friday during core business hours (Central Time) as set by the Executive Director, with occasional evening webinar assistance when requested.  \n- Travel: On-site at the WIO Summer Symposium each August, and at other WIO events as requested.  \n- Performance Review: 90-day review after start date, followed by annual reviews.\n\nHow to Apply  \nApply directly through this job board, or email your resume to bjones@wioonline.org or info@wioonline.org.\n\nPay: $70,000.00 - $80,000.00 per year\n\nBenefits:\n\n* 401(k)\n* 401(k) matching\n\nWork Location: Remote",
-      "salary": "\ud83d\udcb0 70000.0\u201380000.0 USD/yearly",
-      "match_score": 93,
-      "matched_terms": [
-        "scheduling",
-        "administrative",
-        "coordinator",
-        "documentation",
-        "remote",
-        "operations",
-        "pay \u2265 $16/hr"
-      ],
-      "queued_at": null
-    },
-    "81b7b436551fe71b5046": {
-      "id": "81b7b436551fe71b5046",
-      "title": "Customer Service Process Lead",
-      "company": "GE HealthCare",
-      "location": "Remote, USA",
-      "category": "Reservations and Travel",
-      "site": "indeed",
-      "job_url": "https://www.indeed.com/viewjob?jk=e939d9d3cca4ec29",
-      "job_url_direct": "https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4051276EXTERNALENGLOBAL/Customer-Service-Process-Lead?utm_source=indeed&utm_medium=phenom-feeds",
-      "description": "**Job Description Summary**\n===========================\n\nThe Customer Service Process Lead is responsible for leading day-to-day operations of the escalations support team and managing elevated customer issues. Acting as a key point of leadership and escalation, this role ensures accurate documentation, timely communication, and adherence to regulatory and company standards. This role guides and develops team members, partners with internal teams to resolve issues efficiently, coordinates special programs and requests, and drives continuous improvement in customer service and operational processes.\n\n**Job Description**\n===================\n\n**Expected Outcomes:**\n\n  \n\n* Support a team of Customer Service Specialists to deliver professional, responsive service to healthcare providers, imaging clinics, pharmacy and internal stakeholders, particularly in escalated or high-priority situations.\n* Oversee the intake, documentation, and tracking of escalated cases, ensuring accuracy and completeness of all case details.\n* Ensure team coverage and support for all Radiopharma customer inquiry types across phone, email, and web portals.\n* Direct the coordination of timely resolution of issues related to radiopharmaceutical orders, delivery timing, and service disruptions.\n* Serve as the primary escalation point for the team, ensuring clear communication and appropriate follow-up on complex or sensitive customer inquiries.\n* Maintain strong knowledge of products, services, and workflows, and serve as a subject matter expert to support accurate issue resolution in a healthcare setting.\n* Lead onboarding and ongoing training for new and existing team members on operational processes and workflows.\n* Collaborate closely with cross-functional teams (Supply Chain, Logistics, Sales) to address service issues and minimize impact on patient care.\n* Ensure updates are communicated clearly to customers and internal stakeholders, maintaining transparency and alignment throughout the resolution process.\n* Ensure all team interactions and documentation comply with SOPs and company policies.\n* Partner with the Customer Service Manager to identify recurring issues, analyze escalation trends, and report on team performance and key metrics.\n* Lead continuous improvement efforts by driving documentation updates, SOP enhancements, and service initiatives.\n* Manage work assignments, priorities, and schedules to meet service levels, and provide regular feedback and coaching to team members.\n* Ensure accuracy and completeness of all case documentation and communications by conducting regular quality checks on team work.\n* Escalate issues appropriately when patient care, compliance, or service levels are at risk.\n\n**Critical Experiences Required:**\n\n  \n\n* Demonstrated experience in customer service or customer-facing roles, including experience leading, mentoring, or training others (formal or informal team lead experience preferred).\n* Experience in healthcare, pharmaceutical, or other regulated environments preferred.\n* Demonstrated follow-through with customer inquiries, both internally and externally.\n* Strong critical thinking and decision-making skills; able to assess situations, gather information, and drive timely resolution of issues.\n* Experience using CRM or case management tools (e.g., SFDC, SAP, or similar systems).\n* Ability to manage multiple tasks and priorities for self and team in a fast-paced, time-sensitive environment.\n* Strong written and verbal communication skills, with the ability to interact professionally with healthcare customers, internal teams, and leadership.\n* High level of attention to detail and accuracy in documentation.\n* Competency with MS Office (Word, Excel, PowerPoint).\n* Experience working cross-functionally to drive service outcomes.\n* Ability to remain calm and effective under pressure, and to guide a team through urgent or sensitive customer concerns.\n\n#LI-Dn1\n\nWe will not sponsor individuals for employment visas, now or in the future, for this job opening. For U.S. based positions only, the pay range for this position is $74,400.00-$111,600.00 Annual. It is not typical for an individual to be hired at or near the top of the pay range and compensation decisions are dependent on the facts and circumstances of each case. The specific compensation offered to a candidate may be influenced by a variety of factors including skills, qualifications, experience and location. In addition, this position may also be eligible to earn performance based incentive compensation, which may include cash bonus(es) and/or long term incentives (LTI). GE HealthCare offers a competitive benefits package, including not but limited to medical, dental, vision, paid time off, a 401(k) plan with employee and company contribution opportunities, life, disability, and accident insurance, and tuition reimbursement.\n\n**Additional Information**\n==========================\n\nGE HealthCare offers a great work environment, professional development, challenging careers, and competitive compensation. GE HealthCare is an Equal Opportunity Employer. Employment decisions are made without regard to race, color, religion, national or ethnic origin, sex, sexual orientation, gender identity or expression, age, disability, protected veteran status or other characteristics protected by law.\n\nGE HealthCare will only employ those who are legally authorized to work in the United States for this opening. Any offer of employment is conditioned upon the successful completion of a drug screen (as applicable).\n\nWhile GE HealthCare does not currently require U.S. employees to be vaccinated against COVID-19, some GE HealthCare customers have vaccination mandates that may apply to certain GE HealthCare employees.\n\n**Relocation Assistance Provided:** No\n\nApplication Deadline: January 01, 2027",
-      "salary": "\ud83d\udcb0 74400.0\u2013111600.0 USD/yearly",
-      "match_score": 92,
-      "matched_terms": [
-        "customer service",
-        "specialist",
-        "documentation",
-        "remote",
-        "operations",
-        "pay \u2265 $16/hr"
-      ],
-      "queued_at": null
-    },
-    "b17984a45fb761d36afa": {
-      "id": "b17984a45fb761d36afa",
-      "title": "Supervisor- Inpatient Coding, Remote",
-      "company": "UofL Health",
-      "location": "Louisville, KY, USA",
-      "category": "Reservations and Travel",
-      "site": "indeed",
-      "job_url": "https://www.indeed.com/viewjob?jk=00842acd674b2870",
-      "job_url_direct": "https://uoflhealth.wd1.myworkdayjobs.com/en-US/UofLHealthCareers/job/Work-from-Home---KY/Supervisor--Inpatient-Coding--Remote_JR2026-116167",
-      "description": "**Primary Location:**\n=====================\n\nAmbulatory Care Building - UMC\n\n**Address:**\n============\n\n550 South Jackson St.&#xa;Louisville, KY 40202&#xa;\n\n**Shift:**\n==========\n\nMonday-Saturday 8a-8p, Sunday 8a-6p (United States of America)\n\n**Job Description Summary:**\n============================\n\nThe Inpatient Coding Supervisor responsible for supervisory direction, organizing and coordinating the daily operations of the HIM Inpatient Coding Team in collaboration with the Inpatient Coding Manager to ensure consistent productivity and efficient operations. Serves as a subject matter expert (SME) and resource to internal departments in the areas of inpatient coding compliance, coding accuracy and integrity and chart analysis. Evaluates and takes corrective action when warranted, monitors and assigns tasks and facilitates staff training and development. Monitors productivity and ensure compliance with inpatient coding job competencies. Oversees all functions of daily inpatient and observation coding operations as needed to assure efficient workflow and timely resolution coding issues. Supervises inpatient and observation coders and other assigned staff; facilitates on-the-job training; assists Inpatient Coding Manager with development and implementation coding policies and procedures. Coordinates and organizes all inpatient coding operational functions including monthly and annual coding audits, staffing, performance evaluations, staff development, regulatory compliance, productivity monitoring, and coding quality. Supports CDI team by identifying potential gaps in clinical documentation for inpatients that could impact reimbursement and payer population. Actively participates in department and hospital performance initiatives when needed to ensure UofL success\n\n**Job Description:**\n====================\n\n* Create audit processes for coding procedures and job competencies for coding staff.\n* Supervises workflow to ensure timely bill submission, as well as, individual coder work assignment in various record categories to balance productivity with coder skill development and individual competence. Monitors coders productivity and accuracy based on set standards.\n* Review DRG Mismatch between Clinical Documentation Improvement (CDI)team and coders\n* Monitor staff performance, assist Coding Manager with performance evaluations and make recommendations regarding disciplinary action\n* Assesses, evaluates and addresses daily workload and queues; adjusts work schedules daily to meet the workload demands of the department\n* Analyzes productivity of medical coders\n* Responsible for quality monitoring activities including identifying areas of improvement and plan the implementation of improvement areas.\n* Maintains current knowledge base related to review processes and professional practices related to the review processes; function as the initial resource to medical coders regarding all review process questions and/or concerns.\n* Functions as provider\u2019s liaison and contact/resource person for providing customer service issues and problem resolution related to coding\n* Ensures that all coders maintain 95 or greater coding accuracy and consistently meet daily productivity standard.\n* Other duties as assigned.\n\n**MINIMUM EDUCATION & EXPERIENCE**\n\n* Associates or bachelor\u2019s degree in HIM required.\n* Previous experience with 3M HDM/Encoder software required.\n* Minimum of 2 years supervisory experience in inpatient coding required.\n* RHIA, RHIT, and/or CCS, CIC or CPC-H certified coding credential required.\n* Prior experience with Cerner PowerChart and 3M 360 Computer-Assisted Coding preferred.\n* 5 years progressive on-the-job inpatient coding experience coding in a hospital setting required.\n\n**KNOWLEDGE, SKILLS, & ABILITIES**\n\n* Knowledge of medical terminology.\n* Strong time management and critical thinking skills.\n* Completes other assigned duties as directed by management.\n* Experience with HIM systems, computers and various office equipment.\n* Strong written and verbal communication skills and attention to detail and quality.\n* Demonstrate excellent organizational, computer, written and oral communication skills.\n* Abide by the AHIMA Standards of Ethical Coding and adheres to Official Coding Guidelines AHA Coding Clinic and HIM Coding Policies.\n* Utilize technical coding principals and MS-DRG reimbursement expertise to assign appropriate ICD-10-CM and/or ICD-10-PCS diagnoses and procedures.\n* Work collaboratively with HIM Staff and Clinical Documentation Improvement Specialists (CDIS) to ensure the most accurate and complete documentation to support accurate coding/billing.\n* Identify non-payment conditions or hospital-acquired conditions (HACs) and when required, report through established procedures.\n* Resolve all coding edits and error reports associated with the coding and billing process, identify and report coding error trends, and, when necessary, assist in design and implementation of workflow changes to improve coding outcomes, reduce billing errors and denials prevention.\n\n**Additional Job Description:**\n===============================",
-      "salary": "",
-      "match_score": 90,
-      "matched_terms": [
-        "customer service",
-        "associate",
-        "specialist",
-        "staffing",
-        "documentation",
-        "remote",
-        "operations"
-      ],
-      "queued_at": null
-    },
     "dce888fe8730c3371e66": {
       "id": "dce888fe8730c3371e66",
       "title": "Business Operations Administrator",
@@ -5436,6 +5073,360 @@
         "specialist",
         "remote",
         "pay \u2265 $16/hr"
+      ],
+      "queued_at": null
+    },
+    "b9147936ebf343954e31": {
+      "id": "b9147936ebf343954e31",
+      "title": "Education Operations Coordinator",
+      "company": "Einstein Tutoring",
+      "location": "Remote, USA",
+      "category": "Workforce and Recruiting",
+      "site": "indeed",
+      "job_url": "https://www.indeed.com/viewjob?jk=ad7b60b5dacb80bd",
+      "job_url_direct": "",
+      "description": "About Einstein Tutoring\n\nEinstein Tutoring partners with public school districts and educational institutions to provide individualized K\u201312 academic support, homebound and hospital instruction, special education support, and virtual and in-person tutoring services.\n\nAs we continue to expand, we are seeking an experienced, highly organized, technologically proficient Education Operations Coordinator to oversee the daily operations of our tutoring programs.\n\nPosition Overview\n\nThe Education Operations Coordinator will be responsible for coordinating student assignments, managing tutor schedules, monitoring staff accountability, maintaining operational records, and ensuring the consistent delivery of educational services.\n\nThe ideal candidate is proactive, resourceful, detail-oriented, and capable of independently managing multiple priorities in a fast-paced environment with minimal supervision.\n\n**This is not an entry-level administrative position. Prior professional experience within a K\u201312 school district, educational services organization, or educational staffing company is required.**\n\nKey Responsibilities\n\nScheduling and Tutor Coordination\n\n* Manage tutor assignments based on student needs, staff qualifications, and availability.\n* Coordinate and maintain recurring tutoring schedules.\n* Manage cancellations, scheduling conflicts, and tutor replacements.\n* Track incoming student referrals from intake through service initiation.\n* Ensure tutoring services remain within district-authorized hours and approved schedules.\n\nStaff Accountability and Performance Monitoring\n\n* Monitor staff attendance, punctuality, and session completion through Connecteam.\n* Identify and promptly address missed sessions, late arrivals, and timekeeping discrepancies.\n* Ensure tutors complete required session notes and documentation.\n* Monitor staff compliance with company policies and procedures.\n* Proactively identify operational concerns before they escalate.\n\nSchool District and Family Communication\n\n* Serve as an operational point of contact for school district personnel, families, and tutors.\n* Communicate professionally regarding scheduling, service initiation, and operational updates.\n* Follow up on outstanding instructional materials and student documentation.\n* Maintain strict confidentiality when handling sensitive student information.\n\nData Management and Technology\n\n* Maintain accurate student, tutor, and scheduling records across company platforms.\n* Collect, organize, and analyze operational data.\n* Coordinate the collection of documentation for monthly student progress reports.\n* Review timekeeping records to support accurate payroll and invoicing.\n* Identify opportunities to automate administrative workflows and improve operational efficiency.\n* Prepare regular operational reports for leadership.\n\nRequired Qualifications (Non-Negotiable)\n\n* Bachelor's degree in Education, Business Administration, Management, or a related field.\n* Minimum of 5 **years of professional experience** in K\u201312 school district administration, educational operations, educational staffing, or academic program coordination.\n* Minimum of **2 years of experience** managing staff schedules, personnel assignments, or multi-student educational programs.\n* Demonstrated experience communicating with school administrators, educators, and families.\n* Working knowledge of IEPs, Section 504 plans, special education services, and homebound instruction.\n* Advanced proficiency in Microsoft Excel and/or Google Sheets, including formulas, filtering, data validation, and reporting.\n* Experience utilizing workforce management, scheduling, CRM, or student information platforms.\n* Exceptional written and verbal communication skills.\n* Demonstrated ability to independently prioritize tasks, resolve problems, and meet deadlines.\n* Availability to work full-time during Eastern Time business hours.\n\n**Candidates who do not meet the minimum experience requirements will not be considered. Teaching or tutoring experience alone does not satisfy the educational operations experience requirement.**\n\nPreferred Qualifications\n\n* Five or more years of educational operations experience.\n* Previous experience working directly with public school districts or special education departments.\n* Experience with Connecteam or comparable workforce management platforms.\n* Experience monitoring staff performance and service delivery.\n* Familiarity with workflow automation and AI-powered productivity tools.\n* Experience working in a fully remote professional environment.\n\nWhat We Are Looking For\n\n* Someone who anticipates problems rather than waits for instructions.\n* Someone who takes ownership and follows through on responsibilities.\n* Someone comfortable holding staff accountable while maintaining professional relationships.\n* Someone who can quickly learn new technologies and improve existing processes.\n* Someone who can operate independently without continuous oversight.\n\nApplication Requirements\n\nApplicants must submit an updated r\u00e9sum\u00e9 clearly demonstrating relevant educational operations, scheduling, and technology experience.\n\nQualified candidates may be required to complete a practical assessment evaluating scheduling\n\nPay: $24.00 - $30.00 per hour\n\nExpected hours: 20.0 \u2013 40.0 per week\n\nLanguage:\n\n* English (Required)\n\nWork Location: Remote",
+      "salary": "\ud83d\udcb0 24.0\u201330.0 USD/hourly",
+      "match_score": 99,
+      "matched_terms": [
+        "scheduling",
+        "administrative",
+        "coordinator",
+        "staffing",
+        "documentation",
+        "remote",
+        "operations"
+      ],
+      "queued_at": null
+    },
+    "61000575bee9b4625bad": {
+      "id": "61000575bee9b4625bad",
+      "title": "Assistant Wedding Planner (Hourly + Comission)",
+      "company": "A Floral Designs",
+      "location": "Willow Grove, PA, USA",
+      "category": "Workforce and Recruiting",
+      "site": "indeed",
+      "job_url": "https://www.indeed.com/viewjob?jk=a18c8cfb9ade14a9",
+      "job_url_direct": "",
+      "description": "**About Us**\n\nEstablished in 2018, A Floral Designs is a luxury floral and event design studio specializing in weddings, corporate events, social celebrations and large-scale floral installations.\n\nAs we continue to expand our wedding and event services, we are seeking motivated, personable and goal-oriented individuals to join our growing team.\n\n**About the Position**\n\nThe Wedding & Event Sales Coordinator plays an important role in developing client relationships, securing new business and supporting the planning and execution of weddings and special events.\n\nThis position is ideal for someone who enjoys connecting with people, has strong communication skills and thrives in a performancedriven environment.\n\nWe are looking for individuals who are excited to contribute to company growth while developing their own professional and financial opportunities within the wedding and event industry.\n\n**Key Responsibilities**\n\n* Respond to prospective client inquiries and conduct consultations.\n* Introduce clients to our floral design, wedding planning and event services.\n* Assist with preparing and presenting customized proposals.\n* Maintain consistent communication and follow-up with prospective clients.\n* Convert qualified inquiries into confirmed bookings.\n* Coordinate contracts, retainers and client onboarding.\n* Maintain accurate sales records and client information.\n* Develop relationships with venues, planners and industry professionals.\n* Identify opportunities to generate new business and increase company revenue.\n* Assist with wedding planning, event logistics and studio operations as needed.\n* Collaborate with the creative and production teams to ensure a seamless client experience.\n\n**Qualifications**\n\n* Strong communication, interpersonal and organizational skills.\n* Confidence conducting consultations and presenting services.\n* A proactive, goal-oriented and professional approach.\n* Excellent attention to detail and follow-through.\n* Proficiency in Microsoft Office and digital communication tools.\n* Ability to work independently and collaboratively.\n* Experience in sales, hospitality, customer service, wedding planning or event management is preferred***.***\n* Interest in luxury weddings, floral design and event experiences.\n\n**Compensation & Growth Opportunities**\n\n* Guaranteed hourly compensation of $20 per hour.\n* Highly competitive commission opportunities of up to 40% of qualifying initial booking retainers.\n* Paid training and professional development.\n* Flexible scheduling and paid travel opportunities\n* Opportunities for increased earning potential and advancement based on individual performance.\n\nWe value individuals who take initiative, build meaningful client relationships and are motivated to grow alongside our company.\n\n**Hybrid Work Environment & In-Person Responsibilities**\n\nThis position combines remote administrative, sales and planning responsibilities with scheduled in-person meetings, studio visits and event execution.\n\nIn-person responsibilities may include in person client consultations, design presentations, venue walkthroughs, wedding rehearsals, bridal showcases, networking events and on-site wedding and event coordination. Team members will also work alongside company leadership and the floral production team to ensure that client expectations, design details and event logistics are executed accurately.\n\nAvailability for select evenings, weekends and scheduled events is required. Reliable transportation is essential.\n\nPay: $20.00 per hour\n\nExpected hours: 25.0 per week\n\nBenefits:\n\n* Flexible schedule\n\nWork Location: Hybrid remote in Willow Grove, PA 19090",
+      "salary": "\ud83d\udcb0 20.0\u201320.0 USD/hourly",
+      "match_score": 97,
+      "matched_terms": [
+        "customer service",
+        "scheduling",
+        "administrative",
+        "coordinator",
+        "remote",
+        "operations",
+        "pay \u2265 $16/hr"
+      ],
+      "queued_at": null
+    },
+    "ea9ff44d4e2a096686a6": {
+      "id": "ea9ff44d4e2a096686a6",
+      "title": "Corporate Recruiter (Remote)",
+      "company": "Neumo Holdings LLC",
+      "location": "Centreville, VA, USA",
+      "category": "Workforce and Recruiting",
+      "site": "indeed",
+      "job_url": "https://www.indeed.com/viewjob?jk=b8e147f8c0484819",
+      "job_url_direct": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=56dad57d-81b7-4889-9f75-7ef29807fa05&ccId=1990797403_6352&jobId=623765&source=IN&lang=en_US",
+      "description": "**Role Summary:**\n\nNeumo is seeking a proactive, relationship-driven **Corporate Recruiter** to manage full-cycle recruiting across our core corporate functions, with a dedicated portion of your requisition load focused on revenue-generating sales roles. You will partner closely with department heads and sales leadership to attract, evaluate, and close top talent that drives business operations and revenue growth.\n\n**Key Responsibilities**\n\n* Lead intake sessions with hiring managers and tailor recruitment efforts accordingly.\n* Conduct structured and behavioral phone screens that uncover each qualified candidate\u2019s skills, career motivations, compensation expectations and logistics.\n* Make the case for top qualified candidates with clear, data-backed recommendations that hiring managers trust.\n* Keep candidates informed and engaged at every stage with timely responses and updates.\n* Negotiate and close offers, navigate counteroffers, and set new hires up for a smooth start in onboarding.\n* Build and maintain candidate database to ensure a solid pipeline of qualified candidates.\n* Ensure compliant, inclusive hiring practices throughout the process.\n\n**Required Qualifications:**\n\n* Bachelor\u2019s degree in Human Resources, Business Administration or a related field.\n* 3+ years of experience in corporate & sales recruiting.\n* Hands-on experience with applicant tracking systems (ATS).\n* Proven success managing full-cycle recruitment for multiple roles at once.\n\n**Preferred Qualifications:**\n\n* Excellent verbal and written communication skills and a talent for building relationships at every level of the organization.\n* Strong interviewing and assessment skills.\n* Familiarity with data-driven recruitment strategies and workforce planning.\n* Motivated and resourceful, with a knack for building a strong professional network.\n* Familiarity with structured interview scorecards and compensation benchmarking.\n\n**Annual Base Salary Range:** $85,000 - $110,000\n\n**Compensation and Benefits:**\n\n* Competitive compensation aligned with your background and expertise.\n\n* Comprehensive benefits package including health, dental, vision, and 401(k) with company match.\n* Flexible work arrangements and generous paid time off.\n* A collaborative, growth-oriented culture where expertise and initiative are valued.\n* Opportunities for professional development and continuing education.\n\n**Physical Demands:**\n\n* Must be able to remain seated for extended periods.\n\n**Why Neumo**\n\nBacked by four decades of public sector expertise and corporate capability, Neumo has a proven record of supporting government services. Neumo has been named a GovTech 100 Company four years in a row, a recognition of the top 100 companies focused on making a difference in, and selling to, state and local government agencies across the United States.\n\nNeumo is committed to helping communities thrive and brings a wealth of experience combined with innovation. Today, Neumo offers more administrative and financial support to government officials than any other organization. And with a responsive, client-focused approach, we foster partnerships that give our customers the certainty they need to accomplish more.\n\n*Neumo We are an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, or veteran status.*",
+      "salary": "\ud83d\udcb0 85000.0\u2013110000.0 USD/yearly",
+      "match_score": 95,
+      "matched_terms": [
+        "base salary",
+        "administrative",
+        "recruiter",
+        "recruiting",
+        "remote",
+        "operations",
+        "pay \u2265 $16/hr"
+      ],
+      "queued_at": null
+    },
+    "2b659d68f662eea84a37": {
+      "id": "2b659d68f662eea84a37",
+      "title": "WORKER'S COMPENSATION & CLAIM COORDINATOR",
+      "company": "Apis Services Inc.",
+      "location": "Reading, PA, USA",
+      "category": "Workforce and Recruiting",
+      "site": "indeed",
+      "job_url": "https://www.indeed.com/viewjob?jk=2a8122754d5697a3",
+      "job_url_direct": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbfbdc9a-a7f6-4833-9211-9b7695508c8f&ccId=9200647883218_2&jobId=670145&source=IN&lang=en_US",
+      "description": "**\u2764\ufe0f WORKER\u2019S COMPENSATION & CLAIMS COORDINATOR**\n=================================================\n\n **Help Employees Navigate Recovery. Support a Safer Workplace.**\n\n**Worker\u2019s Compensation & Claims Coordinator**  \nRemote  \nFull-Time\n\n### **Looking for More Than Just a Job?**\n\nAt Apis Services, we know that supporting employees through workplace injuries and claims is critical to maintaining a healthy, productive workforce.\n\nWe're seeking a detail-oriented and compassionate **Worker\u2019s Compensation & Claims Coordinator** who thrives in a fast-paced environment and enjoys problem-solving, relationship-building, and managing complex processes. If you're someone who can effectively balance employee support, compliance, communication, and claims management, we'd love to hear from you.\n\nWhether you're experienced in worker's compensation, claims administration, risk management, or employee relations, this role offers the opportunity to make a meaningful impact while supporting a mission-driven organization.\n\n**About Apis Services**\n-----------------------\n\nApis Services provides administrative and operational support to organizations dedicated to helping children, adults, and families thrive.\n\nOur Human Resources and Risk Management teams play an essential role in supporting employees by ensuring workplace injuries and claims are managed effectively, compassionately, and in compliance with applicable laws and regulations.\n\nEvery day, our employees help create environments where individuals can live, work, and succeed.\n\n**Why Join Our Team?**\n----------------------\n\n### **Competitive Pay & Benefits**\n\n* Competitive Compensation\n* DailyPay \u2013 Access Your Earned Wages Before Payday\n* Medical, Dental & Vision Insurance\n* 401(k) Retirement Plan\n* Paid Time Off\n* Employee Assistance Program\n* Wellness Programs\n* Employee Referral Bonuses\n* Company-Paid Training\n\n### **Career Growth & Development**\n\n* Professional Development Opportunities\n* Leadership Development Programs\n* Career Advancement Opportunities\n* Exposure to Multi-State Claims Administration\n* Opportunities Across Multiple Service Lines\n\n### **\u2764\ufe0f Meaningful Work That Matters**\n\n* Support Employees Through Challenging Situations\n* Help Improve Workplace Safety Outcomes\n* Collaborate with Leaders Across Multiple Affiliates\n* Make a Positive Impact on Employee Well-Being\nJoin a Mission-Driven Organization  \n\n**What You'll Do**\n------------------\n\n* Manage and facilitate the entire worker\u2019s compensation claims process from initiation through resolution.\n* Coordinate with medical providers, insurance adjusters, employees, and affiliate partners to gather required documentation and information.\n* Monitor and track active claims, ensuring timely follow-up and communication with all parties involved.\n* Maintain accurate records, claim documentation, and compliance-related reporting.\n* Analyze claims data to identify trends and recommend opportunities for workplace safety improvements and injury prevention initiatives.\n* Educate employees regarding worker\u2019s compensation processes, rights, responsibilities, and available resources.\n* Work collaboratively with internal stakeholders and affiliate leadership to ensure claims are adjusted timely and appropriately.\n* Communicate regularly with insurance carriers, third-party administrators, and legal partners as needed.\n* Assist with return-to-work coordination and ongoing case management activities.\n* Support organizational risk management and compliance initiatives related to worker\u2019s compensation programs.\n\n**Who We're Looking For**\n-------------------------\n\nYou may be a great fit if you are:\n\n\u2714 Detail-Oriented  \n\u2714 Organized  \n\u2714 Empathetic  \n\u2714 Collaborative  \n\u2714 Analytical  \n\u2714 Professional  \n\u2714 Dependable  \n\u2714 Committed to Supporting Employees\n\n**Qualifications**\n------------------\n\n* Bachelor's degree in Human Services, Human Resources, Business Administration, Healthcare Management, or a related field preferred.\n* Minimum of two (2) years of experience in worker's compensation claims management, claims administration, risk management, or a related field.\n* Strong understanding of worker\u2019s compensation processes and applicable regulations.\n* Excellent communication, problem-solving, and interpersonal skills.\n* Ability to manage multiple priorities while maintaining attention to detail.\n* Experience working with confidential information and maintaining accurate records.\n* Proficiency with Microsoft Outlook, Word, Excel, PowerPoint, Teams, OneDrive, and SharePoint.\n\n### **Preferred Qualifications**\n\n* Certification in Worker\u2019s Compensation, Claims Management, or a related discipline preferred.\n* Experience with claims management systems and reporting tools.\n* Experience analyzing claims data and identifying trends to improve organizational outcomes.\n* Previous experience working with insurance carriers and third-party administrators.\n\n**Schedule**\n------------\n\n* Full-Time\n* Monday through Friday\n* Standard business hours with flexibility based on operational needs\n* Remote position\n\n**Apply Today**\n---------------\n\nSome jobs process paperwork.\n\nSome jobs manage claims.\n\nThis role helps employees receive the support they need while promoting safer workplaces and stronger organizational outcomes.\n\nIf you're looking for a career where your expertise makes a meaningful impact every day, we encourage you to apply.\n\nJoin our team and help employees navigate recovery, return to work successfully, and access the resources they need.\n\n**About Our Organization**\n--------------------------\n\nApis Services is part of the Inperium family of companies.\n\n**Equal Opportunity Employer**\n\nApis Services, Inc., Inperium Inc., and affiliates provide equal employment opportunities for all employees and applicants for employment in compliance with all federal and applicable state and local laws and regulations, including nondiscrimination in hiring and employment.\n\nAll employment decisions are made without regard to race, color, religion, sex, national origin, ancestry, age, sexual orientation, gender identity or expression, disability, genetic information, marital status, pregnancy, childbirth, veteran status, or any other status protected by law.\n\nThis policy of nondiscrimination and equal employment opportunity extends to every phase and aspect of hiring and employment.",
+      "salary": "\ud83d\udcb0 50000.0\u201362000.0 USD/yearly",
+      "match_score": 86,
+      "matched_terms": [
+        "administrative",
+        "coordinator",
+        "documentation",
+        "remote",
+        "pay \u2265 $16/hr"
+      ],
+      "queued_at": null
+    },
+    "5f0c3fb01debc94caf6a": {
+      "id": "5f0c3fb01debc94caf6a",
+      "title": "Workforce Manager",
+      "company": "Key Family of Companies",
+      "location": "Fort Mill, SC, USA",
+      "category": "Workforce and Recruiting",
+      "site": "indeed",
+      "job_url": "https://www.indeed.com/viewjob?jk=5807ac46cb1a38e0",
+      "job_url_direct": "https://www.applicantpro.com/openings/keybenefit/jobs/4324872-21949",
+      "description": "**Workforce Manager**\n\n**Job Title**\n\nWorkforce Manager\n\n**Department**\n\nCustomer Experience\n\n**Reports To**\n\nDirector of Customer Experience and Operational Integrity\n\n**FLSA Status**\n\nExempt\n\n**Salary Band**\n\n7\n\n**Supervises**\n\nReal Time Analyst\n\n**Position Summary**\n====================\n\nThe Workforce Manager develops, implements, and oversees workforce management strategies that align staffing, scheduling, and real-time performance with service-level expectations across the Customer Experience (CX) Call Center. The Workforce Manager assists with the day-to-day operation of the Call Center, monitors call volumes and CSR assignments to ensure calls are answered promptly.\n\nBeyond daily operations, this position moves the Call Center from reactive staffing to proactive, data-driven workforce planning. The Workforce Manager turns workforce data into actionable insights and leads work to improve the IVR, introduce AI tools into the Call Center, and reduce avoidable calls, so that customers can resolve routine needs quickly and CSRs have more time for the calls that need them.\n\n**Primary accountability:** Workforce management (forecasting, scheduling, real-time management, and reporting) is the primary accountability of this position. IVR improvement, AI implementation, call reduction, and systems testing are strategic responsibilities that are prioritized in partnership with the Director. The Director of Customer Experience and Operational Integrity retain ownership of these initiatives.\n\n**Essential Duties and Responsibilities**\n=========================================\n\n**1. Workforce Forecasting & Capacity Planning**\n------------------------------------------------\n\n* Lead Call Center planning and staffing. Use workforce management software and internal data sources to forecast contacts, both short-term and long-term, and to determine staffing requirements.\n* Analyze contact volumes and patterns, and identify trends and averages on a daily, monthly, quarterly, and seasonal basis.\n* Build staffing models that account for contact volume, average handle time (AHT), employee availability, shrinkage (such as PTO, unplanned absences, training, meetings, and breaks), occupancy, and service-level objectives.\n* Forecast across the channels the Call Center supports, including inbound calls, outbound calls, web chat, and other customer interactions as applicable.\n* Build the expected effect of IVR, AI, and self-service changes into forecasts and staffing plans, and adjust them as actual results come in.\n* Model staffing requirements under different volume and business scenarios, and re-forecast when conditions change.\n* Identify potential staffing shortages, capacity constraints, and operational risks, and provide data-driven recommendations on staffing levels, hiring needs, overtime, and resource allocation.\n* Support annual labor budget planning with staffing projections and resource analysis. The Workforce Manager informs staffing decisions and does not own the departmental budget.\n\n**2. Scheduling & Real-Time Management**\n----------------------------------------\n\n* Remain accountable for timely delivery of agent schedules developed by the Workforce Coordinator, and ensure schedules make effective use of resources while meeting service objectives and scheduling accuracy goals.\n* Oversee proactive scheduling of discretionary activities such as training, meetings, and overtime.\n* Maintain consistent and equitable scheduling practices that balance productivity, coverage, and employee work-life balance. Evaluate opportunities for flexible scheduling and cross-training.\n* Analyze real-time workload and call routing to manage performance to service-level requirements. Monitor service level, queue volumes, employee availability, and schedule adherence, and respond to unexpected changes in workload or staffing.\n* Analyze the open call report and address aging open calls so that issues are handled promptly.\n* Develop, implement, and regularly review the communication and execution strategies used when staffing issues are identified and adjustments are required, including documented escalation procedures for staffing shortages and unexpected demand increases.\n* Establish and maintain communication channels regarding events that affect contact workload.\n* Analyze and address escalated service delivery issues between Contact Center Managers (in all departments using the Genesys platform) and the Workforce Coordinator.\n\n**3. Workforce Analytics & Reporting**\n--------------------------------------\n\n* Capture, store, and report historical statistics, including service level, occupancy, IVR containment, forecast accuracy, average speed of answer (ASA), AHT, schedule adherence, shrinkage, staffing efficiency, and abandonment rate.\n* Develop and maintain workforce management dashboards and performance scorecards, using tools such as Power BI.\n* Provide root-cause analysis and business impact analysis for all performance variances.\n* Report workload trends and staffing requirements to management and executive leadership on a standard cadence (daily, weekly, monthly, and quarterly) established with the Director.\n* Validate the accuracy of workforce management data and investigate discrepancies.\n* Identify opportunities to reduce manual reporting and improve efficiency through automation.\n\n**4. Strategic Workforce Planning & Business Continuity**\n---------------------------------------------------------\n\n* Evaluate the operational impact of new business, technology implementations, process changes, and service expansion on workload and staffing.\n* Develop contingency staffing plans for unexpected call volume increases, significant employee absences, Genesys outages, and other technology or business disruptions.\n* Identify opportunities to improve operational scalability and resource utilization.\n* Periodically assess the maturity of workforce management processes, technology, and capabilities, and recommend improvements.\n* Work in partnership with the Director to plan how CSR skills and assignments should change as routine calls move to the IVR and AI tools.\n* Work in partnership with the Director to coordinate hiring and training of new employees, and ongoing development and multi-skill training for existing employees.\n\n**5. Technology & Systems Management**\n--------------------------------------\n\n* Oversee and maintain the Genesys Workforce Management (WFM) platform used for forecasting, scheduling, tracking, monitoring, and reporting daily and monthly Call Center statistics, including volumes, schedule adherence, and service-level achievement.\n* Coordinate and report issues related to the Keynote documentation system raised by Call Center staff. Partner with all managers whose representatives use Genesys, and with the Director, to strategize and implement efficiency gains within Keynote.\n* Coordinate regression testing and related testing scenarios for both Genesys Cloud and Keynote, including changes to IVR call flows and AI tools.\n* Partner with Information Technology on system integrations, reporting accuracy, and automation.\n* Research and recommend vendor solutions for forecasting, scheduling, IVR, and AI.\n* Maintain documented procedures for forecasting, scheduling, reporting, and escalation so that processes are standardized and do not depend on individual knowledge.\n\n**6. Customer Experience & Technology Innovation**\n--------------------------------------------------\n\n*The Director of Customer Experience and Operational Integrity retains ownership of these initiatives. The Workforce Manager leads the analysis and coordination, prioritizes work in partnership with the Director, and reports progress and results.*\n\n**IVR improvement.**\n\n* Lead ongoing IVR improvement in partnership with IT and the departments that use Genesys.\n* Review menu paths, containment, transfers, and abandoned calls to find where callers get stuck; recommend and prioritize changes; and confirm results after each change.\n* Ensure callers can easily reach a representative when self-service does not meet their need.\n\n**AI tools.**\n\n* Lead the introduction of AI tools in the Call Center, such as virtual agents, real-time CSR assistance, automated call summaries, and AI-supported forecasting.\n* Identify and prioritize uses, run pilots with clear success measures, and recommend whether to expand, adjust, or stop each one.\n* Work with IT, Compliance, and Training to ensure tools are accurate, customer information is protected, and CSRs know how to use them.\n* Monitor AI performance after launch and ensure errors are corrected.\n\n**Call reduction.**\n\n* Lead the plan to meet annual call reduction goals, beginning with 2027.\n* Establish baseline volumes by call reason, identify the main causes of avoidable and repeat calls, and work with the responsible departments to fix them at the source.\n* Report progress to the Director and leadership alongside first call resolution, abandonment rate, and customer satisfaction, so that lower volume reflects resolved needs and not reduced access.\n\n**7. Cross-Functional Collaboration & Change Management**\n---------------------------------------------------------\n\n* Collaborate with Contact Center Managers, IT, Compliance, Human Resources, Training, and other departments to ensure efficient use and development of resources.\n* Collaborate with the Training team to provide training and development opportunities and to increase awareness of workforce management, including ongoing education for Call Center staff on workforce planning and adherence tools.\n* Coordinate with the Director across sites to identify service improvements and business optimization opportunities.\n* Support organizational change initiatives by coordinating communication, training, and adoption monitoring for new processes and technology.\n* Evaluate workforce and technology changes alongside customer satisfaction and resolution measures so that efficiency gains do not reduce service quality.\n\n**8. Professional Knowledge**\n-----------------------------\n\n* Maintain professional and technical knowledge by tracking emerging workforce management trends, attending educational workshops, reviewing professional publications, benchmarking leading practices, and participating in professional societies.\n* Leverage industry-leading processes and technology to drive workforce decision-making that enhances the overall customer experience.\n* Perform other work-related duties as assigned.\n\n**Supervisory Responsibilities**\n================================\n\n* Interact regularly with employees and management personnel to monitor performance, set expectations, conduct performance reviews, address corrective action, and support development and career growth.\n* Develop and mentor the Real Time Analyst so they can run the department in the Manager's absence.\n* Ensure production and quality metrics are met and address performance issues within the team.\n\n**Decision-Making Authority**\n=============================\n\n**Authority Level**\n\n**Examples**\n\n**Decides independently**\n\nIntraday staffing and schedule adjustments; forecasting methods and assumptions; format and content of workforce reports and dashboards; day-to-day WFM platform configuration and maintenance; escalation of staffing issues to Contact Center Managers.\n\n**Recommends, with Director approval**\n\nChanges to staffing levels, hiring, and overtime beyond established parameters; priorities, pilots, and expansion or discontinuation of IVR and AI initiatives; call reduction goals and plans; vendor selection; changes to roles and CSR skill assignments.\n\n**Measures of Success**\n=======================\n\nSuccess in this position is evaluated through the effectiveness of workforce planning, operational performance, and continuous improvement. Specific targets will be established by the Director based on service expectations and business objectives.\n\n**Performance Area**\n\n**Key Measurement**\n\n**Forecast Accuracy**\n\nAlignment between projected and actual contact volumes and workload\n\n**Service-Level Performance**\n\nAchievement of established service-level objectives\n\n**Schedule Adherence**\n\nAlignment between scheduled activities and actual employee availability\n\n**Staffing Efficiency & Utilization**\n\nBalance of staffing, occupancy, productivity, and service quality\n\n**Shrinkage Management**\n\nAccurate planning and management of productive and nonproductive time\n\n**Reporting Accuracy**\n\nTimeliness, reliability, and usefulness of workforce reporting\n\n**Operational Improvement**\n\nMeasurable improvements in staffing processes, IVR containment, and AI performance\n\n**Call Reduction**\n\nProgress against annual call reduction goals, alongside first call resolution, abandonment rate, and customer satisfaction\n\n**Required and Preferred Qualifications**\n=========================================\n\n**Education**\n-------------\n\n* Bachelor's degree in Business Administration, Operations Management, Analytics, Mathematics, or a related field preferred.\n* Equivalent combinations of education and relevant professional experience will be considered.\n\n**Required Experience**\n-----------------------\n\n* Three to five years of experience in workforce management, contact center operations, or workforce analytics.\n* Experience with forecasting, capacity planning, scheduling, and real-time workforce management.\n* Demonstrated experience analyzing operational performance and developing data-driven staffing recommendations.\n* Experience developing workforce reports, dashboards, and performance metrics.\n\n**Required Technical Skills**\n-----------------------------\n\n* Proficiency with Genesys or a comparable workforce management platform.\n* Strong understanding of Call Center technology, including workflow management solutions, self-service and AI tools, IVRs, ACDs, ACD reporting, and contact routing strategies.\n* Experience improving IVR or self-service call flows, including menu design, routing logic, testing, and measuring containment and transfer rates.\n* Working knowledge of AI tools used in call centers, with the ability to evaluate accuracy, recognize limitations, and apply company privacy and security requirements.\n* Advanced Microsoft Excel skills (data analysis, forecasting models, pivot tables) and proficiency in MS Word, MS PowerPoint, and Power BI.\n\n**Preferred Qualifications**\n----------------------------\n\n* Experience in healthcare administration, insurance, third-party administration (TPA), or a similarly regulated service environment.\n* Familiarity with member services, provider services, or claims support contact center operations.\n* Supervisory or team leadership experience.\n* Experience implementing IVR, automation, or AI-supported contact center improvements.\n* Experience supporting multiple departments, service channels, or geographically dispersed teams.\n* Professional training or certification in workforce management, contact center operations, or business analytics.\n* Experience with SQL, reporting automation, or advanced analytics.\n\n**Competencies, Knowledge, Skills, and Abilities**\n==================================================\n\n* Advanced mathematical and statistical skills, with strong analytical and problem-solving skills to define problems, collect data, establish facts, and draw valid conclusions. Strong attention to detail.\n* Ability to use call reason and customer contact data to find the causes of avoidable calls, build a case for change, and measure results.\n* Self-motivated and able to excel in a minimally managed, high-profile position; able to work independently, manage time efficiently, adapt to changing priorities, meet deadlines, and work well under pressure.\n* Project management skills: identifies project goals, objectives, and scope; creates a plan outlining tasks, timelines, and resources; and communicates progress, risks, and issues to the project team and the Director.\n* Excellent written and verbal communication skills, including presenting information and responding to questions from groups of managers, senior leadership, and executives.\n* Skill in establishing and maintaining effective working relationships and influencing operational decisions across departments.\n* Ability to lead, coach, and develop staff, including through changes in technology and process.\n* Ability to exercise initiative and judgment and to make decisions within the scope of assigned authority.\n* Experience handling multiple tasks simultaneously in a fast-paced environment as an individual contributor or team member.\n* Commitment to accuracy, transparency, and continuous improvement.",
+      "salary": "",
+      "match_score": 84,
+      "matched_terms": [
+        "representative",
+        "inbound",
+        "scheduling",
+        "coordinator",
+        "staffing",
+        "documentation",
+        "operations"
+      ],
+      "queued_at": null
+    },
+    "1f1a25e753584c5ba806": {
+      "id": "1f1a25e753584c5ba806",
+      "title": "Pharmacy Operations Coordinator - Population Health",
+      "company": "Providence Swedish",
+      "location": "Seattle, WA, USA",
+      "category": "Workforce and Recruiting",
+      "site": "indeed",
+      "job_url": "https://www.indeed.com/viewjob?jk=2b9df0c5d9ac8d39",
+      "job_url_direct": "https://providence.jobs/9635565F8775453DB896C0A9F3E17EC7/job/?vs=1554&utm_source=Indeed-DE&utm_medium=Job+Aggregator&utm_campaign=Indeed",
+      "description": "**Description**\n\nUnder direct supervision of management, this position is responsible for supporting the Population Health team. **The primary responsibility of this position will be to implement and manage Twistle, a patient text-messaging outreach platform, to improve medication adherence through proactive patient engagement and communication.** Other responsibilities include pharmacy-related telephone calls, emails, chat messages and faxes, addressing pharmacy-related gaps in care with patients and escalating patient issues, perform duties under protocol, and support general pharmacy-related issue resolution under the guidance and direction of pharmacists.\n\nProvidence caregivers are not simply valued \u2013 they\u2019re invaluable. Join our team at Swedish Health Services DBA Swedish Medical Group and thrive in our culture of patient-focused, whole-person care built on understanding, commitment, and mutual respect. Your voice matters here, because we know that to inspire and retain the best people, we must empower them.\n\n**Required Qualifications:**\n\n* Coursework/Training: Completed coursework in Medical Terminology or has working knowledge of Medical Terminology.\n* Upon hire: Washington Pharmacy Technician License.\n* 2 years of Pharmacy technician experience.\n\n**Preferred Qualifications:**\n\n* EPIC experience.\n\n**Why Join Providence?**\n\nOur best-in-class benefits are uniquely designed to support you and your family in staying well, growing professionally and achieving financial security. We take care of you, so you can focus on delivering our mission of improving the health and wellbeing of each patient we serve.\n\nAccepting a new position at another facility that is part of the Providence family of organizations may change your current benefits. Changes in benefits, including paid time-off, happen for various reasons. These reasons can include changes of Legal Employer, FTE, Union, location, time-off plan policies, availability of health and welfare benefit plan offerings, and other various reasons.\n\n**About Providence**\n\nAt Providence, our strength lies in Our Promise of \u201cKnow me, care for me, ease my way.\u201d Working at our family of organizations means that regardless of your role, we\u2019ll walk alongside you in your career, supporting you so you can support others. We provide best-in-class benefits and we foster an inclusive workplace where diversity is valued, and everyone is essential, heard and respected. Together, our 120,000 caregivers (all employees) serve in over 50 hospitals, over 1,000 clinics and a full range of health and social services across Alaska, California, Montana, New Mexico, Oregon, Texas and Washington. As a comprehensive health care organization, we are serving more people, advancing best practices and continuing our more than 100-year tradition of serving the poor and vulnerable.\n\nPosted are the minimum and the maximum wage rates on the wage range for this position. The successful candidate's placement on the wage range for this position will be determined based upon relevant job experience and other applicable factors. These amounts are the base pay range; additional compensation may be available for this role, such as shift differentials, standby/on-call, overtime, premiums, extra shift incentives, or bonus opportunities.\n\nProvidence offers a comprehensive benefits package including a retirement 401(k) Savings Plan with employer matching, health care benefits (medical, dental, vision), life insurance, disability insurance, time off benefits (paid parental leave, vacations, holidays, health issues), voluntary benefits, well-being resources and much more. Learn more at providence.jobs/benefits.\n\nApplicants in the Unincorporated County of Los Angeles: Qualified applications with arrest or conviction records will be considered for employment in accordance with the Unincorporated Los Angeles County Fair Chance Ordinance for Employers and the California Fair Chance Act.\n\n**About the Team**\n\nProvidence Swedish is the largest not-for-profit health care system in the greater Puget Sound area. It is comprised of eight hospital campuses (Ballard, Edmonds, Everett, Centralia, Cherry Hill (Seattle), First Hill (Seattle), Issaquah and Olympia); emergency rooms and specialty centers in Redmond (East King County) and the Mill Creek area in Everett; and Providence Swedish Medical Group, a network of 190+ primary care and specialty care locations throughout the Puget Sound. Whether through physician clinics, education, research and innovation or other outreach, we\u2019re dedicated to improving the wellbeing of rural and urban communities by expanding access to quality health care for all.\n\nProvidence is proud to be an Equal Opportunity Employer. We are committed to the principle that every workforce member has the right to work in surroundings that are free from all forms of unlawful discrimination and harassment on the basis of race, color, gender, disability, veteran, military status, religion, age, creed, national origin, sexual identity or expression, sexual orientation, marital status, genetic information, or any other basis prohibited by local, state, or federal law. We believe diversity makes us stronger, so we are dedicated to shaping an inclusive workforce, learning from each other, and creating equal opportunities for advancement.\n\nFor any concerns with this posting relating to the posting requirements in RCW 49.58.110(1), please click here where you can access an email link to submit your concern.\n\n**Requsition ID:** 480909\n  \n**Company:** Swedish Jobs\n  \n**Job Category:** Pharmacy\n  \n**Job Function:** Clinical Care\n  \n**Job Schedule:** Full time\n  \n**Job Shift:** Day\n  \n**Career Track:** Clinical Support\n  \n**Department:** 3908 CLIN PHARM COMPLEX SUPP\n  \n**Address:** WA Seattle 1730 Minor Ave\n  \n**Work Location:** Swedish Metropolitan Park East-Seattle\n  \n**Workplace Type:** Remote\n  \n**Pay Range:** $27.92 - $42.73\n  \nThe amounts listed are the base pay range; additional compensation may be available for this role, such as shift differentials, standby/on-call, overtime, premiums, extra shift incentives, or bonus opportunities.",
+      "salary": "\ud83d\udcb0 27.92\u201342.73 USD/hourly",
+      "match_score": 75,
+      "matched_terms": [
+        "coordinator",
+        "remote",
+        "operations",
+        "pay \u2265 $16/hr"
+      ],
+      "queued_at": null
+    },
+    "01e829cc9ddff42c6290": {
+      "id": "01e829cc9ddff42c6290",
+      "title": "Client Services & Community Education Supervisor",
+      "company": "SARC",
+      "location": "Bel Air, MD, USA",
+      "category": "Workforce and Recruiting",
+      "site": "indeed",
+      "job_url": "https://www.indeed.com/viewjob?jk=2643d661cdbe25d5",
+      "job_url_direct": "https://sarc-maryland.zohorecruit.com/jobs/Careers/771859000003713237/Client-Services-Community-Education-Supervisor?source=Indeed",
+      "description": "**Join Our Team at SARC!**\n\nAre you passionate about creating a safer, more supportive community? SARC (The Sexual Assault/Spouse Abuse Resource Center) is seeking dedicated individuals to join us in our mission to be Harford County's lifeline for victims and survivors of domestic violence, sexual violence, child abuse, and stalking.\n\n**About SARC:**\n\nEstablished in 1978 through grassroots efforts, SARC has been at the forefront of providing essential services and support to those in need. From our humble beginnings, we've evolved into a comprehensive resource center offering shelter, advocacy, legal support, community outreach, and education services. At SARC, we believe in fostering an environment of trust, respect, and inclusivity, regardless of race, creed, gender, marital status, sexual orientation, or economic circumstances.\n\n**About the Role:**\n\nAs the Supervisor of Client Services and Community Education, you will provide direct crisis services to SARC clients and administer the Human Trafficking and Lethality Program under the supervision of the Chief of Programs. This role includes ongoing support, case management, and advocacy for survivors of domestic violence, sexual assault, stalking, and human trafficking. You will also lead SARC's community education work by developing programs, delivering presentations and workshops, and building community partnerships. Services are survivor-centered and trauma-informed.\n\n**Client Services Responsibilities Include:**\n\n  \n\n* Oversee the operations of SARC's Client Services Program, including administrative tasks, developing procedures, and direct case management support.\n* Conduct or direct client needs assessments and provide crisis intervention, safety planning, advocacy, referrals, and follow-up.\n* Assist in goal planning to support autonomy and self-sufficiency.\n* Cover scheduled and unscheduled chatline and 24-hour helpline shifts.\n* Respond to 24-hour on-call needs for the lethality project, sex trafficking program, and hospital companion program on a rotating basis.\n* Provide back-up supervision for the Safehouse in the absence of the Safehouse Supervisor.\n* Serve as the final point of grant compliance review for Client Stability Funding eligibility paperwork.\n* Serve as the point of contact for law enforcement and partner agencies for the lethality and human trafficking programs.\n* Provide, and train others to provide, advocacy and accompaniment during emergency medical care, forensic exams, and law enforcement and prosecution interviews.\n* Assist clients in obtaining housing, public benefits, emergency financial assistance, health care, substance abuse services, education, mental health services, legal advocacy, and more.\n* Help clients complete applications and compensation claims, and advocate on their behalf with agencies, landlords, and housing providers.\n* Strengthen partnerships with organizations focused on housing, education, and workforce development for survivors of human trafficking.\n* Maintain accurate client records in the electronic client database.\n* Attend Human Trafficking Coalition, Lethality Coordinator, and other collaborative meetings as assigned.\n* Develop monthly on-call schedules and submit them for approval.\n* Participate in regular meetings with program leadership to review cases and procedures.\n* Perform other duties as assigned.\n\n**Community Education and Outreach Responsibilities Include:**\n\n  \n\n* Plan, develop, and coordinate community education programs, workshops, seminars, and outreach events.\n* Serve as the primary presenter for diverse audiences, including clients, schools, healthcare providers, community organizations, and stakeholders.\n* Engage SARC team members with specialized expertise to co-present and contribute content.\n* Train community partners in administering assessment tools, such as the Lethality Protocol and CSE-IT.\n* Develop and update educational materials, presentations, and resources.\n* Represent SARC at community events, conferences, health fairs, and networking opportunities.\n* Establish and maintain partnerships with community organizations and key stakeholders.\n* Evaluate presentations and outreach efforts and make improvements based on participant feedback.\n\n**Supervisory Responsibilities:**\n\nSupervises the Client Services Team and other assigned advocates. Responsibilities include interviewing, hiring, and training employees; planning, assigning, and directing work; performance appraisal; rewarding and disciplining employees; and addressing complaints and resolving problems.\n\n**Schedule:**\n\nMonday-Friday, typical business hours, with some evenings and weekends and a rotating 24-hour on-call schedule. This position is considered Essential Personnel and is required to work remotely or onsite during weather or other federal or state mandated emergencies.\n\n**Salary:**\n\n$68,000 to $75,000 per year, depending on experience. This is an exempt position.\n\n### **Requirements**\n\n**Requirements for Consideration:**\n\n  \n\n* Bachelor's Degree in Psychology, Social Work, or a related field.\n* Two (2) years of supervisory experience.\n* Strong understanding of trauma-informed care, crisis intervention, and the impact of domestic and sexual violence.\n* Ability to handle sensitive and confidential information with discretion and professionalism.\n* Proficiency with case management software or databases (e.g., ETO or Apricot) and Microsoft Office Suite.\n* Willingness to work evenings, weekends, and a rotating on-call schedule.\n* Valid, state-issued driver's license.\n\n**Training to Be Completed After Hire:**\n\n  \n\n* Danger Assessment certification within 1 month.\n* 3-hour Companion training within 1 month.\n* SARC's 30-hour Basic Crisis Response Training within 3 months.\n* CSE-IT trainer certification within 9 months.\n\n**Preferred Experience:**\n\n  \n\n* At least 1 year of case management or related experience in a social service environment, particularly with survivors of domestic violence, sexual violence, or trauma.\n* Training or certification in trauma-informed care or crisis intervention.\n* Bilingual skills (e.g., Spanish) are a plus.\n\n**Necessary Skills:**\n\n  \n\n* Excellent communication skills, including active listening, empathy, and effective public speaking.\n* Ability to de-escalate high-stress situations.\n* Ability to work independently and collaborate with a multidisciplinary team.\n* Flexibility in dynamic and challenging situations.\n* Sound analytical reasoning and problem-solving abilities.\n\n### **Benefits**\n\n**What We Offer You:**\n\n  \n\n* 11 paid holidays, plus 2 floating holidays for full-time employees.\n* Up to 112 hours of vacation time in the first year (based on schedule).\n* Up to 96 hours of sick leave annually (based on schedule).\n* Choice of three health plans, with generous employer HSA contributions.\n* 100% employer-paid premiums for standard individual health coverage.\n* Dental, vision, voluntary life, and AD&D optional coverage.\n* Employer-paid parking pass for added convenience.\n\nThese benefits are designed to support your well-being and ensure you have the resources you need to thrive both personally and professionally.\n\n  \nBachelor's Degree or above",
+      "salary": "\ud83d\udcb0 68000.0\u201375000.0 USD/yearly",
+      "match_score": 73,
+      "matched_terms": [
+        "administrative",
+        "coordinator",
+        "remote",
+        "operations",
+        "pay \u2265 $16/hr"
+      ],
+      "queued_at": null
+    },
+    "f225262c37ecd6cd6463": {
+      "id": "f225262c37ecd6cd6463",
+      "title": "Scheduling Staffing Coordinator Overnights",
+      "company": "HCA Healthcare",
+      "location": "Asheville, NC, USA",
+      "category": "Workforce and Recruiting",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4501064276",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 70,
+      "matched_terms": [
+        "scheduling",
+        "coordinator",
+        "staffing"
+      ],
+      "queued_at": null
+    },
+    "40d62d832af3a2db5a1a": {
+      "id": "40d62d832af3a2db5a1a",
+      "title": "Scheduling Staffing Coordinator Day Shift",
+      "company": "HCA Healthcare",
+      "location": "Asheville, NC, USA",
+      "category": "Workforce and Recruiting",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4501053827",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 70,
+      "matched_terms": [
+        "scheduling",
+        "coordinator",
+        "staffing"
+      ],
+      "queued_at": null
+    },
+    "0820cdc697063985aaca": {
+      "id": "0820cdc697063985aaca",
+      "title": "Bone Marrow Transplant Coordinator Assistant - Jeanes Campus",
+      "company": "Temple Health",
+      "location": "Philadelphia, PA, USA",
+      "category": "Workforce and Recruiting",
+      "site": "indeed",
+      "job_url": "https://www.indeed.com/viewjob?jk=e66565a46582d8dc",
+      "job_url_direct": "https://jobs.silkroad.com/templehealth/Careers/jobs/1759/?source=Indeed.com",
+      "description": "Assists the BMT Team in maintaining the timely, efficient and cost effective flow of the new patient from initial referral through inpatient admission for transplant. Facilitates communication among various members of the BMT Team regarding the status of the patients in the Bone Marrow Transplant Program.  \n  \nEducation  \nHigh School Diploma or Equivalent Required  \n  \nExperience  \n2 years related experience in oncology, hematology, or transplant setting Preferred  \nGeneral Experience with patient financial clearance or registration Preferred  \n  \nLicenses\n\n  \n\nYour Tomorrow is Here!\n\nTemple Health is a dynamic network of outstanding hospitals, specialty centers, and physician practices that is advancing the fight against disease, pushing the boundaries of medical science, and educating future healthcare professionals. Temple Health consists of Temple University Hospital (TUH), Fox Chase Cancer Center, TUH-Jeanes Campus, TUH-Episcopal Campus, TUH-Northeastern Campus, Temple Physicians, Inc., and Temple Transport Team. Temple Health is proudly affiliated with the Lewis Katz School of Medicine at Temple University.\n\n  \n\nTo support this mission, Temple Health is continuously recruiting top talent to join its diverse, 10,000 strong workforce that fosters a healthy, safe and productive environment for its patients, visitors, students and colleagues alike. At Temple Health, your tomorrow is here!\n\n**Equal Opportunity Employer/Veterans/Disabled**\n\nAn Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, or protected veteran status and will not be discriminated against on the basis of disability.",
+      "salary": "",
+      "match_score": 69,
+      "matched_terms": [
+        "coordinator",
+        "recruiting"
+      ],
+      "queued_at": null
+    },
+    "7224cb088b15bcb20c7a": {
+      "id": "7224cb088b15bcb20c7a",
+      "title": "Recruiting Coordinator",
+      "company": "LHH",
+      "location": "Philadelphia, PA, USA",
+      "category": "Workforce and Recruiting",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4506011303",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 69,
+      "matched_terms": [
+        "coordinator",
+        "recruiting"
+      ],
+      "queued_at": null
+    },
+    "b9c7e5bbe2302a6b99a9": {
+      "id": "b9c7e5bbe2302a6b99a9",
+      "title": "Recruiting Coordinator",
+      "company": "Community Options, Inc.",
+      "location": "King of Prussia, PA, USA",
+      "category": "Workforce and Recruiting",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4499788665",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 69,
+      "matched_terms": [
+        "coordinator",
+        "recruiting"
+      ],
+      "queued_at": null
+    },
+    "af39e9f95f6fe1ebdde3": {
+      "id": "af39e9f95f6fe1ebdde3",
+      "title": "Talent Acquisition Coordinator",
+      "company": "DLL",
+      "location": "Wayne, PA, USA",
+      "category": "Workforce and Recruiting",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4503123696",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 68,
+      "matched_terms": [
+        "coordinator",
+        "talent acquisition"
+      ],
+      "queued_at": null
+    },
+    "8885594034120d831fd5": {
+      "id": "8885594034120d831fd5",
+      "title": "Talent Acquisition Partner \u2013 Manufacturing Operations & Skilled Trades",
+      "company": "Clemens Food Group",
+      "location": "Hatfield, PA, USA",
+      "category": "Workforce and Recruiting",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4500649492",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 66,
+      "matched_terms": [
+        "talent acquisition",
+        "operations"
+      ],
+      "queued_at": null
+    },
+    "6a7ad62702ba742f896c": {
+      "id": "6a7ad62702ba742f896c",
+      "title": "Recruiting Coordinator",
+      "company": "Capstone Investment Advisors",
+      "location": "New York, NY, USA",
+      "category": "Workforce and Recruiting",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4499698959",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 65,
+      "matched_terms": [
+        "coordinator",
+        "recruiting"
+      ],
+      "queued_at": null
+    },
+    "074ab06b3e68781124d1": {
+      "id": "074ab06b3e68781124d1",
+      "title": "Attorney Talent Acquisition Coordinator",
+      "company": "Greenberg Traurig, LLP",
+      "location": "Chicago, IL, USA",
+      "category": "Workforce and Recruiting",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4484275531",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 64,
+      "matched_terms": [
+        "coordinator",
+        "talent acquisition"
+      ],
+      "queued_at": null
+    },
+    "d7e37c3b2a4a6ae9dacc": {
+      "id": "d7e37c3b2a4a6ae9dacc",
+      "title": "Talent Acquisition Coordinator",
+      "company": "DLL",
+      "location": "Des Moines, IA, USA",
+      "category": "Workforce and Recruiting",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4503128523",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 64,
+      "matched_terms": [
+        "coordinator",
+        "talent acquisition"
+      ],
+      "queued_at": null
+    },
+    "bed28f10487083d8e199": {
+      "id": "bed28f10487083d8e199",
+      "title": "Talent Acquisition Coordinator",
+      "company": "Entrusted",
+      "location": "Houston, TX, USA",
+      "category": "Workforce and Recruiting",
+      "site": "linkedin",
+      "job_url": "https://www.linkedin.com/jobs/view/4498340237",
+      "job_url_direct": "",
+      "description": "",
+      "salary": "",
+      "match_score": 64,
+      "matched_terms": [
+        "coordinator",
+        "talent acquisition"
       ],
       "queued_at": null
     }
